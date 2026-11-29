@@ -1800,3 +1800,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Região Norte tem abastecimento de água afetado por reparo emergencial em Juiz](<https://www.rcwtv.com.br/noticia/regiao-norte-tem-abastecimento-de-agua-afetado-por-reparo-emergencial-em-juiz>) - *28/11/2026*
 - [Justiça determina implantação de política de proteção animal em Rio Pardo de Minas](<https://www.rcwtv.com.br/noticia/justica-determina-implantacao-de-politica-de-protecao-animal-em-rio-pardo-de-minas>) - *28/11/2026*
 
+### Atualização de 28/11/2026
+- [Ministério da Saúde leva mostra sobre saúde indígena para o CCBB em Brasília](<https://www.rcwtv.com.br/noticia/ministerio-da-saude-leva-mostra-sobre-saude-indigena-para-o-ccbb-em-brasilia>) - *28/11/2026*
+- [Ministerio da Saude avanca na criacao de indicador nacional de feminicidio](<https://www.rcwtv.com.br/noticia/ministerio-da-saude-avanca-na-criacao-de-indicador-nacional-de-feminicidio>) - *28/11/2026*
+- [Augusto Lima, ex-sócio de Daniel Vorcaro é preso pela Polícia Federal](<https://www.rcwtv.com.br/noticia/augusto-lima-ex-socio-de-daniel-vorcaro-e-preso-pela-policia-federal>) - *28/11/2026*
+- [Portal atualiza oportunidades de trabalho com salários de até R$ 2.000 nesta](<https://www.rcwtv.com.br/noticia/portal-atualiza-oportunidades-de-trabalho-com-salarios-de-ate-r-2-000-nesta>) - *28/11/2026*
+- [Ministério da Saúde destina R$ 3 milhões para a construção de novo CAPS](<https://www.rcwtv.com.br/noticia/ministerio-da-saude-destina-r-3-milhoes-para-a-construcao-de-novo-caps>) - *28/11/2026*
+- [Câmara de Juiz de Fora entrega troféus em homenagem a 22 pessoas idosas](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-entrega-trofeus-em-homenagem-a-22-pessoas-idosas>) - *28/11/2026*
+- [Operação prende liderança do Comando Vermelho em Minas Gerais com bloqueio de R$](<https://www.rcwtv.com.br/noticia/operacao-prende-lideranca-do-comando-vermelho-em-minas-gerais-com-bloqueio-de-r>) - *28/11/2026*
+- [Câmara Municipal de Juiz de Fora aprova o Projeto de Lei Gabriel Stambassi](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-o-projeto-de-lei-gabriel-stambassi>) - *28/11/2026*
+- [Uemg abre inscrições para o Vestibular 2027 com mais de 5 mil vagas](<https://www.rcwtv.com.br/noticia/uemg-abre-inscricoes-para-o-vestibular-2027-com-mais-de-5-mil-vagas>) - *28/11/2026*
+- [Ministério da Saúde mobiliza estados e municípios para Dia D de combate à dengue](<https://www.rcwtv.com.br/noticia/ministerio-da-saude-mobiliza-estados-e-municipios-para-dia-d-de-combate-a-dengue>) - *28/11/2026*
+- [Colisão entre carretas mata motorista e causa incêndio na BR-116](<https://www.rcwtv.com.br/noticia/colisao-entre-carretas-mata-motorista-e-causa-incendio-na-br-116>) - *28/11/2026*
+- [Minas Gerais registra previsão de chuva e trovoadas neste sábado](<https://www.rcwtv.com.br/noticia/minas-gerais-registra-previsao-de-chuva-e-trovoadas-neste-sabado>) - *28/11/2026*
+- [Portal JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana>) - *28/11/2026*
+- [Governo federal firma compromisso para ampliar atendimento à população idosa](<https://www.rcwtv.com.br/noticia/governo-federal-firma-compromisso-para-ampliar-atendimento-a-populacao-idosa>) - *28/11/2026*
+- [Maternidades da Fhemig reforçam assistência e acolhimento a bebês prematuros](<https://www.rcwtv.com.br/noticia/maternidades-da-fhemig-reforcam-assistencia-e-acolhimento-a-bebes-prematuros>) - *28/11/2026*
+
