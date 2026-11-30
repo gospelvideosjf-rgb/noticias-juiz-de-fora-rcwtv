@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Débora Gadotti Farah acompanha em Balneário Camboriú a eleição do Quinto Constitucional](<https://www.rcwtv.com.br/noticia/debora-gadotti-farah-acompanha-em-balneario-camboriu-a-eleicao-do-quinto-constitucional>)
-- 📰 [Pluxee cancela cartões virtuais no Brasil após detectar acesso não autorizado](<https://www.rcwtv.com.br/noticia/pluxee-cancela-cartoes-virtuais-no-brasil-apos-detectar-acesso-nao-autorizado>)
-- 📰 [Polícia Federal cumpre prisão preventiva na Operação Compliance Zero](<https://www.rcwtv.com.br/noticia/policia-federal-cumpre-prisao-preventiva-na-operacao-compliance-zero>)
-- 📰 [Portal JF Empregos atualiza quadro com oportunidades de trabalho na Zona da Mata](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-atualiza-quadro-com-oportunidades-de-trabalho-na-zona-da-mata>)
-- 📰 [Consequências do temporal: Cesama orienta a população a economizar água até a regularização do sistema](<https://www.rcwtv.com.br/noticia/consequencias-do-temporal-cesama-orienta-a-populacao-a-economizar-agua-ate-a-regularizacao-do-sistema>)
-- 📰 [Alagamentos em Juiz de Fora escoam e equipes seguem em atendimento](<https://www.rcwtv.com.br/noticia/alagamentos-em-juiz-de-fora-escoam-e-equipes-seguem-em-atendimento>)
-- 📰 [Portal JF Empregos abre oportunidades com salários de até R$ 2.800 nesta semana](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-800-nesta-semana>)
-- 📰 [Juiz de Fora registra novembro mais chuvoso e mantém alerta máximo](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-novembro-mais-chuvoso-e-mantem-alerta-maximo>)
-- 📰 [Estudantes de 18 áreas fazem a prova do Enade 2026 neste domingo em todo o país](<https://www.rcwtv.com.br/noticia/estudantes-de-18-areas-fazem-a-prova-do-enade-2026-neste-domingo-em-todo-o-pais>)
-- 📰 [Ministério da Saúde debate estratégias para proteger trabalhadores contra o calor](<https://www.rcwtv.com.br/noticia/ministerio-da-saude-debate-estrategias-para-proteger-trabalhadores-contra-o-calor>)
+- 📰 [Assembleia de Minas avança para votação do projeto do teto de gastos do governo](<https://www.rcwtv.com.br/noticia/assembleia-de-minas-avanca-para-votacao-do-projeto-do-teto-de-gastos-do-governo>)
+- 📰 [Câmara Municipal define os quatro novos integrantes da segunda CPI da Saúde](<https://www.rcwtv.com.br/noticia/camara-municipal-define-os-quatro-novos-integrantes-da-segunda-cpi-da-saude>)
+- 📰 [Geraldo Alckmin vai assumir o novo Ministério da Segurança Pública](<https://www.rcwtv.com.br/noticia/geraldo-alckmin-vai-assumir-o-novo-ministerio-da-seguranca-publica>)
+- 📰 [Galeria Nívea Bracher recebe exposição Costurando memórias em Juiz de Fora](<https://www.rcwtv.com.br/noticia/galeria-nivea-bracher-recebe-exposicao-costurando-memorias-em-juiz-de-fora>)
+- 📰 [Ministério Público denuncia quatro pessoas por latrocínio contra idosos](<https://www.rcwtv.com.br/noticia/ministerio-publico-denuncia-quatro-pessoas-por-latrocinio-contra-idosos>)
+- 📰 [Minas Gerais mobiliza cidades para o Dia D contra o Aedes aegypti](<https://www.rcwtv.com.br/noticia/minas-gerais-mobiliza-cidades-para-o-dia-d-contra-o-aedes-aegypti>)
+- 📰 [MPMG denuncia quatro pessoas por latrocínio e roubos contra idosos em Pedralva](<https://www.rcwtv.com.br/noticia/mpmg-denuncia-quatro-pessoas-por-latrocinio-e-roubos-contra-idosos-em-pedralva>)
+- 📰 [Enchentes em Juiz de Fora somam 280 ocorrências e 70 interdições](<https://www.rcwtv.com.br/noticia/enchentes-em-juiz-de-fora-somam-280-ocorrencias-e-70-interdicoes>)
+- 📰 [Governo de Minas realiza 1,5 mil atendimentos em ação de saúde masculina](<https://www.rcwtv.com.br/noticia/governo-de-minas-realiza-1-5-mil-atendimentos-em-acao-de-saude-masculina>)
+- 📰 [Luiz Inácio Lula da Silva entrega títulos de domínio a comunidades quilombolas](<https://www.rcwtv.com.br/noticia/luiz-inacio-lula-da-silva-entrega-titulos-de-dominio-a-comunidades-quilombolas>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
