@@ -1834,3 +1834,8 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Lula participa da Corrida e Caminhada MEC 2026 na Esplanada dos Ministérios](<https://www.rcwtv.com.br/noticia/lula-participa-da-corrida-e-caminhada-mec-2026-na-esplanada-dos-ministerios>) - *29/11/2026*
 - [Escola quilombola de Januária recebe Selo Chuá de Meio Ambiente](<https://www.rcwtv.com.br/noticia/escola-quilombola-de-januaria-recebe-selo-chua-de-meio-ambiente>) - *29/11/2026*
 
+### Atualização de 29/11/2026
+- [Débora Gadotti Farah acompanha em Balneário Camboriú a eleição do Quinto Constitucional](<https://www.rcwtv.com.br/noticia/debora-gadotti-farah-acompanha-em-balneario-camboriu-a-eleicao-do-quinto-constitucional>) - *29/11/2026*
+- [Pluxee cancela cartões virtuais no Brasil após detectar acesso não autorizado](<https://www.rcwtv.com.br/noticia/pluxee-cancela-cartoes-virtuais-no-brasil-apos-detectar-acesso-nao-autorizado>) - *29/11/2026*
+- [Polícia Federal cumpre prisão preventiva na Operação Compliance Zero](<https://www.rcwtv.com.br/noticia/policia-federal-cumpre-prisao-preventiva-na-operacao-compliance-zero>) - *29/11/2026*
+
