@@ -1856,3 +1856,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Plataforma Vagou JF soma mais de 810 oportunidades de emprego](<https://www.rcwtv.com.br/noticia/plataforma-vagou-jf-soma-mais-de-810-oportunidades-de-emprego>) - *30/11/2026*
 - [Acordo judicial garante regularização do Conselho Tutelar de Almenara](<https://www.rcwtv.com.br/noticia/acordo-judicial-garante-regularizacao-do-conselho-tutelar-de-almenara>) - *30/11/2026*
 
+### Atualização de 02/12/2026
+- [Luto na cultura nacional: semana marca a morte de ícones do teatro e da arte popular](<https://www.rcwtv.com.br/noticia/luto-na-cultura-nacional-semana-marca-a-morte-de-icones-do-teatro-e-da-arte-popular>) - *02/12/2026*
+- [Polícia Federal investiga fraude com criptomoedas e mira empresa ligada a Guedes](<https://www.rcwtv.com.br/noticia/policia-federal-investiga-fraude-com-criptomoedas-e-mira-empresa-ligada-a-guedes>) - *02/12/2026*
+- [Mega-Sena acumula e prêmio principal vai a R$ 96 milhões após sorteio](<https://www.rcwtv.com.br/noticia/mega-sena-acumula-e-premio-principal-vai-a-r-96-milhoes-apos-sorteio>) - *02/12/2026*
+- [Especialistas defendem nova linguagem da mídia em feminicídios](<https://www.rcwtv.com.br/noticia/especialistas-defendem-nova-linguagem-da-midia-em-feminicidios>) - *02/12/2026*
+- [Marlon Siqueira é eleito presidente da Câmara Municipal para o biênio](<https://www.rcwtv.com.br/noticia/marlon-siqueira-e-eleito-presidente-da-camara-municipal-para-o-bienio>) - *02/12/2026*
+- [Governo de Minas divulga resultado da Certificação Ocupacional](<https://www.rcwtv.com.br/noticia/governo-de-minas-divulga-resultado-da-certificacao-ocupacional>) - *02/12/2026*
+- [Interpol cria força-tarefa com doze países da América do Sul](<https://www.rcwtv.com.br/noticia/interpol-cria-forca-tarefa-com-doze-paises-da-america-do-sul>) - *02/12/2026*
+- [Geraldo Alckmin no comando do Ministério da Segurança Pública: Confirmado por Lula, o vice-presidente acumulará o cargo sem remuneração extra](<https://www.rcwtv.com.br/noticia/geraldo-alckmin-no-comando-do-ministerio-da-seguranca-publica-confirmado-por-lula-o-vice-presidente-acumulara-o-cargo-sem-remuneracao-extra>) - *02/12/2026*
+- [Prefeitura de Juiz de Fora abre inscrições para feira livre noturna](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-inscricoes-para-feira-livre-noturna>) - *02/12/2026*
+- [Regional de Saúde de Leopoldina mobiliza 15 municípios contra](<https://www.rcwtv.com.br/noticia/regional-de-saude-de-leopoldina-mobiliza-15-municipios-contra>) - *02/12/2026*
+- [Estudo da Firjan aponta que impacto do El Niño pode reduzir PIB do país](<https://www.rcwtv.com.br/noticia/estudo-da-firjan-aponta-que-impacto-do-el-nino-pode-reduzir-pib-do-pais>) - *02/12/2026*
+- [MP Itinerante leva serviços de cidadania e saúde a Jampruca](<https://www.rcwtv.com.br/noticia/mp-itinerante-leva-servicos-de-cidadania-e-saude-a-jampruca>) - *02/12/2026*
+- [Resumo do Dia em Juiz de Fora (01/12): salários, drenagem e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-01-12-salarios-drenagem-e-vagas>) - *02/12/2026*
+- [Portal abre vagas de emprego com salários de até R$ 2 mil](<https://www.rcwtv.com.br/noticia/portal-abre-vagas-de-emprego-com-salarios-de-ate-r-2-mil>) - *02/12/2026*
+- [Polícia Civil desarticula grupo suspeito de sequestrar empresário](<https://www.rcwtv.com.br/noticia/policia-civil-desarticula-grupo-suspeito-de-sequestrar-empresario>) - *02/12/2026*
+

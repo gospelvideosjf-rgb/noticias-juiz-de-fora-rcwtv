@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Assembleia de Minas avança para votação do projeto do teto de gastos do governo](<https://www.rcwtv.com.br/noticia/assembleia-de-minas-avanca-para-votacao-do-projeto-do-teto-de-gastos-do-governo>)
-- 📰 [Câmara Municipal define os quatro novos integrantes da segunda CPI da Saúde](<https://www.rcwtv.com.br/noticia/camara-municipal-define-os-quatro-novos-integrantes-da-segunda-cpi-da-saude>)
-- 📰 [Geraldo Alckmin vai assumir o novo Ministério da Segurança Pública](<https://www.rcwtv.com.br/noticia/geraldo-alckmin-vai-assumir-o-novo-ministerio-da-seguranca-publica>)
-- 📰 [Galeria Nívea Bracher recebe exposição Costurando memórias em Juiz de Fora](<https://www.rcwtv.com.br/noticia/galeria-nivea-bracher-recebe-exposicao-costurando-memorias-em-juiz-de-fora>)
-- 📰 [Ministério Público denuncia quatro pessoas por latrocínio contra idosos](<https://www.rcwtv.com.br/noticia/ministerio-publico-denuncia-quatro-pessoas-por-latrocinio-contra-idosos>)
-- 📰 [Minas Gerais mobiliza cidades para o Dia D contra o Aedes aegypti](<https://www.rcwtv.com.br/noticia/minas-gerais-mobiliza-cidades-para-o-dia-d-contra-o-aedes-aegypti>)
-- 📰 [MPMG denuncia quatro pessoas por latrocínio e roubos contra idosos em Pedralva](<https://www.rcwtv.com.br/noticia/mpmg-denuncia-quatro-pessoas-por-latrocinio-e-roubos-contra-idosos-em-pedralva>)
-- 📰 [Enchentes em Juiz de Fora somam 280 ocorrências e 70 interdições](<https://www.rcwtv.com.br/noticia/enchentes-em-juiz-de-fora-somam-280-ocorrencias-e-70-interdicoes>)
-- 📰 [Governo de Minas realiza 1,5 mil atendimentos em ação de saúde masculina](<https://www.rcwtv.com.br/noticia/governo-de-minas-realiza-1-5-mil-atendimentos-em-acao-de-saude-masculina>)
-- 📰 [Luiz Inácio Lula da Silva entrega títulos de domínio a comunidades quilombolas](<https://www.rcwtv.com.br/noticia/luiz-inacio-lula-da-silva-entrega-titulos-de-dominio-a-comunidades-quilombolas>)
+- 📰 [Luto na cultura nacional: semana marca a morte de ícones do teatro e da arte popular](<https://www.rcwtv.com.br/noticia/luto-na-cultura-nacional-semana-marca-a-morte-de-icones-do-teatro-e-da-arte-popular>)
+- 📰 [Polícia Federal investiga fraude com criptomoedas e mira empresa ligada a Guedes](<https://www.rcwtv.com.br/noticia/policia-federal-investiga-fraude-com-criptomoedas-e-mira-empresa-ligada-a-guedes>)
+- 📰 [Mega-Sena acumula e prêmio principal vai a R$ 96 milhões após sorteio](<https://www.rcwtv.com.br/noticia/mega-sena-acumula-e-premio-principal-vai-a-r-96-milhoes-apos-sorteio>)
+- 📰 [Especialistas defendem nova linguagem da mídia em feminicídios](<https://www.rcwtv.com.br/noticia/especialistas-defendem-nova-linguagem-da-midia-em-feminicidios>)
+- 📰 [Marlon Siqueira é eleito presidente da Câmara Municipal para o biênio](<https://www.rcwtv.com.br/noticia/marlon-siqueira-e-eleito-presidente-da-camara-municipal-para-o-bienio>)
+- 📰 [Governo de Minas divulga resultado da Certificação Ocupacional](<https://www.rcwtv.com.br/noticia/governo-de-minas-divulga-resultado-da-certificacao-ocupacional>)
+- 📰 [Interpol cria força-tarefa com doze países da América do Sul](<https://www.rcwtv.com.br/noticia/interpol-cria-forca-tarefa-com-doze-paises-da-america-do-sul>)
+- 📰 [Geraldo Alckmin no comando do Ministério da Segurança Pública: Confirmado por Lula, o vice-presidente acumulará o cargo sem remuneração extra](<https://www.rcwtv.com.br/noticia/geraldo-alckmin-no-comando-do-ministerio-da-seguranca-publica-confirmado-por-lula-o-vice-presidente-acumulara-o-cargo-sem-remuneracao-extra>)
+- 📰 [Prefeitura de Juiz de Fora abre inscrições para feira livre noturna](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-inscricoes-para-feira-livre-noturna>)
+- 📰 [Regional de Saúde de Leopoldina mobiliza 15 municípios contra](<https://www.rcwtv.com.br/noticia/regional-de-saude-de-leopoldina-mobiliza-15-municipios-contra>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
