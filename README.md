@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Luto na cultura nacional: semana marca a morte de ícones do teatro e da arte popular](<https://www.rcwtv.com.br/noticia/luto-na-cultura-nacional-semana-marca-a-morte-de-icones-do-teatro-e-da-arte-popular>)
-- 📰 [Polícia Federal investiga fraude com criptomoedas e mira empresa ligada a Guedes](<https://www.rcwtv.com.br/noticia/policia-federal-investiga-fraude-com-criptomoedas-e-mira-empresa-ligada-a-guedes>)
-- 📰 [Mega-Sena acumula e prêmio principal vai a R$ 96 milhões após sorteio](<https://www.rcwtv.com.br/noticia/mega-sena-acumula-e-premio-principal-vai-a-r-96-milhoes-apos-sorteio>)
-- 📰 [Especialistas defendem nova linguagem da mídia em feminicídios](<https://www.rcwtv.com.br/noticia/especialistas-defendem-nova-linguagem-da-midia-em-feminicidios>)
-- 📰 [Marlon Siqueira é eleito presidente da Câmara Municipal para o biênio](<https://www.rcwtv.com.br/noticia/marlon-siqueira-e-eleito-presidente-da-camara-municipal-para-o-bienio>)
-- 📰 [Governo de Minas divulga resultado da Certificação Ocupacional](<https://www.rcwtv.com.br/noticia/governo-de-minas-divulga-resultado-da-certificacao-ocupacional>)
-- 📰 [Interpol cria força-tarefa com doze países da América do Sul](<https://www.rcwtv.com.br/noticia/interpol-cria-forca-tarefa-com-doze-paises-da-america-do-sul>)
-- 📰 [Geraldo Alckmin no comando do Ministério da Segurança Pública: Confirmado por Lula, o vice-presidente acumulará o cargo sem remuneração extra](<https://www.rcwtv.com.br/noticia/geraldo-alckmin-no-comando-do-ministerio-da-seguranca-publica-confirmado-por-lula-o-vice-presidente-acumulara-o-cargo-sem-remuneracao-extra>)
-- 📰 [Prefeitura de Juiz de Fora abre inscrições para feira livre noturna](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-inscricoes-para-feira-livre-noturna>)
-- 📰 [Regional de Saúde de Leopoldina mobiliza 15 municípios contra](<https://www.rcwtv.com.br/noticia/regional-de-saude-de-leopoldina-mobiliza-15-municipios-contra>)
+- 📰 [PMMG atualiza canais digitais e serviços online em Minas Gerais](<https://www.rcwtv.com.br/noticia/pmmg-atualiza-canais-digitais-e-servicos-online-em-minas-gerais>)
+- 📰 [Rua José Calil Ahouagi poderá ficar livre da cobrança da Área Azul](<https://www.rcwtv.com.br/noticia/rua-jose-calil-ahouagi-podera-ficar-livre-da-cobranca-da-area-azul>)
+- 📰 [Prefeitura de Juiz de Fora apresenta Plano de Drenagem](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-apresenta-plano-de-drenagem>)
+- 📰 [Colisão frontal em trecho em obras na MG-285 deixa motociclista morto](<https://www.rcwtv.com.br/noticia/colisao-frontal-em-trecho-em-obras-na-mg-285-deixa-motociclista-morto>)
+- 📰 [Motorista de 44 anos morre após carreta sair da pista na MGC-265](<https://www.rcwtv.com.br/noticia/motorista-de-44-anos-morre-apos-carreta-sair-da-pista-na-mgc-265>)
+- 📰 [Motociclista de 22 anos morre após colisão com carreta na MGC-265](<https://www.rcwtv.com.br/noticia/motociclista-de-22-anos-morre-apos-colisao-com-carreta-na-mgc-265>)
+- 📰 [Acidente entre carro e moto na MG-124 em Ubá deixa um morto e ferido](<https://www.rcwtv.com.br/noticia/acidente-entre-carro-e-moto-na-mg-124-em-uba-deixa-um-morto-e-ferido>)
+- 📰 [Trânsito e BR-040 em Juiz de Fora hoje (03/12): vias e interdições](<https://www.rcwtv.com.br/noticia/transito-e-br-040-em-juiz-de-fora-agora>)
+- 📰 [Minas usa inteligência artificial para aprimorar serviços públicos](<https://www.rcwtv.com.br/noticia/minas-usa-inteligencia-artificial-para-aprimorar-servicos-publicos>)
+- 📰 [Falta de água e luz em Juiz de Fora hoje (03/12): Cesama e Cemig](<https://www.rcwtv.com.br/noticia/falta-de-agua-e-luz-em-juiz-de-fora-cesama-cemig>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

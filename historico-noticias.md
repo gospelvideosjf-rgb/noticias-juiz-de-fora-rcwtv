@@ -1873,3 +1873,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Portal abre vagas de emprego com salários de até R$ 2 mil](<https://www.rcwtv.com.br/noticia/portal-abre-vagas-de-emprego-com-salarios-de-ate-r-2-mil>) - *02/12/2026*
 - [Polícia Civil desarticula grupo suspeito de sequestrar empresário](<https://www.rcwtv.com.br/noticia/policia-civil-desarticula-grupo-suspeito-de-sequestrar-empresario>) - *02/12/2026*
 
+### Atualização de 03/12/2026
+- [PMMG atualiza canais digitais e serviços online em Minas Gerais](<https://www.rcwtv.com.br/noticia/pmmg-atualiza-canais-digitais-e-servicos-online-em-minas-gerais>) - *03/12/2026*
+- [Rua José Calil Ahouagi poderá ficar livre da cobrança da Área Azul](<https://www.rcwtv.com.br/noticia/rua-jose-calil-ahouagi-podera-ficar-livre-da-cobranca-da-area-azul>) - *03/12/2026*
+- [Prefeitura de Juiz de Fora apresenta Plano de Drenagem](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-apresenta-plano-de-drenagem>) - *03/12/2026*
+- [Colisão frontal em trecho em obras na MG-285 deixa motociclista morto](<https://www.rcwtv.com.br/noticia/colisao-frontal-em-trecho-em-obras-na-mg-285-deixa-motociclista-morto>) - *03/12/2026*
+- [Motorista de 44 anos morre após carreta sair da pista na MGC-265](<https://www.rcwtv.com.br/noticia/motorista-de-44-anos-morre-apos-carreta-sair-da-pista-na-mgc-265>) - *03/12/2026*
+- [Motociclista de 22 anos morre após colisão com carreta na MGC-265](<https://www.rcwtv.com.br/noticia/motociclista-de-22-anos-morre-apos-colisao-com-carreta-na-mgc-265>) - *03/12/2026*
+- [Acidente entre carro e moto na MG-124 em Ubá deixa um morto e ferido](<https://www.rcwtv.com.br/noticia/acidente-entre-carro-e-moto-na-mg-124-em-uba-deixa-um-morto-e-ferido>) - *03/12/2026*
+- [Trânsito e BR-040 em Juiz de Fora hoje (03/12): vias e interdições](<https://www.rcwtv.com.br/noticia/transito-e-br-040-em-juiz-de-fora-agora>) - *03/12/2026*
+- [Minas usa inteligência artificial para aprimorar serviços públicos](<https://www.rcwtv.com.br/noticia/minas-usa-inteligencia-artificial-para-aprimorar-servicos-publicos>) - *03/12/2026*
+- [Falta de água e luz em Juiz de Fora hoje (03/12): Cesama e Cemig](<https://www.rcwtv.com.br/noticia/falta-de-agua-e-luz-em-juiz-de-fora-cesama-cemig>) - *03/12/2026*
+- [Ordem a mercado, limitada ou stop, os tipos de ordem para comprar ether com reais](<https://www.rcwtv.com.br/noticia/ordem-a-mercado-limitada-ou-stop-os-tipos-de-ordem-para-comprar-ether-com-reais>) - *03/12/2026*
+- [Reinaldo Neiva Ferreira é homenageado em solenidade pelo Dia do Policial Penal em Minas Gerais](<https://www.rcwtv.com.br/noticia/reinaldo-neiva-ferreira-e-homenageado-em-solenidade-pelo-dia-do-policial-penal-em-minas-gerais>) - *03/12/2026*
+- [JF Empregos abre novas vagas com salários de até R$ 2.430](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-novas-vagas-com-salarios-de-ate-r-2-430>) - *03/12/2026*
+- [Tribunal do Júri condena homem a 60 anos de prisão por feminicídio](<https://www.rcwtv.com.br/noticia/tribunal-do-juri-condena-homem-a-60-anos-de-prisao-por-feminicidio>) - *03/12/2026*
+- [Oneida Irigon é eleita presidenta do Conif para a gestão de 2027](<https://www.rcwtv.com.br/noticia/oneida-irigon-e-eleita-presidenta-do-conif-para-a-gestao-de-2027>) - *03/12/2026*
+
