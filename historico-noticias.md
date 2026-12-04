@@ -1907,3 +1907,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Paralisação afeta linhas de ônibus na área urbana e zona rural](<https://www.rcwtv.com.br/noticia/paralisacao-afeta-linhas-de-onibus-na-area-urbana-e-zona-rural>) - *04/12/2026*
 - [Câmara Municipal debate corredor de passagem em audiência pública](<https://www.rcwtv.com.br/noticia/camara-municipal-debate-corredor-de-passagem-em-audiencia-publica>) - *04/12/2026*
 
+### Atualização de 04/12/2026
+- [Juiz de Fora institui a Semana de Valorização e Proteção ao Agente](<https://www.rcwtv.com.br/noticia/juiz-de-fora-institui-a-semana-de-valorizacao-e-protecao-ao-agente>) - *04/12/2026*
+- [MPMG recorre contra envio de investigação da operação Epicentro](<https://www.rcwtv.com.br/noticia/mpmg-recorre-contra-envio-de-investigacao-da-operacao-epicentro>) - *04/12/2026*
+- [JF Empregos abre vagas com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-nesta-semana-88954>) - *04/12/2026*
+- [Profissionais de enfermagem marcam protesto em Juiz de Fora](<https://www.rcwtv.com.br/noticia/profissionais-de-enfermagem-marcam-protesto-em-juiz-de-fora>) - *04/12/2026*
+- [UFJF atualiza portal de notícias com cobertura institucional](<https://www.rcwtv.com.br/noticia/ufjf-atualiza-portal-de-noticias-com-cobertura-institucional-88952>) - *04/12/2026*
+- [MPMG recorre de decisão que enviou Operação Epicentro à Justiça Federal](<https://www.rcwtv.com.br/noticia/mpmg-recorre-de-decisao-que-enviou-operacao-epicentro-a-justica-federal>) - *04/12/2026*
+- [Marcos Torres Gervásio toma posse para segundo mandato na presidência do Crea-MG](<https://www.rcwtv.com.br/noticia/marcos-torres-gervasio-toma-posse-para-segundo-mandato-na-presidencia-do-crea-mg>) - *04/12/2026*
+- [Vereador Defende debate sobre problemas do transporte público](<https://www.rcwtv.com.br/noticia/vereador-defende-debate-sobre-problemas-do-transporte-publico>) - *04/12/2026*
+- [STJ fixa primeira tese em regime de relevância da questão federal](<https://www.rcwtv.com.br/noticia/stj-fixa-primeira-tese-em-regime-de-relevancia-da-questao-federal>) - *04/12/2026*
+- [Polícia Militar prende foragido da Justiça e dupla por tráfico de drogas na Zona da Mata](<https://www.rcwtv.com.br/noticia/policia-militar-prende-foragido-da-justica-e-dupla-por-trafico-de-drogas-na-zona-da-mata>) - *04/12/2026*
+- [Governo de Minas regulariza pagamento de advogados dativos e zera](<https://www.rcwtv.com.br/noticia/governo-de-minas-regulariza-pagamento-de-advogados-dativos-e-zera>) - *04/12/2026*
+- [Minas Gerais registra alta de casos de Covid-19 e avanço](<https://www.rcwtv.com.br/noticia/minas-gerais-registra-alta-de-casos-de-covid-19-e-avanco>) - *04/12/2026*
+- [Marina de SC atende a padrões internacionais e hasteia Bandeira Azul pela sexta temporada consecutiva](<https://www.rcwtv.com.br/noticia/marina-de-sc-atende-a-padroes-internacionais-e-hasteia-bandeira-azul-pela-sexta-temporada-consecutiva>) - *04/12/2026*
+- [Vice-governador eleito de Minas Gerais detalha desafios fiscais, corte de cargos e obras para Patos de Minas](<https://www.rcwtv.com.br/noticia/vice-governador-eleito-de-minas-gerais-detalha-desafios-fiscais-corte-de-cargos-e-obras-para-patos-de-minas>) - *04/12/2026*
+- [Academia superpremium inclui na mensalidade bar de shakes, banheiras de gelo, massagens e até cabeleireiro](<https://www.rcwtv.com.br/noticia/academia-superpremium-inclui-na-mensalidade-bar-de-shakes-banheiras-de-gelo-massagens-e-ate-cabeleireiro>) - *04/12/2026*
+

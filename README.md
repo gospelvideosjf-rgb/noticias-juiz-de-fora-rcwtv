@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Câmara Municipal leva atendimento e serviços gratuitos ao Parque](<https://www.rcwtv.com.br/noticia/camara-municipal-leva-atendimento-e-servicos-gratuitos-ao-parque>)
-- 📰 [Obras de macrodrenagem avançam em bairros de Juiz de Fora](<https://www.rcwtv.com.br/noticia/obras-de-macrodrenagem-avancam-em-bairros-de-juiz-de-fora>)
-- 📰 [Frente fria mantém instabilidade em Minas Gerais nesta sexta-feira](<https://www.rcwtv.com.br/noticia/frente-fria-mantem-instabilidade-em-minas-gerais-nesta-sexta-feira>)
-- 📰 [Câmara debate corredor de passagem em três vias de Juiz de Fora](<https://www.rcwtv.com.br/noticia/camara-debate-corredor-de-passagem-em-tres-vias-de-juiz-de-fora>)
-- 📰 [Teatro Paschoal Carlos Magno recebe espetáculo Luz, Luzia](<https://www.rcwtv.com.br/noticia/teatro-paschoal-carlos-magno-recebe-espetaculo-luz-luzia>)
-- 📰 [Transporte coletivo de Juiz de Fora tem novos horários a partir desta](<https://www.rcwtv.com.br/noticia/transporte-coletivo-de-juiz-de-fora-tem-novos-horarios-a-partir-desta>)
-- 📰 [Câmara de Juiz de Fora debate propostas para ampliar inclusão](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-debate-propostas-para-ampliar-inclusao>)
-- 📰 [Sala do Empreendedor de Juiz de Fora conquista Selo Ouro](<https://www.rcwtv.com.br/noticia/sala-do-empreendedor-de-juiz-de-fora-conquista-selo-ouro>)
-- 📰 [IF Sudeste MG abre inscrições para curso online de Python](<https://www.rcwtv.com.br/noticia/if-sudeste-mg-abre-inscricoes-para-curso-online-de-python>)
-- 📰 [Prazo para cadastro nos Cursos Populares para Concursos termina nesta](<https://www.rcwtv.com.br/noticia/prazo-para-cadastro-nos-cursos-populares-para-concursos-termina-nesta>)
+- 📰 [Juiz de Fora institui a Semana de Valorização e Proteção ao Agente](<https://www.rcwtv.com.br/noticia/juiz-de-fora-institui-a-semana-de-valorizacao-e-protecao-ao-agente>)
+- 📰 [MPMG recorre contra envio de investigação da operação Epicentro](<https://www.rcwtv.com.br/noticia/mpmg-recorre-contra-envio-de-investigacao-da-operacao-epicentro>)
+- 📰 [JF Empregos abre vagas com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-nesta-semana-88954>)
+- 📰 [Profissionais de enfermagem marcam protesto em Juiz de Fora](<https://www.rcwtv.com.br/noticia/profissionais-de-enfermagem-marcam-protesto-em-juiz-de-fora>)
+- 📰 [UFJF atualiza portal de notícias com cobertura institucional](<https://www.rcwtv.com.br/noticia/ufjf-atualiza-portal-de-noticias-com-cobertura-institucional-88952>)
+- 📰 [MPMG recorre de decisão que enviou Operação Epicentro à Justiça Federal](<https://www.rcwtv.com.br/noticia/mpmg-recorre-de-decisao-que-enviou-operacao-epicentro-a-justica-federal>)
+- 📰 [Marcos Torres Gervásio toma posse para segundo mandato na presidência do Crea-MG](<https://www.rcwtv.com.br/noticia/marcos-torres-gervasio-toma-posse-para-segundo-mandato-na-presidencia-do-crea-mg>)
+- 📰 [Vereador Defende debate sobre problemas do transporte público](<https://www.rcwtv.com.br/noticia/vereador-defende-debate-sobre-problemas-do-transporte-publico>)
+- 📰 [STJ fixa primeira tese em regime de relevância da questão federal](<https://www.rcwtv.com.br/noticia/stj-fixa-primeira-tese-em-regime-de-relevancia-da-questao-federal>)
+- 📰 [Polícia Militar prende foragido da Justiça e dupla por tráfico de drogas na Zona da Mata](<https://www.rcwtv.com.br/noticia/policia-militar-prende-foragido-da-justica-e-dupla-por-trafico-de-drogas-na-zona-da-mata>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
