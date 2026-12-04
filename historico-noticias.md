@@ -1890,3 +1890,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Tribunal do Júri condena homem a 60 anos de prisão por feminicídio](<https://www.rcwtv.com.br/noticia/tribunal-do-juri-condena-homem-a-60-anos-de-prisao-por-feminicidio>) - *03/12/2026*
 - [Oneida Irigon é eleita presidenta do Conif para a gestão de 2027](<https://www.rcwtv.com.br/noticia/oneida-irigon-e-eleita-presidenta-do-conif-para-a-gestao-de-2027>) - *03/12/2026*
 
+### Atualização de 04/12/2026
+- [Câmara Municipal leva atendimento e serviços gratuitos ao Parque](<https://www.rcwtv.com.br/noticia/camara-municipal-leva-atendimento-e-servicos-gratuitos-ao-parque>) - *04/12/2026*
+- [Obras de macrodrenagem avançam em bairros de Juiz de Fora](<https://www.rcwtv.com.br/noticia/obras-de-macrodrenagem-avancam-em-bairros-de-juiz-de-fora>) - *04/12/2026*
+- [Frente fria mantém instabilidade em Minas Gerais nesta sexta-feira](<https://www.rcwtv.com.br/noticia/frente-fria-mantem-instabilidade-em-minas-gerais-nesta-sexta-feira>) - *04/12/2026*
+- [Câmara debate corredor de passagem em três vias de Juiz de Fora](<https://www.rcwtv.com.br/noticia/camara-debate-corredor-de-passagem-em-tres-vias-de-juiz-de-fora>) - *04/12/2026*
+- [Teatro Paschoal Carlos Magno recebe espetáculo Luz, Luzia](<https://www.rcwtv.com.br/noticia/teatro-paschoal-carlos-magno-recebe-espetaculo-luz-luzia>) - *04/12/2026*
+- [Transporte coletivo de Juiz de Fora tem novos horários a partir desta](<https://www.rcwtv.com.br/noticia/transporte-coletivo-de-juiz-de-fora-tem-novos-horarios-a-partir-desta>) - *04/12/2026*
+- [Câmara de Juiz de Fora debate propostas para ampliar inclusão](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-debate-propostas-para-ampliar-inclusao>) - *04/12/2026*
+- [Sala do Empreendedor de Juiz de Fora conquista Selo Ouro](<https://www.rcwtv.com.br/noticia/sala-do-empreendedor-de-juiz-de-fora-conquista-selo-ouro>) - *04/12/2026*
+- [IF Sudeste MG abre inscrições para curso online de Python](<https://www.rcwtv.com.br/noticia/if-sudeste-mg-abre-inscricoes-para-curso-online-de-python>) - *04/12/2026*
+- [Prazo para cadastro nos Cursos Populares para Concursos termina nesta](<https://www.rcwtv.com.br/noticia/prazo-para-cadastro-nos-cursos-populares-para-concursos-termina-nesta>) - *04/12/2026*
+- [Frente fria traz chuva forte e máxima de 20°C no fim de semana](<https://www.rcwtv.com.br/noticia/frente-fria-traz-chuva-forte-e-maxima-de-20-c-no-fim-de-semana>) - *04/12/2026*
+- [CPI da Saúde em Juiz de Fora investiga emendas impositivas](<https://www.rcwtv.com.br/noticia/cpi-da-saude-em-juiz-de-fora-investiga-emendas-impositivas>) - *04/12/2026*
+- [Juiz de Fora registra queda na coleta de embalagens de agrotóxicos](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-queda-na-coleta-de-embalagens-de-agrotoxicos>) - *04/12/2026*
+- [Paralisação afeta linhas de ônibus na área urbana e zona rural](<https://www.rcwtv.com.br/noticia/paralisacao-afeta-linhas-de-onibus-na-area-urbana-e-zona-rural>) - *04/12/2026*
+- [Câmara Municipal debate corredor de passagem em audiência pública](<https://www.rcwtv.com.br/noticia/camara-municipal-debate-corredor-de-passagem-em-audiencia-publica>) - *04/12/2026*
+
