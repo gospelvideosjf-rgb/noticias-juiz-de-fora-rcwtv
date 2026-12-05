@@ -1924,3 +1924,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Vice-governador eleito de Minas Gerais detalha desafios fiscais, corte de cargos e obras para Patos de Minas](<https://www.rcwtv.com.br/noticia/vice-governador-eleito-de-minas-gerais-detalha-desafios-fiscais-corte-de-cargos-e-obras-para-patos-de-minas>) - *04/12/2026*
 - [Academia superpremium inclui na mensalidade bar de shakes, banheiras de gelo, massagens e até cabeleireiro](<https://www.rcwtv.com.br/noticia/academia-superpremium-inclui-na-mensalidade-bar-de-shakes-banheiras-de-gelo-massagens-e-ate-cabeleireiro>) - *04/12/2026*
 
+### Atualização de 04/12/2026
+- [Guarda Municipal atinge 15 mil ações em Juiz de Fora em 2026](<https://www.rcwtv.com.br/noticia/guarda-municipal-atinge-15-mil-acoes-em-juiz-de-fora-em-2026>) - *04/12/2026*
+- [Carro bate em veículo parado e tomba na avenida Darcy Vargas](<https://www.rcwtv.com.br/noticia/carro-bate-em-veiculo-parado-e-tomba-na-avenida-darcy-vargas>) - *04/12/2026*
+- [Coral Negro Àkórin estreia espetáculo gratuito em Juiz de Fora](<https://www.rcwtv.com.br/noticia/coral-negro-akorin-estreia-espetaculo-gratuito-em-juiz-de-fora>) - *04/12/2026*
+- [Colisão envolvendo carreta, carro e caminhonete dificulta trecho da MG-133](<https://www.rcwtv.com.br/noticia/colisao-envolvendo-carreta-carro-e-caminhonete-dificulta-trecho-da-mg-133>) - *04/12/2026*
+- [Maternidade Odete Valadares mantém título de Hospital Amigo](<https://www.rcwtv.com.br/noticia/maternidade-odete-valadares-mantem-titulo-de-hospital-amigo>) - *04/12/2026*
+- [Solução Redes de Proteção orienta sobre testes e segurança](<https://www.rcwtv.com.br/noticia/solucao-redes-de-protecao-orienta-sobre-testes-e-seguranca>) - *04/12/2026*
+- [Juiz de Fora cria Semana de Conscientização sobre o Lúpus em maio](<https://www.rcwtv.com.br/noticia/juiz-de-fora-cria-semana-de-conscientizacao-sobre-o-lupus-em-maio>) - *04/12/2026*
+- [Minissérie Zangadas debate raiva feminina em sessão no Cinema Alameda](<https://www.rcwtv.com.br/noticia/minisserie-zangadas-debate-raiva-feminina-em-sessao-no-cinema-alameda>) - *04/12/2026*
+- [JF Empregos abre vagas com salários de até R$ 4 mil nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-4-mil-nesta-semana>) - *04/12/2026*
+- [Clique no estádio e debate nas redes: Sandy solicita remoção de imagens após filho aparecer ao lado de Neymar na Vila Belmiro](<https://www.rcwtv.com.br/noticia/clique-no-estadio-e-debate-nas-redes-sandy-solicita-remocao-de-imagens-apos-filho-aparecer-ao-lado-de-neymar-na-vila-belmiro>) - *04/12/2026*
+- [Feriado da Imaculada Conceição altera funcionamento de serviços](<https://www.rcwtv.com.br/noticia/feriado-da-imaculada-conceicao-altera-funcionamento-de-servicos>) - *04/12/2026*
+- [Agenda cultural reúne dezenas de eventos no fim de semana](<https://www.rcwtv.com.br/noticia/agenda-cultural-reune-dezenas-de-eventos-no-fim-de-semana>) - *04/12/2026*
+- [Resumo do Dia em Juiz de Fora (04/12): educação, Câmara e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-04-12-educacao-camara-e-vagas>) - *04/12/2026*
+- [Câmara analisa censo escolar para incluir deficientes em Juiz de Fora](<https://www.rcwtv.com.br/noticia/camara-analisa-censo-escolar-para-incluir-deficientes-em-juiz-de-fora>) - *04/12/2026*
+- [Mercado Central ganha iluminação inédita e Papai Noel no Natal](<https://www.rcwtv.com.br/noticia/mercado-central-ganha-iluminacao-inedita-e-papai-noel-no-natal>) - *04/12/2026*
+

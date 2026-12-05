@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Juiz de Fora institui a Semana de Valorização e Proteção ao Agente](<https://www.rcwtv.com.br/noticia/juiz-de-fora-institui-a-semana-de-valorizacao-e-protecao-ao-agente>)
-- 📰 [MPMG recorre contra envio de investigação da operação Epicentro](<https://www.rcwtv.com.br/noticia/mpmg-recorre-contra-envio-de-investigacao-da-operacao-epicentro>)
-- 📰 [JF Empregos abre vagas com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-nesta-semana-88954>)
-- 📰 [Profissionais de enfermagem marcam protesto em Juiz de Fora](<https://www.rcwtv.com.br/noticia/profissionais-de-enfermagem-marcam-protesto-em-juiz-de-fora>)
-- 📰 [UFJF atualiza portal de notícias com cobertura institucional](<https://www.rcwtv.com.br/noticia/ufjf-atualiza-portal-de-noticias-com-cobertura-institucional-88952>)
-- 📰 [MPMG recorre de decisão que enviou Operação Epicentro à Justiça Federal](<https://www.rcwtv.com.br/noticia/mpmg-recorre-de-decisao-que-enviou-operacao-epicentro-a-justica-federal>)
-- 📰 [Marcos Torres Gervásio toma posse para segundo mandato na presidência do Crea-MG](<https://www.rcwtv.com.br/noticia/marcos-torres-gervasio-toma-posse-para-segundo-mandato-na-presidencia-do-crea-mg>)
-- 📰 [Vereador Defende debate sobre problemas do transporte público](<https://www.rcwtv.com.br/noticia/vereador-defende-debate-sobre-problemas-do-transporte-publico>)
-- 📰 [STJ fixa primeira tese em regime de relevância da questão federal](<https://www.rcwtv.com.br/noticia/stj-fixa-primeira-tese-em-regime-de-relevancia-da-questao-federal>)
-- 📰 [Polícia Militar prende foragido da Justiça e dupla por tráfico de drogas na Zona da Mata](<https://www.rcwtv.com.br/noticia/policia-militar-prende-foragido-da-justica-e-dupla-por-trafico-de-drogas-na-zona-da-mata>)
+- 📰 [Guarda Municipal atinge 15 mil ações em Juiz de Fora em 2026](<https://www.rcwtv.com.br/noticia/guarda-municipal-atinge-15-mil-acoes-em-juiz-de-fora-em-2026>)
+- 📰 [Carro bate em veículo parado e tomba na avenida Darcy Vargas](<https://www.rcwtv.com.br/noticia/carro-bate-em-veiculo-parado-e-tomba-na-avenida-darcy-vargas>)
+- 📰 [Coral Negro Àkórin estreia espetáculo gratuito em Juiz de Fora](<https://www.rcwtv.com.br/noticia/coral-negro-akorin-estreia-espetaculo-gratuito-em-juiz-de-fora>)
+- 📰 [Colisão envolvendo carreta, carro e caminhonete dificulta trecho da MG-133](<https://www.rcwtv.com.br/noticia/colisao-envolvendo-carreta-carro-e-caminhonete-dificulta-trecho-da-mg-133>)
+- 📰 [Maternidade Odete Valadares mantém título de Hospital Amigo](<https://www.rcwtv.com.br/noticia/maternidade-odete-valadares-mantem-titulo-de-hospital-amigo>)
+- 📰 [Solução Redes de Proteção orienta sobre testes e segurança](<https://www.rcwtv.com.br/noticia/solucao-redes-de-protecao-orienta-sobre-testes-e-seguranca>)
+- 📰 [Juiz de Fora cria Semana de Conscientização sobre o Lúpus em maio](<https://www.rcwtv.com.br/noticia/juiz-de-fora-cria-semana-de-conscientizacao-sobre-o-lupus-em-maio>)
+- 📰 [Minissérie Zangadas debate raiva feminina em sessão no Cinema Alameda](<https://www.rcwtv.com.br/noticia/minisserie-zangadas-debate-raiva-feminina-em-sessao-no-cinema-alameda>)
+- 📰 [JF Empregos abre vagas com salários de até R$ 4 mil nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-4-mil-nesta-semana>)
+- 📰 [Clique no estádio e debate nas redes: Sandy solicita remoção de imagens após filho aparecer ao lado de Neymar na Vila Belmiro](<https://www.rcwtv.com.br/noticia/clique-no-estadio-e-debate-nas-redes-sandy-solicita-remocao-de-imagens-apos-filho-aparecer-ao-lado-de-neymar-na-vila-belmiro>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
