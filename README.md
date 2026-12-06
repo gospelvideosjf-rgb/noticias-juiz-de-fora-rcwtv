@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Pesquisa avalia a gestão do governo da Margarida Salomão](<https://www.rcwtv.com.br/noticia/pesquisa-avalia-a-gestao-do-governo-da-margarida-salomao>)
-- 📰 [Portal abre novas vagas de emprego na Zona da Mata](<https://www.rcwtv.com.br/noticia/portal-abre-novas-vagas-de-emprego-na-zona-da-mata>)
-- 📰 [Resumo do Dia em Juiz de Fora (05/12): PISM 2027 e acidente na BR-040](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-05-12-pism-2027-e-acidente-na-br-040>)
-- 📰 [Resumo do Dia em Juiz de Fora (05/12): trânsito do PISM](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-05-12-transito-do-pism>)
-- 📰 [Lixo acumulado em frente a estabelecimento em Juiz de Fora revolta](<https://www.rcwtv.com.br/noticia/lixo-acumulado-em-frente-a-estabelecimento-em-juiz-de-fora-revolta>)
-- 📰 [Dezembro terá chuva frequente e volumes acima da média](<https://www.rcwtv.com.br/noticia/dezembro-tera-chuva-frequente-e-volumes-acima-da-media>)
-- 📰 [Acidente com ônibus na BR-040 deixa vítimas e alta hospitalar](<https://www.rcwtv.com.br/noticia/acidente-com-onibus-na-br-040-deixa-vitimas-e-alta-hospitalar>)
-- 📰 [Cerco às canetas emagrecedoras envolve regras da Anvisa, ação do MP e investigação da PF](<https://www.rcwtv.com.br/noticia/cerco-as-canetas-emagrecedoras-envolve-regras-da-anvisa-acao-do-mp-e-investigacao-da-pf>)
-- 📰 [Alexandre de Moraes vota a favor da Lei da Dosimetria](<https://www.rcwtv.com.br/noticia/alexandre-de-moraes-vota-a-favor-da-lei-da-dosimetria>)
-- 📰 [Norris lidera o TL3 em Abu Dhabi; Bortoleto no top 10.](<https://www.rcwtv.com.br/noticia/norris-lidera-o-tl3-em-abu-dhabi-bortoleto-no-top-10>)
+- 📰 [Cássia Menezes é eleita vice-presidente da Amirt e marca história](<https://www.rcwtv.com.br/noticia/cassia-menezes-e-eleita-vice-presidente-da-amirt-e-marca-historia>)
+- 📰 [Pouso Alegre recebe novo hospital com investimento de R$ 200 milhões](<https://www.rcwtv.com.br/noticia/pouso-alegre-recebe-novo-hospital-com-investimento-de-r-200-milhoes>)
+- 📰 [Será? História de homem que pediu divórcio após achar que ganhou R$ 20 milhões, mas era R$ 20, viraliza nas redes](<https://www.rcwtv.com.br/noticia/sera-historia-de-homem-que-pediu-divorcio-apos-achar-que-ganhou-r-20-milhoes-mas-era-r-20-viraliza-nas-redes>)
+- 📰 [Prefeitura de Ipatinga confirma contratação da Copasa para saneamento](<https://www.rcwtv.com.br/noticia/prefeitura-de-ipatinga-confirma-contratacao-da-copasa-para-saneamento>)
+- 📰 [Cesama realiza interligação de rede de água no bairro Mariano](<https://www.rcwtv.com.br/noticia/cesama-realiza-interligacao-de-rede-de-agua-no-bairro-mariano>)
+- 📰 [Pobreza em Minas Gerais recua para 19,1% e atinge menor patamar](<https://www.rcwtv.com.br/noticia/pobreza-em-minas-gerais-recua-para-19-1-e-atinge-menor-patamar>)
+- 📰 [Pism 2027 encerra provas hoje; veja gabarito, notas e abstenção](<https://www.rcwtv.com.br/noticia/pism-2027-encerra-provas-hoje-veja-gabarito-notas-e-abstencao>)
+- 📰 [Chuva em Juiz de Fora passa de 440 mm em 30 dias; veja a previsão](<https://www.rcwtv.com.br/noticia/chuva-em-juiz-de-fora-passa-de-440-mm-em-30-dias-veja-a-previsao>)
+- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.500](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-500>)
+- 📰 [Hipódromo Ferreira Lage marcou o passado do bairro Santa Terezinha](<https://www.rcwtv.com.br/noticia/hipodromo-ferreira-lage-marcou-o-passado-do-bairro-santa-terezinha>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

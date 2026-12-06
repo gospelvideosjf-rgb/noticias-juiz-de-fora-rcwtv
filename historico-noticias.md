@@ -1958,3 +1958,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Atualizar celular e computador: por que adiar abre brechas](<https://www.rcwtv.com.br/noticia/atualizar-celular-e-computador-por-que-adiar-abre-brechas>) - *05/12/2026*
 - [Rua José Calil Ahouagi poderá ficar livre da Área Azul](<https://www.rcwtv.com.br/noticia/rua-jose-calil-ahouagi-podera-ficar-livre-da-area-azul>) - *05/12/2026*
 
+### Atualização de 06/12/2026
+- [Cássia Menezes é eleita vice-presidente da Amirt e marca história](<https://www.rcwtv.com.br/noticia/cassia-menezes-e-eleita-vice-presidente-da-amirt-e-marca-historia>) - *06/12/2026*
+- [Pouso Alegre recebe novo hospital com investimento de R$ 200 milhões](<https://www.rcwtv.com.br/noticia/pouso-alegre-recebe-novo-hospital-com-investimento-de-r-200-milhoes>) - *06/12/2026*
+- [Será? História de homem que pediu divórcio após achar que ganhou R$ 20 milhões, mas era R$ 20, viraliza nas redes](<https://www.rcwtv.com.br/noticia/sera-historia-de-homem-que-pediu-divorcio-apos-achar-que-ganhou-r-20-milhoes-mas-era-r-20-viraliza-nas-redes>) - *06/12/2026*
+- [Prefeitura de Ipatinga confirma contratação da Copasa para saneamento](<https://www.rcwtv.com.br/noticia/prefeitura-de-ipatinga-confirma-contratacao-da-copasa-para-saneamento>) - *06/12/2026*
+- [Cesama realiza interligação de rede de água no bairro Mariano](<https://www.rcwtv.com.br/noticia/cesama-realiza-interligacao-de-rede-de-agua-no-bairro-mariano>) - *06/12/2026*
+- [Pobreza em Minas Gerais recua para 19,1% e atinge menor patamar](<https://www.rcwtv.com.br/noticia/pobreza-em-minas-gerais-recua-para-19-1-e-atinge-menor-patamar>) - *06/12/2026*
+- [Pism 2027 encerra provas hoje; veja gabarito, notas e abstenção](<https://www.rcwtv.com.br/noticia/pism-2027-encerra-provas-hoje-veja-gabarito-notas-e-abstencao>) - *06/12/2026*
+- [Chuva em Juiz de Fora passa de 440 mm em 30 dias; veja a previsão](<https://www.rcwtv.com.br/noticia/chuva-em-juiz-de-fora-passa-de-440-mm-em-30-dias-veja-a-previsao>) - *06/12/2026*
+- [JF Empregos abre oportunidades com salários de até R$ 2.500](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-500>) - *06/12/2026*
+- [Hipódromo Ferreira Lage marcou o passado do bairro Santa Terezinha](<https://www.rcwtv.com.br/noticia/hipodromo-ferreira-lage-marcou-o-passado-do-bairro-santa-terezinha>) - *06/12/2026*
+- [JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-89043>) - *06/12/2026*
+- [Obra de Pablo Picasso desaparecida ganha repercussão na Europa](<https://www.rcwtv.com.br/noticia/obra-de-pablo-picasso-desaparecida-ganha-repercussao-na-europa>) - *06/12/2026*
+- [Brasil transforma o sábado em pista de corrida](<https://www.rcwtv.com.br/noticia/brasil-transforma-o-sabado-em-pista-de-corrida>) - *06/12/2026*
+- [Portal JF Empregos abre vagas com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000>) - *06/12/2026*
+- [Palmeiras busca o pentacampeonato da Copa do Brasil em decisão contra o Grêmio](<https://www.rcwtv.com.br/noticia/palmeiras-busca-o-pentacampeonato-da-copa-do-brasil-em-decisao-contra-o-gremio>) - *06/12/2026*
+
