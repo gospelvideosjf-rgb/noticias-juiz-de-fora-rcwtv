@@ -1941,3 +1941,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Câmara analisa censo escolar para incluir deficientes em Juiz de Fora](<https://www.rcwtv.com.br/noticia/camara-analisa-censo-escolar-para-incluir-deficientes-em-juiz-de-fora>) - *04/12/2026*
 - [Mercado Central ganha iluminação inédita e Papai Noel no Natal](<https://www.rcwtv.com.br/noticia/mercado-central-ganha-iluminacao-inedita-e-papai-noel-no-natal>) - *04/12/2026*
 
+### Atualização de 05/12/2026
+- [Pesquisa avalia a gestão do governo da Margarida Salomão](<https://www.rcwtv.com.br/noticia/pesquisa-avalia-a-gestao-do-governo-da-margarida-salomao>) - *05/12/2026*
+- [Portal abre novas vagas de emprego na Zona da Mata](<https://www.rcwtv.com.br/noticia/portal-abre-novas-vagas-de-emprego-na-zona-da-mata>) - *05/12/2026*
+- [Resumo do Dia em Juiz de Fora (05/12): PISM 2027 e acidente na BR-040](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-05-12-pism-2027-e-acidente-na-br-040>) - *05/12/2026*
+- [Resumo do Dia em Juiz de Fora (05/12): trânsito do PISM](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-05-12-transito-do-pism>) - *05/12/2026*
+- [Lixo acumulado em frente a estabelecimento em Juiz de Fora revolta](<https://www.rcwtv.com.br/noticia/lixo-acumulado-em-frente-a-estabelecimento-em-juiz-de-fora-revolta>) - *05/12/2026*
+- [Dezembro terá chuva frequente e volumes acima da média](<https://www.rcwtv.com.br/noticia/dezembro-tera-chuva-frequente-e-volumes-acima-da-media>) - *05/12/2026*
+- [Acidente com ônibus na BR-040 deixa vítimas e alta hospitalar](<https://www.rcwtv.com.br/noticia/acidente-com-onibus-na-br-040-deixa-vitimas-e-alta-hospitalar>) - *05/12/2026*
+- [Cerco às canetas emagrecedoras envolve regras da Anvisa, ação do MP e investigação da PF](<https://www.rcwtv.com.br/noticia/cerco-as-canetas-emagrecedoras-envolve-regras-da-anvisa-acao-do-mp-e-investigacao-da-pf>) - *05/12/2026*
+- [Alexandre de Moraes vota a favor da Lei da Dosimetria](<https://www.rcwtv.com.br/noticia/alexandre-de-moraes-vota-a-favor-da-lei-da-dosimetria>) - *05/12/2026*
+- [Norris lidera o TL3 em Abu Dhabi; Bortoleto no top 10.](<https://www.rcwtv.com.br/noticia/norris-lidera-o-tl3-em-abu-dhabi-bortoleto-no-top-10>) - *05/12/2026*
+- [Webinar gratuito mostra como corretores brasileiros podem vender imóveis no Paraguai e receber comissão em dólar](<https://www.rcwtv.com.br/noticia/webinar-gratuito-mostra-como-corretores-brasileiros-podem-vender-imoveis-no-paraguai-e-receber-comissao-em-dolar>) - *05/12/2026*
+- [A jornada do tetra: como o Palmeiras chegou a Montevidéu](<https://www.rcwtv.com.br/noticia/a-jornada-do-tetra-como-o-palmeiras-chegou-a-montevideu>) - *05/12/2026*
+- [Grave acidente deixa 4 mortos na madrugada deste sábado (5)](<https://www.rcwtv.com.br/noticia/grave-acidente-deixa-4-mortos-na-madrugada-deste-sabado-5>) - *05/12/2026*
+- [Atualizar celular e computador: por que adiar abre brechas](<https://www.rcwtv.com.br/noticia/atualizar-celular-e-computador-por-que-adiar-abre-brechas>) - *05/12/2026*
+- [Rua José Calil Ahouagi poderá ficar livre da Área Azul](<https://www.rcwtv.com.br/noticia/rua-jose-calil-ahouagi-podera-ficar-livre-da-area-azul>) - *05/12/2026*
+

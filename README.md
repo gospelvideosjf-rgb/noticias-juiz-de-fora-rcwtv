@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Guarda Municipal atinge 15 mil ações em Juiz de Fora em 2026](<https://www.rcwtv.com.br/noticia/guarda-municipal-atinge-15-mil-acoes-em-juiz-de-fora-em-2026>)
-- 📰 [Carro bate em veículo parado e tomba na avenida Darcy Vargas](<https://www.rcwtv.com.br/noticia/carro-bate-em-veiculo-parado-e-tomba-na-avenida-darcy-vargas>)
-- 📰 [Coral Negro Àkórin estreia espetáculo gratuito em Juiz de Fora](<https://www.rcwtv.com.br/noticia/coral-negro-akorin-estreia-espetaculo-gratuito-em-juiz-de-fora>)
-- 📰 [Colisão envolvendo carreta, carro e caminhonete dificulta trecho da MG-133](<https://www.rcwtv.com.br/noticia/colisao-envolvendo-carreta-carro-e-caminhonete-dificulta-trecho-da-mg-133>)
-- 📰 [Maternidade Odete Valadares mantém título de Hospital Amigo](<https://www.rcwtv.com.br/noticia/maternidade-odete-valadares-mantem-titulo-de-hospital-amigo>)
-- 📰 [Solução Redes de Proteção orienta sobre testes e segurança](<https://www.rcwtv.com.br/noticia/solucao-redes-de-protecao-orienta-sobre-testes-e-seguranca>)
-- 📰 [Juiz de Fora cria Semana de Conscientização sobre o Lúpus em maio](<https://www.rcwtv.com.br/noticia/juiz-de-fora-cria-semana-de-conscientizacao-sobre-o-lupus-em-maio>)
-- 📰 [Minissérie Zangadas debate raiva feminina em sessão no Cinema Alameda](<https://www.rcwtv.com.br/noticia/minisserie-zangadas-debate-raiva-feminina-em-sessao-no-cinema-alameda>)
-- 📰 [JF Empregos abre vagas com salários de até R$ 4 mil nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-4-mil-nesta-semana>)
-- 📰 [Clique no estádio e debate nas redes: Sandy solicita remoção de imagens após filho aparecer ao lado de Neymar na Vila Belmiro](<https://www.rcwtv.com.br/noticia/clique-no-estadio-e-debate-nas-redes-sandy-solicita-remocao-de-imagens-apos-filho-aparecer-ao-lado-de-neymar-na-vila-belmiro>)
+- 📰 [Pesquisa avalia a gestão do governo da Margarida Salomão](<https://www.rcwtv.com.br/noticia/pesquisa-avalia-a-gestao-do-governo-da-margarida-salomao>)
+- 📰 [Portal abre novas vagas de emprego na Zona da Mata](<https://www.rcwtv.com.br/noticia/portal-abre-novas-vagas-de-emprego-na-zona-da-mata>)
+- 📰 [Resumo do Dia em Juiz de Fora (05/12): PISM 2027 e acidente na BR-040](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-05-12-pism-2027-e-acidente-na-br-040>)
+- 📰 [Resumo do Dia em Juiz de Fora (05/12): trânsito do PISM](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-05-12-transito-do-pism>)
+- 📰 [Lixo acumulado em frente a estabelecimento em Juiz de Fora revolta](<https://www.rcwtv.com.br/noticia/lixo-acumulado-em-frente-a-estabelecimento-em-juiz-de-fora-revolta>)
+- 📰 [Dezembro terá chuva frequente e volumes acima da média](<https://www.rcwtv.com.br/noticia/dezembro-tera-chuva-frequente-e-volumes-acima-da-media>)
+- 📰 [Acidente com ônibus na BR-040 deixa vítimas e alta hospitalar](<https://www.rcwtv.com.br/noticia/acidente-com-onibus-na-br-040-deixa-vitimas-e-alta-hospitalar>)
+- 📰 [Cerco às canetas emagrecedoras envolve regras da Anvisa, ação do MP e investigação da PF](<https://www.rcwtv.com.br/noticia/cerco-as-canetas-emagrecedoras-envolve-regras-da-anvisa-acao-do-mp-e-investigacao-da-pf>)
+- 📰 [Alexandre de Moraes vota a favor da Lei da Dosimetria](<https://www.rcwtv.com.br/noticia/alexandre-de-moraes-vota-a-favor-da-lei-da-dosimetria>)
+- 📰 [Norris lidera o TL3 em Abu Dhabi; Bortoleto no top 10.](<https://www.rcwtv.com.br/noticia/norris-lidera-o-tl3-em-abu-dhabi-bortoleto-no-top-10>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
