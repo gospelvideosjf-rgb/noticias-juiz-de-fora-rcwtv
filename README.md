@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Cássia Menezes é eleita vice-presidente da Amirt e marca história](<https://www.rcwtv.com.br/noticia/cassia-menezes-e-eleita-vice-presidente-da-amirt-e-marca-historia>)
-- 📰 [Pouso Alegre recebe novo hospital com investimento de R$ 200 milhões](<https://www.rcwtv.com.br/noticia/pouso-alegre-recebe-novo-hospital-com-investimento-de-r-200-milhoes>)
-- 📰 [Será? História de homem que pediu divórcio após achar que ganhou R$ 20 milhões, mas era R$ 20, viraliza nas redes](<https://www.rcwtv.com.br/noticia/sera-historia-de-homem-que-pediu-divorcio-apos-achar-que-ganhou-r-20-milhoes-mas-era-r-20-viraliza-nas-redes>)
-- 📰 [Prefeitura de Ipatinga confirma contratação da Copasa para saneamento](<https://www.rcwtv.com.br/noticia/prefeitura-de-ipatinga-confirma-contratacao-da-copasa-para-saneamento>)
-- 📰 [Cesama realiza interligação de rede de água no bairro Mariano](<https://www.rcwtv.com.br/noticia/cesama-realiza-interligacao-de-rede-de-agua-no-bairro-mariano>)
-- 📰 [Pobreza em Minas Gerais recua para 19,1% e atinge menor patamar](<https://www.rcwtv.com.br/noticia/pobreza-em-minas-gerais-recua-para-19-1-e-atinge-menor-patamar>)
-- 📰 [Pism 2027 encerra provas hoje; veja gabarito, notas e abstenção](<https://www.rcwtv.com.br/noticia/pism-2027-encerra-provas-hoje-veja-gabarito-notas-e-abstencao>)
-- 📰 [Chuva em Juiz de Fora passa de 440 mm em 30 dias; veja a previsão](<https://www.rcwtv.com.br/noticia/chuva-em-juiz-de-fora-passa-de-440-mm-em-30-dias-veja-a-previsao>)
-- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.500](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-500>)
-- 📰 [Hipódromo Ferreira Lage marcou o passado do bairro Santa Terezinha](<https://www.rcwtv.com.br/noticia/hipodromo-ferreira-lage-marcou-o-passado-do-bairro-santa-terezinha>)
+- 📰 [UFJF conclui as provas do Pism com orientações sobre desempenho](<https://www.rcwtv.com.br/noticia/ufjf-conclui-as-provas-do-pism-com-orientacoes-sobre-desempenho>)
+- 📰 [Nanuque entra na mira de nova unidade industrial da BYD em Minas](<https://www.rcwtv.com.br/noticia/nanuque-entra-na-mira-de-nova-unidade-industrial-da-byd-em-minas>)
+- 📰 [Resumo do Dia em Juiz de Fora (06/12): chuva, PISM e caso Picasso](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-06-12-chuva-pism-e-caso-picasso>)
+- 📰 [UFJF encerra provas do Pism com temas atuais e define datas](<https://www.rcwtv.com.br/noticia/ufjf-encerra-provas-do-pism-com-temas-atuais-e-define-datas>)
+- 📰 [Minas Gerais pode receber R$ 7 bilhões em investimentos de energia](<https://www.rcwtv.com.br/noticia/minas-gerais-pode-receber-r-7-bilhoes-em-investimentos-de-energia>)
+- 📰 [Latam confirma voos diários entre o Vale do Aço e Guarulhos a partir](<https://www.rcwtv.com.br/noticia/latam-confirma-voos-diarios-entre-o-vale-do-aco-e-guarulhos-a-partir>)
+- 📰 [Aeroporto de Uberlândia supera 1 milhão de passageiros até outubro](<https://www.rcwtv.com.br/noticia/aeroporto-de-uberlandia-supera-1-milhao-de-passageiros-ate-outubro>)
+- 📰 [Concurso de charcutaria premia produtores da Zona da Mata](<https://www.rcwtv.com.br/noticia/concurso-de-charcutaria-premia-produtores-da-zona-da-mata>)
+- 📰 [Juiz de Fora registra 4.152 pessoas em acompanhamento para HIV/Aids](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-4-152-pessoas-em-acompanhamento-para-hiv-aids>)
+- 📰 [Rio Paraibuna atinge 3,31 metros e supera o dobro do nível normal](<https://www.rcwtv.com.br/noticia/rio-paraibuna-atinge-3-31-metros-e-supera-o-dobro-do-nivel-normal>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

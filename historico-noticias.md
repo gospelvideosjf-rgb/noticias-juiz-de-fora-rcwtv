@@ -1975,3 +1975,16 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Portal JF Empregos abre vagas com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000>) - *06/12/2026*
 - [Palmeiras busca o pentacampeonato da Copa do Brasil em decisão contra o Grêmio](<https://www.rcwtv.com.br/noticia/palmeiras-busca-o-pentacampeonato-da-copa-do-brasil-em-decisao-contra-o-gremio>) - *06/12/2026*
 
+### Atualização de 06/12/2026
+- [UFJF conclui as provas do Pism com orientações sobre desempenho](<https://www.rcwtv.com.br/noticia/ufjf-conclui-as-provas-do-pism-com-orientacoes-sobre-desempenho>) - *06/12/2026*
+- [Nanuque entra na mira de nova unidade industrial da BYD em Minas](<https://www.rcwtv.com.br/noticia/nanuque-entra-na-mira-de-nova-unidade-industrial-da-byd-em-minas>) - *06/12/2026*
+- [Resumo do Dia em Juiz de Fora (06/12): chuva, PISM e caso Picasso](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-06-12-chuva-pism-e-caso-picasso>) - *06/12/2026*
+- [UFJF encerra provas do Pism com temas atuais e define datas](<https://www.rcwtv.com.br/noticia/ufjf-encerra-provas-do-pism-com-temas-atuais-e-define-datas>) - *06/12/2026*
+- [Minas Gerais pode receber R$ 7 bilhões em investimentos de energia](<https://www.rcwtv.com.br/noticia/minas-gerais-pode-receber-r-7-bilhoes-em-investimentos-de-energia>) - *06/12/2026*
+- [Latam confirma voos diários entre o Vale do Aço e Guarulhos a partir](<https://www.rcwtv.com.br/noticia/latam-confirma-voos-diarios-entre-o-vale-do-aco-e-guarulhos-a-partir>) - *06/12/2026*
+- [Aeroporto de Uberlândia supera 1 milhão de passageiros até outubro](<https://www.rcwtv.com.br/noticia/aeroporto-de-uberlandia-supera-1-milhao-de-passageiros-ate-outubro>) - *06/12/2026*
+- [Concurso de charcutaria premia produtores da Zona da Mata](<https://www.rcwtv.com.br/noticia/concurso-de-charcutaria-premia-produtores-da-zona-da-mata>) - *06/12/2026*
+- [Juiz de Fora registra 4.152 pessoas em acompanhamento para HIV/Aids](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-4-152-pessoas-em-acompanhamento-para-hiv-aids>) - *06/12/2026*
+- [Rio Paraibuna atinge 3,31 metros e supera o dobro do nível normal](<https://www.rcwtv.com.br/noticia/rio-paraibuna-atinge-3-31-metros-e-supera-o-dobro-do-nivel-normal>) - *06/12/2026*
+- [Prefeituras mineiras avaliam impacto do fim da escala 6 por 1](<https://www.rcwtv.com.br/noticia/prefeituras-mineiras-avaliam-impacto-do-fim-da-escala-6-por-1>) - *06/12/2026*
+
