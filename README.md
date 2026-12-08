@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Veículo clonado, que havia sido furtado em Niterói (RJ), é recuperado pela PRF em Juiz de Fora (MG)](<https://www.rcwtv.com.br/noticia/veiculo-clonado-que-havia-sido-furtado-em-niteroi-rj-e-recuperado-pela-prf-em-juiz-de-fora-mg>)
-- 📰 [Resumo do Dia em Juiz de Fora (07/12/2026)](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-07-12-2026>)
-- 📰 [Paulinho fica fora da Copa Intercontinental e só volta a jogar pelo Palmeiras em 2027](<https://www.rcwtv.com.br/noticia/paulinho-fica-fora-da-copa-intercontinental-e-so-volta-a-jogar-pelo-palmeiras-em-2027>)
-- 📰 [O 2026 santista: de briga ao rebaixamento à Libertadores](<https://www.rcwtv.com.br/noticia/o-2026-santista-de-briga-ao-rebaixamento-a-libertadores>)
-- 📰 [Plataforma Vagou JF registra 11 novas oportunidades de emprego](<https://www.rcwtv.com.br/noticia/plataforma-vagou-jf-registra-11-novas-oportunidades-de-emprego>)
-- 📰 [Campanha Natal de Todas e Todos Nós arrecada 4,5 toneladas](<https://www.rcwtv.com.br/noticia/campanha-natal-de-todas-e-todos-nos-arrecada-4-5-toneladas>)
-- 📰 [Nem só de praia vive o verão: cinco motivos para escolher a serra catarinense na época mais quente do ano](<https://www.rcwtv.com.br/noticia/nem-so-de-praia-vive-o-verao-cinco-motivos-para-escolher-a-serra-catarinense-na-epoca-mais-quente-do-ano>)
-- 📰 [Homem indiciado por cinco estupros de vulnerável no Norte de Minas é](<https://www.rcwtv.com.br/noticia/homem-indiciado-por-cinco-estupros-de-vulneravel-no-norte-de-minas-e>)
-- 📰 [Atendimento do caminhão do Compra Assistida é prorrogado](<https://www.rcwtv.com.br/noticia/atendimento-do-caminhao-do-compra-assistida-e-prorrogado>)
-- 📰 ["Mundos diferentes", comenta Davi Santiago após entrevista sobre o novo grupo empresarial com seu nome](<https://www.rcwtv.com.br/noticia/mundos-diferentes-comenta-davi-santiago-apos-entrevista-sobre-o-novo-grupo-empresarial-com-seu-nome>)
+- 📰 [Audiência pública debate futuro do Projeto JF Esporte Cidadania](<https://www.rcwtv.com.br/noticia/audiencia-publica-debate-futuro-do-projeto-jf-esporte-cidadania>)
+- 📰 [Cesama realiza manutenções no abastecimento de água da Zona Norte](<https://www.rcwtv.com.br/noticia/cesama-realiza-manutencoes-no-abastecimento-de-agua-da-zona-norte>)
+- 📰 [Minas Gerais conquista oito prêmios em ranking nacional de desempenho](<https://www.rcwtv.com.br/noticia/minas-gerais-conquista-oito-premios-em-ranking-nacional-de-desempenho>)
+- 📰 [Cesama realiza manutenções no sistema de água da Zona Norte](<https://www.rcwtv.com.br/noticia/cesama-realiza-manutencoes-no-sistema-de-agua-da-zona-norte>)
+- 📰 [Coral do Conservatório e Padre Pierre inauguram o Natal da Câmara](<https://www.rcwtv.com.br/noticia/coral-do-conservatorio-e-padre-pierre-inauguram-o-natal-da-camara>)
+- 📰 [Secretaria Realiza 36º evento de adoção responsável em Benfica](<https://www.rcwtv.com.br/noticia/secretaria-realiza-36-evento-de-adocao-responsavel-em-benfica>)
+- 📰 [Prefeitura implanta travessias elevadas na Rua Luz Interior](<https://www.rcwtv.com.br/noticia/prefeitura-implanta-travessias-elevadas-na-rua-luz-interior>)
+- 📰 [CPI das Emendas da Saúde solicita dados ao Banco Central](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-da-saude-solicita-dados-ao-banco-central>)
+- 📰 [Governo de Minas entrega Medalha dos Gerais a 21 personalidades em Matias Cardoso](<https://www.rcwtv.com.br/noticia/governo-de-minas-entrega-medalha-dos-gerais-a-21-personalidades-em-matias-cardoso>)
+- 📰 [Praça da Estação recebe últimas edições de projeto de reciclagem](<https://www.rcwtv.com.br/noticia/praca-da-estacao-recebe-ultimas-edicoes-de-projeto-de-reciclagem>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

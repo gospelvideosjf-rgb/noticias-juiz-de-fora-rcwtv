@@ -2005,3 +2005,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Programa Dialogar de Minas Gerais atinge mais de 90% de eficácia](<https://www.rcwtv.com.br/noticia/programa-dialogar-de-minas-gerais-atinge-mais-de-90-de-eficacia>) - *07/12/2026*
 - [Câmara Municipal de Juiz de Fora adia audiência sobre corredor](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-adia-audiencia-sobre-corredor>) - *07/12/2026*
 
+### Atualização de 08/12/2026
+- [Audiência pública debate futuro do Projeto JF Esporte Cidadania](<https://www.rcwtv.com.br/noticia/audiencia-publica-debate-futuro-do-projeto-jf-esporte-cidadania>) - *08/12/2026*
+- [Cesama realiza manutenções no abastecimento de água da Zona Norte](<https://www.rcwtv.com.br/noticia/cesama-realiza-manutencoes-no-abastecimento-de-agua-da-zona-norte>) - *08/12/2026*
+- [Minas Gerais conquista oito prêmios em ranking nacional de desempenho](<https://www.rcwtv.com.br/noticia/minas-gerais-conquista-oito-premios-em-ranking-nacional-de-desempenho>) - *08/12/2026*
+- [Cesama realiza manutenções no sistema de água da Zona Norte](<https://www.rcwtv.com.br/noticia/cesama-realiza-manutencoes-no-sistema-de-agua-da-zona-norte>) - *08/12/2026*
+- [Coral do Conservatório e Padre Pierre inauguram o Natal da Câmara](<https://www.rcwtv.com.br/noticia/coral-do-conservatorio-e-padre-pierre-inauguram-o-natal-da-camara>) - *08/12/2026*
+- [Secretaria Realiza 36º evento de adoção responsável em Benfica](<https://www.rcwtv.com.br/noticia/secretaria-realiza-36-evento-de-adocao-responsavel-em-benfica>) - *08/12/2026*
+- [Prefeitura implanta travessias elevadas na Rua Luz Interior](<https://www.rcwtv.com.br/noticia/prefeitura-implanta-travessias-elevadas-na-rua-luz-interior>) - *08/12/2026*
+- [CPI das Emendas da Saúde solicita dados ao Banco Central](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-da-saude-solicita-dados-ao-banco-central>) - *08/12/2026*
+- [Governo de Minas entrega Medalha dos Gerais a 21 personalidades em Matias Cardoso](<https://www.rcwtv.com.br/noticia/governo-de-minas-entrega-medalha-dos-gerais-a-21-personalidades-em-matias-cardoso>) - *08/12/2026*
+- [Praça da Estação recebe últimas edições de projeto de reciclagem](<https://www.rcwtv.com.br/noticia/praca-da-estacao-recebe-ultimas-edicoes-de-projeto-de-reciclagem>) - *08/12/2026*
+- [Conta de água e esgoto terá mudanças nos tributos a partir de 2027](<https://www.rcwtv.com.br/noticia/conta-de-agua-e-esgoto-tera-mudancas-nos-tributos-a-partir-de-2027>) - *08/12/2026*
+- [Faculdade ESEG celebra 20 anos de atuação na Educação Superior](<https://www.rcwtv.com.br/noticia/faculdade-eseg-celebra-20-anos-de-atuacao-na-educacao-superior>) - *08/12/2026*
+- [Vereadores de Juiz de Fora defendem manutenção de lei do Fórum](<https://www.rcwtv.com.br/noticia/vereadores-de-juiz-de-fora-defendem-manutencao-de-lei-do-forum>) - *08/12/2026*
+- [Seahawks atropelam Cowboys por 36 a 10 e ganham força na corrida pelos playoffs da NFL](<https://www.rcwtv.com.br/noticia/seahawks-atropelam-cowboys-por-36-a-10-e-ganham-forca-na-corrida-pelos-playoffs-da-nfl>) - *08/12/2026*
+- [Conta de água em Juiz de Fora terá mudança em tributos em 2027](<https://www.rcwtv.com.br/noticia/conta-de-agua-em-juiz-de-fora-tera-mudanca-em-tributos-em-2027>) - *08/12/2026*
+
