@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [UFJF conclui as provas do Pism com orientações sobre desempenho](<https://www.rcwtv.com.br/noticia/ufjf-conclui-as-provas-do-pism-com-orientacoes-sobre-desempenho>)
-- 📰 [Nanuque entra na mira de nova unidade industrial da BYD em Minas](<https://www.rcwtv.com.br/noticia/nanuque-entra-na-mira-de-nova-unidade-industrial-da-byd-em-minas>)
-- 📰 [Resumo do Dia em Juiz de Fora (06/12): chuva, PISM e caso Picasso](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-06-12-chuva-pism-e-caso-picasso>)
-- 📰 [UFJF encerra provas do Pism com temas atuais e define datas](<https://www.rcwtv.com.br/noticia/ufjf-encerra-provas-do-pism-com-temas-atuais-e-define-datas>)
-- 📰 [Minas Gerais pode receber R$ 7 bilhões em investimentos de energia](<https://www.rcwtv.com.br/noticia/minas-gerais-pode-receber-r-7-bilhoes-em-investimentos-de-energia>)
-- 📰 [Latam confirma voos diários entre o Vale do Aço e Guarulhos a partir](<https://www.rcwtv.com.br/noticia/latam-confirma-voos-diarios-entre-o-vale-do-aco-e-guarulhos-a-partir>)
-- 📰 [Aeroporto de Uberlândia supera 1 milhão de passageiros até outubro](<https://www.rcwtv.com.br/noticia/aeroporto-de-uberlandia-supera-1-milhao-de-passageiros-ate-outubro>)
-- 📰 [Concurso de charcutaria premia produtores da Zona da Mata](<https://www.rcwtv.com.br/noticia/concurso-de-charcutaria-premia-produtores-da-zona-da-mata>)
-- 📰 [Juiz de Fora registra 4.152 pessoas em acompanhamento para HIV/Aids](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-4-152-pessoas-em-acompanhamento-para-hiv-aids>)
-- 📰 [Rio Paraibuna atinge 3,31 metros e supera o dobro do nível normal](<https://www.rcwtv.com.br/noticia/rio-paraibuna-atinge-3-31-metros-e-supera-o-dobro-do-nivel-normal>)
+- 📰 [Veículo clonado, que havia sido furtado em Niterói (RJ), é recuperado pela PRF em Juiz de Fora (MG)](<https://www.rcwtv.com.br/noticia/veiculo-clonado-que-havia-sido-furtado-em-niteroi-rj-e-recuperado-pela-prf-em-juiz-de-fora-mg>)
+- 📰 [Resumo do Dia em Juiz de Fora (07/12/2026)](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-07-12-2026>)
+- 📰 [Paulinho fica fora da Copa Intercontinental e só volta a jogar pelo Palmeiras em 2027](<https://www.rcwtv.com.br/noticia/paulinho-fica-fora-da-copa-intercontinental-e-so-volta-a-jogar-pelo-palmeiras-em-2027>)
+- 📰 [O 2026 santista: de briga ao rebaixamento à Libertadores](<https://www.rcwtv.com.br/noticia/o-2026-santista-de-briga-ao-rebaixamento-a-libertadores>)
+- 📰 [Plataforma Vagou JF registra 11 novas oportunidades de emprego](<https://www.rcwtv.com.br/noticia/plataforma-vagou-jf-registra-11-novas-oportunidades-de-emprego>)
+- 📰 [Campanha Natal de Todas e Todos Nós arrecada 4,5 toneladas](<https://www.rcwtv.com.br/noticia/campanha-natal-de-todas-e-todos-nos-arrecada-4-5-toneladas>)
+- 📰 [Nem só de praia vive o verão: cinco motivos para escolher a serra catarinense na época mais quente do ano](<https://www.rcwtv.com.br/noticia/nem-so-de-praia-vive-o-verao-cinco-motivos-para-escolher-a-serra-catarinense-na-epoca-mais-quente-do-ano>)
+- 📰 [Homem indiciado por cinco estupros de vulnerável no Norte de Minas é](<https://www.rcwtv.com.br/noticia/homem-indiciado-por-cinco-estupros-de-vulneravel-no-norte-de-minas-e>)
+- 📰 [Atendimento do caminhão do Compra Assistida é prorrogado](<https://www.rcwtv.com.br/noticia/atendimento-do-caminhao-do-compra-assistida-e-prorrogado>)
+- 📰 ["Mundos diferentes", comenta Davi Santiago após entrevista sobre o novo grupo empresarial com seu nome](<https://www.rcwtv.com.br/noticia/mundos-diferentes-comenta-davi-santiago-apos-entrevista-sobre-o-novo-grupo-empresarial-com-seu-nome>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

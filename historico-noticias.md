@@ -1988,3 +1988,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Rio Paraibuna atinge 3,31 metros e supera o dobro do nível normal](<https://www.rcwtv.com.br/noticia/rio-paraibuna-atinge-3-31-metros-e-supera-o-dobro-do-nivel-normal>) - *06/12/2026*
 - [Prefeituras mineiras avaliam impacto do fim da escala 6 por 1](<https://www.rcwtv.com.br/noticia/prefeituras-mineiras-avaliam-impacto-do-fim-da-escala-6-por-1>) - *06/12/2026*
 
+### Atualização de 07/12/2026
+- [Veículo clonado, que havia sido furtado em Niterói (RJ), é recuperado pela PRF em Juiz de Fora (MG)](<https://www.rcwtv.com.br/noticia/veiculo-clonado-que-havia-sido-furtado-em-niteroi-rj-e-recuperado-pela-prf-em-juiz-de-fora-mg>) - *07/12/2026*
+- [Resumo do Dia em Juiz de Fora (07/12/2026)](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-07-12-2026>) - *07/12/2026*
+- [Paulinho fica fora da Copa Intercontinental e só volta a jogar pelo Palmeiras em 2027](<https://www.rcwtv.com.br/noticia/paulinho-fica-fora-da-copa-intercontinental-e-so-volta-a-jogar-pelo-palmeiras-em-2027>) - *07/12/2026*
+- [O 2026 santista: de briga ao rebaixamento à Libertadores](<https://www.rcwtv.com.br/noticia/o-2026-santista-de-briga-ao-rebaixamento-a-libertadores>) - *07/12/2026*
+- [Plataforma Vagou JF registra 11 novas oportunidades de emprego](<https://www.rcwtv.com.br/noticia/plataforma-vagou-jf-registra-11-novas-oportunidades-de-emprego>) - *07/12/2026*
+- [Campanha Natal de Todas e Todos Nós arrecada 4,5 toneladas](<https://www.rcwtv.com.br/noticia/campanha-natal-de-todas-e-todos-nos-arrecada-4-5-toneladas>) - *07/12/2026*
+- [Nem só de praia vive o verão: cinco motivos para escolher a serra catarinense na época mais quente do ano](<https://www.rcwtv.com.br/noticia/nem-so-de-praia-vive-o-verao-cinco-motivos-para-escolher-a-serra-catarinense-na-epoca-mais-quente-do-ano>) - *07/12/2026*
+- [Homem indiciado por cinco estupros de vulnerável no Norte de Minas é](<https://www.rcwtv.com.br/noticia/homem-indiciado-por-cinco-estupros-de-vulneravel-no-norte-de-minas-e>) - *07/12/2026*
+- [Atendimento do caminhão do Compra Assistida é prorrogado](<https://www.rcwtv.com.br/noticia/atendimento-do-caminhao-do-compra-assistida-e-prorrogado>) - *07/12/2026*
+- ["Mundos diferentes", comenta Davi Santiago após entrevista sobre o novo grupo empresarial com seu nome](<https://www.rcwtv.com.br/noticia/mundos-diferentes-comenta-davi-santiago-apos-entrevista-sobre-o-novo-grupo-empresarial-com-seu-nome>) - *07/12/2026*
+- [UFJF divulga gabaritos e cadernos de provas do PISM 2027](<https://www.rcwtv.com.br/noticia/ufjf-divulga-gabaritos-e-cadernos-de-provas-do-pism-2027>) - *07/12/2026*
+- [CPI das Emendas Impositivas da Saúde cobra Prefeitura de Juiz de Fora](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-impositivas-da-saude-cobra-prefeitura-de-juiz-de-fora>) - *07/12/2026*
+- [População em vulnerabilidade de Juiz de Fora recebe cestas básicas](<https://www.rcwtv.com.br/noticia/a-populacao-em-vulnerabilidade-de-juiz-de-fora-recebera-atendimentos-juridicos-no-dia-11-12-no-centro-da-cidade-89116>) - *07/12/2026*
+- [Programa Dialogar de Minas Gerais atinge mais de 90% de eficácia](<https://www.rcwtv.com.br/noticia/programa-dialogar-de-minas-gerais-atinge-mais-de-90-de-eficacia>) - *07/12/2026*
+- [Câmara Municipal de Juiz de Fora adia audiência sobre corredor](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-adia-audiencia-sobre-corredor>) - *07/12/2026*
+
