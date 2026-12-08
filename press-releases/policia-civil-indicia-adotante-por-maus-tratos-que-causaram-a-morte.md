@@ -6,7 +6,7 @@ publisher: "RCWTV"
 organization: "Rede Comunica Web TV - RCWTV"
 category: "Notícias"
 tags: ["noticias", "rcwtv"]
-date: "2026-12-08 15:29:20 UTC"
+date: "2026-12-08 15:29:39 UTC"
 original_source: "https://www.rcwtv.com.br/noticia/policia-civil-indicia-adotante-por-maus-tratos-que-causaram-a-morte"
 dofollow: true
 ---
