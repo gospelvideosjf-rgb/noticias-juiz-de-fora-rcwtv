@@ -2022,3 +2022,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Seahawks atropelam Cowboys por 36 a 10 e ganham força na corrida pelos playoffs da NFL](<https://www.rcwtv.com.br/noticia/seahawks-atropelam-cowboys-por-36-a-10-e-ganham-forca-na-corrida-pelos-playoffs-da-nfl>) - *08/12/2026*
 - [Conta de água em Juiz de Fora terá mudança em tributos em 2027](<https://www.rcwtv.com.br/noticia/conta-de-agua-em-juiz-de-fora-tera-mudanca-em-tributos-em-2027>) - *08/12/2026*
 
+### Atualização de 09/12/2026
+- [3ª Corrida do Crea-MG espera reunir 3 mil participantes na capital mineira](<https://www.rcwtv.com.br/noticia/3-corrida-do-crea-mg-espera-reunir-3-mil-participantes-na-capital-mineira>) - *09/12/2026*
+- [Procon Mirim distribui cartilhas e leva direitos do consumidor](<https://www.rcwtv.com.br/noticia/procon-mirim-distribui-cartilhas-e-leva-direitos-do-consumidor>) - *09/12/2026*
+- [Câmara Municipal de Juiz de Fora entrega Medalha Tarcísio Delgado](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-entrega-medalha-tarcisio-delgado>) - *09/12/2026*
+- [Cesama realiza manutenção emergencial em rede de água na Zona Sul](<https://www.rcwtv.com.br/noticia/cesama-realiza-manutencao-emergencial-em-rede-de-agua-na-zona-sul>) - *09/12/2026*
+- [Votação popular do 9º Prêmio Inova Minas Gerais termina](<https://www.rcwtv.com.br/noticia/votacao-popular-do-9-premio-inova-minas-gerais-termina>) - *09/12/2026*
+- [Profissionais de saúde recebem capacitação sobre febre maculosa](<https://www.rcwtv.com.br/noticia/profissionais-de-saude-recebem-capacitacao-sobre-febre-maculosa>) - *09/12/2026*
+- [Universidade Federal de Juiz de Fora atualiza portal de notícias](<https://www.rcwtv.com.br/noticia/universidade-federal-de-juiz-de-fora-atualiza-portal-de-noticias>) - *09/12/2026*
+- [MPMG contribui para protocolo de proteção às mulheres em estádios](<https://www.rcwtv.com.br/noticia/mpmg-contribui-para-protocolo-de-protecao-as-mulheres-em-estadios>) - *09/12/2026*
+- [Jubilut concorre ao Nobel da Educação com 3,85 milhões no YouTube](<https://www.rcwtv.com.br/noticia/jubilut-concorre-ao-nobel-da-educacao-com-3-85-milhoes-no-youtube>) - *09/12/2026*
+- [Mansão de Ana Hickmann e Edu Guedes tem 737 m² e estilo inglês](<https://www.rcwtv.com.br/noticia/mansao-de-ana-hickmann-e-edu-guedes-tem-737-m-e-estilo-ingles>) - *09/12/2026*
+- [Zanara é apresentada como mascote da Copa Feminina 2027 no Brasil](<https://www.rcwtv.com.br/noticia/zanara-e-apresentada-como-mascote-da-copa-feminina-2027-no-brasil>) - *09/12/2026*
+- [Natal Azul em Juiz de Fora oferece sessão inclusiva para autismo](<https://www.rcwtv.com.br/noticia/natal-azul-em-juiz-de-fora-oferece-sessao-inclusiva-para-autismo>) - *09/12/2026*
+- [Feira de adoção e vacinação antirrábica em Benfica neste sábado](<https://www.rcwtv.com.br/noticia/feira-de-adocao-e-vacinacao-antirrabica-em-benfica-neste-sabado>) - *09/12/2026*
+- [Polícia Civil integra Comboio do Bem e entrega presentes de Natal](<https://www.rcwtv.com.br/noticia/policia-civil-integra-comboio-do-bem-e-entrega-presentes-de-natal>) - *09/12/2026*
+- [PCMG prende suspeito de estupro e tortura contra ex-companheira em Cataguases](<https://www.rcwtv.com.br/noticia/pcmg-prende-suspeito-de-estupro-e-tortura-contra-ex-companheira-em-cataguases>) - *09/12/2026*
+
