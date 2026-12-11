@@ -2039,3 +2039,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Polícia Civil integra Comboio do Bem e entrega presentes de Natal](<https://www.rcwtv.com.br/noticia/policia-civil-integra-comboio-do-bem-e-entrega-presentes-de-natal>) - *09/12/2026*
 - [PCMG prende suspeito de estupro e tortura contra ex-companheira em Cataguases](<https://www.rcwtv.com.br/noticia/pcmg-prende-suspeito-de-estupro-e-tortura-contra-ex-companheira-em-cataguases>) - *09/12/2026*
 
+### Atualização de 11/12/2026
+- [A muito custo, Osmar Stabile larga o osso e se retira da presidência do Corinthians](<https://www.rcwtv.com.br/noticia/a-muito-custo-osmar-stabile-larga-o-osso-e-se-retira-da-presidencia-do-corinthians>) - *11/12/2026*
+- [CPI das Emendas da Saúde solicita dados ao Banco Central e Executivo](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-da-saude-solicita-dados-ao-banco-central-e-executivo>) - *11/12/2026*
+- [Prefeitura de Juiz de Fora abre mais de 29 vagas de emprego](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-mais-de-29-vagas-de-emprego>) - *11/12/2026*
+- [Câmara Municipal de Juiz de Fora entrega honraria por ações](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-entrega-honraria-por-acoes>) - *11/12/2026*
+- [Câmara Municipal discute Orçamento de 2027 com receita de R$ 5,4](<https://www.rcwtv.com.br/noticia/camara-municipal-discute-orcamento-de-2027-com-receita-de-r-5-4>) - *11/12/2026*
+- [Empresário de André expõe bastidores de negociação e acusa presidente eleito do Corinthians de rasgar proposta](<https://www.rcwtv.com.br/noticia/empresario-de-andre-expoe-bastidores-de-negociacao-e-acusa-presidente-eleito-do-corinthians-de-rasgar-proposta>) - *11/12/2026*
+- [É oficial: Rafael Guanaes é o novo técnico do São Paulo](<https://www.rcwtv.com.br/noticia/e-oficial-rafael-guanaes-e-o-novo-tecnico-do-sao-paulo>) - *11/12/2026*
+- [Ganso não está nos planos do Fluminense para a temporada de 2027](<https://www.rcwtv.com.br/noticia/ganso-nao-esta-nos-planos-do-fluminense-para-a-temporada-de-2027>) - *11/12/2026*
+- [JOIA DO GALO NA MIRA DA INGLATERRA: VITÃO PODE DEIXAR O CLUBE POR MILHÕES APÓS VIRAR XODÓ E ESTOURAR NO PROFISSIONAL](<https://www.rcwtv.com.br/noticia/joia-do-galo-na-mira-da-inglaterra-vitao-pode-deixar-o-clube-por-milhoes-apos-virar-xodo-e-estourar-no-profissional>) - *11/12/2026*
+- [Homem fica ferido após caminhão tocar em rede elétrica em Conselheiro Lafaiete](<https://www.rcwtv.com.br/noticia/homem-fica-ferido-apos-caminhao-tocar-em-rede-eletrica-em-conselheiro-lafaiete>) - *11/12/2026*
+- [Câmara Municipal de Juiz de Fora aprova projeto sobre impactos](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-projeto-sobre-impactos>) - *11/12/2026*
+- [Audiência pública cobra transparência e soluções para a crise](<https://www.rcwtv.com.br/noticia/audiencia-publica-cobra-transparencia-e-solucoes-para-a-crise>) - *11/12/2026*
+- [Bispo Bruno Leonardo transforma solidariedade em esperança ao ajudar casal e bebê em situação de rua](<https://www.rcwtv.com.br/noticia/bispo-bruno-leonardo-transforma-solidariedade-em-esperanca-ao-ajudar-casal-e-bebe-em-situacao-de-rua>) - *11/12/2026*
+- [Bispo Bruno Leonardo ocupa o 1º lugar entre os Top Criadores do Brasil em relatório do YouTube 2026](<https://www.rcwtv.com.br/noticia/bispo-bruno-leonardo-ocupa-o-1-lugar-entre-os-top-criadores-do-brasil-em-relatorio-do-youtube-2026>) - *11/12/2026*
+- [Henry Mosquera dá aval ao Vasco, que negocia a compra do atacante com o Bragantino](<https://www.rcwtv.com.br/noticia/henry-mosquera-da-aval-ao-vasco-que-negocia-a-compra-do-atacante-com-o-bragantino>) - *11/12/2026*
+

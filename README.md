@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [3ª Corrida do Crea-MG espera reunir 3 mil participantes na capital mineira](<https://www.rcwtv.com.br/noticia/3-corrida-do-crea-mg-espera-reunir-3-mil-participantes-na-capital-mineira>)
-- 📰 [Procon Mirim distribui cartilhas e leva direitos do consumidor](<https://www.rcwtv.com.br/noticia/procon-mirim-distribui-cartilhas-e-leva-direitos-do-consumidor>)
-- 📰 [Câmara Municipal de Juiz de Fora entrega Medalha Tarcísio Delgado](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-entrega-medalha-tarcisio-delgado>)
-- 📰 [Cesama realiza manutenção emergencial em rede de água na Zona Sul](<https://www.rcwtv.com.br/noticia/cesama-realiza-manutencao-emergencial-em-rede-de-agua-na-zona-sul>)
-- 📰 [Votação popular do 9º Prêmio Inova Minas Gerais termina](<https://www.rcwtv.com.br/noticia/votacao-popular-do-9-premio-inova-minas-gerais-termina>)
-- 📰 [Profissionais de saúde recebem capacitação sobre febre maculosa](<https://www.rcwtv.com.br/noticia/profissionais-de-saude-recebem-capacitacao-sobre-febre-maculosa>)
-- 📰 [Universidade Federal de Juiz de Fora atualiza portal de notícias](<https://www.rcwtv.com.br/noticia/universidade-federal-de-juiz-de-fora-atualiza-portal-de-noticias>)
-- 📰 [MPMG contribui para protocolo de proteção às mulheres em estádios](<https://www.rcwtv.com.br/noticia/mpmg-contribui-para-protocolo-de-protecao-as-mulheres-em-estadios>)
-- 📰 [Jubilut concorre ao Nobel da Educação com 3,85 milhões no YouTube](<https://www.rcwtv.com.br/noticia/jubilut-concorre-ao-nobel-da-educacao-com-3-85-milhoes-no-youtube>)
-- 📰 [Mansão de Ana Hickmann e Edu Guedes tem 737 m² e estilo inglês](<https://www.rcwtv.com.br/noticia/mansao-de-ana-hickmann-e-edu-guedes-tem-737-m-e-estilo-ingles>)
+- 📰 [A muito custo, Osmar Stabile larga o osso e se retira da presidência do Corinthians](<https://www.rcwtv.com.br/noticia/a-muito-custo-osmar-stabile-larga-o-osso-e-se-retira-da-presidencia-do-corinthians>)
+- 📰 [CPI das Emendas da Saúde solicita dados ao Banco Central e Executivo](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-da-saude-solicita-dados-ao-banco-central-e-executivo>)
+- 📰 [Prefeitura de Juiz de Fora abre mais de 29 vagas de emprego](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-mais-de-29-vagas-de-emprego>)
+- 📰 [Câmara Municipal de Juiz de Fora entrega honraria por ações](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-entrega-honraria-por-acoes>)
+- 📰 [Câmara Municipal discute Orçamento de 2027 com receita de R$ 5,4](<https://www.rcwtv.com.br/noticia/camara-municipal-discute-orcamento-de-2027-com-receita-de-r-5-4>)
+- 📰 [Empresário de André expõe bastidores de negociação e acusa presidente eleito do Corinthians de rasgar proposta](<https://www.rcwtv.com.br/noticia/empresario-de-andre-expoe-bastidores-de-negociacao-e-acusa-presidente-eleito-do-corinthians-de-rasgar-proposta>)
+- 📰 [É oficial: Rafael Guanaes é o novo técnico do São Paulo](<https://www.rcwtv.com.br/noticia/e-oficial-rafael-guanaes-e-o-novo-tecnico-do-sao-paulo>)
+- 📰 [Ganso não está nos planos do Fluminense para a temporada de 2027](<https://www.rcwtv.com.br/noticia/ganso-nao-esta-nos-planos-do-fluminense-para-a-temporada-de-2027>)
+- 📰 [JOIA DO GALO NA MIRA DA INGLATERRA: VITÃO PODE DEIXAR O CLUBE POR MILHÕES APÓS VIRAR XODÓ E ESTOURAR NO PROFISSIONAL](<https://www.rcwtv.com.br/noticia/joia-do-galo-na-mira-da-inglaterra-vitao-pode-deixar-o-clube-por-milhoes-apos-virar-xodo-e-estourar-no-profissional>)
+- 📰 [Homem fica ferido após caminhão tocar em rede elétrica em Conselheiro Lafaiete](<https://www.rcwtv.com.br/noticia/homem-fica-ferido-apos-caminhao-tocar-em-rede-eletrica-em-conselheiro-lafaiete>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
