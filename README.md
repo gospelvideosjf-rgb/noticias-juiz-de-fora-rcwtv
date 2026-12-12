@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [A muito custo, Osmar Stabile larga o osso e se retira da presidência do Corinthians](<https://www.rcwtv.com.br/noticia/a-muito-custo-osmar-stabile-larga-o-osso-e-se-retira-da-presidencia-do-corinthians>)
-- 📰 [CPI das Emendas da Saúde solicita dados ao Banco Central e Executivo](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-da-saude-solicita-dados-ao-banco-central-e-executivo>)
-- 📰 [Prefeitura de Juiz de Fora abre mais de 29 vagas de emprego](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-mais-de-29-vagas-de-emprego>)
-- 📰 [Câmara Municipal de Juiz de Fora entrega honraria por ações](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-entrega-honraria-por-acoes>)
-- 📰 [Câmara Municipal discute Orçamento de 2027 com receita de R$ 5,4](<https://www.rcwtv.com.br/noticia/camara-municipal-discute-orcamento-de-2027-com-receita-de-r-5-4>)
-- 📰 [Empresário de André expõe bastidores de negociação e acusa presidente eleito do Corinthians de rasgar proposta](<https://www.rcwtv.com.br/noticia/empresario-de-andre-expoe-bastidores-de-negociacao-e-acusa-presidente-eleito-do-corinthians-de-rasgar-proposta>)
-- 📰 [É oficial: Rafael Guanaes é o novo técnico do São Paulo](<https://www.rcwtv.com.br/noticia/e-oficial-rafael-guanaes-e-o-novo-tecnico-do-sao-paulo>)
-- 📰 [Ganso não está nos planos do Fluminense para a temporada de 2027](<https://www.rcwtv.com.br/noticia/ganso-nao-esta-nos-planos-do-fluminense-para-a-temporada-de-2027>)
-- 📰 [JOIA DO GALO NA MIRA DA INGLATERRA: VITÃO PODE DEIXAR O CLUBE POR MILHÕES APÓS VIRAR XODÓ E ESTOURAR NO PROFISSIONAL](<https://www.rcwtv.com.br/noticia/joia-do-galo-na-mira-da-inglaterra-vitao-pode-deixar-o-clube-por-milhoes-apos-virar-xodo-e-estourar-no-profissional>)
-- 📰 [Homem fica ferido após caminhão tocar em rede elétrica em Conselheiro Lafaiete](<https://www.rcwtv.com.br/noticia/homem-fica-ferido-apos-caminhao-tocar-em-rede-eletrica-em-conselheiro-lafaiete>)
+- 📰 [PIB de Minas Gerais deve crescer 0,8% em 2027](<https://www.rcwtv.com.br/noticia/pib-de-minas-gerais-deve-crescer-0-8-em-2027>)
+- 📰 [Promessa de Ano Novo: como usar menos o celular sem sair do Instagram](<https://www.rcwtv.com.br/noticia/promessa-de-ano-novo-como-usar-menos-o-celular-sem-sair-do-instagram>)
+- 📰 [Escala 5x2 pode ser adiada às vésperas de entrar em vigor após pedido da PGR ao STF](<https://www.rcwtv.com.br/noticia/escala-5x2-pode-ser-adiada-as-vesperas-de-entrar-em-vigor-apos-pedido-da-pgr-ao-stf>)
+- 📰 [PM realiza operação em estabelecimentos comerciais de Ouro Branco](<https://www.rcwtv.com.br/noticia/pm-realiza-operacao-em-estabelecimentos-comerciais-de-ouro-branco>)
+- 📰 [Juiz de Fora oficializa lei de estímulo ao reaproveitamento](<https://www.rcwtv.com.br/noticia/juiz-de-fora-oficializa-lei-de-estimulo-ao-reaproveitamento>)
+- 📰 [PRF prende motorista de aplicativo com skunk e cocaína na BR-381](<https://www.rcwtv.com.br/noticia/prf-prende-motorista-de-aplicativo-com-skunk-e-cocaina-na-br-381>)
+- 📰 [Motocicleta é apreendida com indícios de adulteração em Ouro Branco](<https://www.rcwtv.com.br/noticia/motocicleta-e-apreendida-com-indicios-de-adulteracao-em-ouro-branco>)
+- 📰 [Duas motocicletas são apreendidas durante operação em Conselheiro Lafaiete](<https://www.rcwtv.com.br/noticia/duas-motocicletas-sao-apreendidas-durante-operacao-em-conselheiro-lafaiete>)
+- 📰 [Resumo do Dia em Juiz de Fora (11/12): Câmara, trânsito e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-11-12-camara-transito-e-vagas>)
+- 📰 [Projeto propõe dispensar certidão fiscal para obras e Habite-se](<https://www.rcwtv.com.br/noticia/projeto-propoe-dispensar-certidao-fiscal-para-obras-e-habite-se>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

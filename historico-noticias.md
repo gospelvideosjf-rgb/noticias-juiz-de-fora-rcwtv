@@ -2056,3 +2056,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Bispo Bruno Leonardo ocupa o 1º lugar entre os Top Criadores do Brasil em relatório do YouTube 2026](<https://www.rcwtv.com.br/noticia/bispo-bruno-leonardo-ocupa-o-1-lugar-entre-os-top-criadores-do-brasil-em-relatorio-do-youtube-2026>) - *11/12/2026*
 - [Henry Mosquera dá aval ao Vasco, que negocia a compra do atacante com o Bragantino](<https://www.rcwtv.com.br/noticia/henry-mosquera-da-aval-ao-vasco-que-negocia-a-compra-do-atacante-com-o-bragantino>) - *11/12/2026*
 
+### Atualização de 12/12/2026
+- [PIB de Minas Gerais deve crescer 0,8% em 2027](<https://www.rcwtv.com.br/noticia/pib-de-minas-gerais-deve-crescer-0-8-em-2027>) - *12/12/2026*
+- [Promessa de Ano Novo: como usar menos o celular sem sair do Instagram](<https://www.rcwtv.com.br/noticia/promessa-de-ano-novo-como-usar-menos-o-celular-sem-sair-do-instagram>) - *12/12/2026*
+- [Escala 5x2 pode ser adiada às vésperas de entrar em vigor após pedido da PGR ao STF](<https://www.rcwtv.com.br/noticia/escala-5x2-pode-ser-adiada-as-vesperas-de-entrar-em-vigor-apos-pedido-da-pgr-ao-stf>) - *12/12/2026*
+- [PM realiza operação em estabelecimentos comerciais de Ouro Branco](<https://www.rcwtv.com.br/noticia/pm-realiza-operacao-em-estabelecimentos-comerciais-de-ouro-branco>) - *12/12/2026*
+- [Juiz de Fora oficializa lei de estímulo ao reaproveitamento](<https://www.rcwtv.com.br/noticia/juiz-de-fora-oficializa-lei-de-estimulo-ao-reaproveitamento>) - *12/12/2026*
+- [PRF prende motorista de aplicativo com skunk e cocaína na BR-381](<https://www.rcwtv.com.br/noticia/prf-prende-motorista-de-aplicativo-com-skunk-e-cocaina-na-br-381>) - *12/12/2026*
+- [Motocicleta é apreendida com indícios de adulteração em Ouro Branco](<https://www.rcwtv.com.br/noticia/motocicleta-e-apreendida-com-indicios-de-adulteracao-em-ouro-branco>) - *12/12/2026*
+- [Duas motocicletas são apreendidas durante operação em Conselheiro Lafaiete](<https://www.rcwtv.com.br/noticia/duas-motocicletas-sao-apreendidas-durante-operacao-em-conselheiro-lafaiete>) - *12/12/2026*
+- [Resumo do Dia em Juiz de Fora (11/12): Câmara, trânsito e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-11-12-camara-transito-e-vagas>) - *12/12/2026*
+- [Projeto propõe dispensar certidão fiscal para obras e Habite-se](<https://www.rcwtv.com.br/noticia/projeto-propoe-dispensar-certidao-fiscal-para-obras-e-habite-se>) - *12/12/2026*
+- [Sábado marca o último dia do XXIII Seminário de Jovens Lideranças](<https://www.rcwtv.com.br/noticia/sabado-marca-o-ultimo-dia-do-xxiii-seminario-de-jovens-liderancas>) - *12/12/2026*
+- [Ministério Público devolve imagem sacra furtada há 32 anos em Minas](<https://www.rcwtv.com.br/noticia/ministerio-publico-devolve-imagem-sacra-furtada-ha-32-anos-em-minas>) - *12/12/2026*
+- [Câmara de Juiz de Fora aprova multa de R$ 1 mil para flagrantes](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-aprova-multa-de-r-1-mil-para-flagrantes>) - *12/12/2026*
+- [Conselho Estadual de Turismo homenageia Secult-MG e aprova avanços](<https://www.rcwtv.com.br/noticia/conselho-estadual-de-turismo-homenageia-secult-mg-e-aprova-avancos>) - *12/12/2026*
+- [MPMG fortalece redes de proteção para adolescentes na Zona da Mata](<https://www.rcwtv.com.br/noticia/mpmg-fortalece-redes-de-protecao-para-adolescentes-na-zona-da-mata>) - *12/12/2026*
+
