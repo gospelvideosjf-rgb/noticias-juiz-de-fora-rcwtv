@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [PIB de Minas Gerais deve crescer 0,8% em 2027](<https://www.rcwtv.com.br/noticia/pib-de-minas-gerais-deve-crescer-0-8-em-2027>)
-- 📰 [Promessa de Ano Novo: como usar menos o celular sem sair do Instagram](<https://www.rcwtv.com.br/noticia/promessa-de-ano-novo-como-usar-menos-o-celular-sem-sair-do-instagram>)
-- 📰 [Escala 5x2 pode ser adiada às vésperas de entrar em vigor após pedido da PGR ao STF](<https://www.rcwtv.com.br/noticia/escala-5x2-pode-ser-adiada-as-vesperas-de-entrar-em-vigor-apos-pedido-da-pgr-ao-stf>)
-- 📰 [PM realiza operação em estabelecimentos comerciais de Ouro Branco](<https://www.rcwtv.com.br/noticia/pm-realiza-operacao-em-estabelecimentos-comerciais-de-ouro-branco>)
-- 📰 [Juiz de Fora oficializa lei de estímulo ao reaproveitamento](<https://www.rcwtv.com.br/noticia/juiz-de-fora-oficializa-lei-de-estimulo-ao-reaproveitamento>)
-- 📰 [PRF prende motorista de aplicativo com skunk e cocaína na BR-381](<https://www.rcwtv.com.br/noticia/prf-prende-motorista-de-aplicativo-com-skunk-e-cocaina-na-br-381>)
-- 📰 [Motocicleta é apreendida com indícios de adulteração em Ouro Branco](<https://www.rcwtv.com.br/noticia/motocicleta-e-apreendida-com-indicios-de-adulteracao-em-ouro-branco>)
-- 📰 [Duas motocicletas são apreendidas durante operação em Conselheiro Lafaiete](<https://www.rcwtv.com.br/noticia/duas-motocicletas-sao-apreendidas-durante-operacao-em-conselheiro-lafaiete>)
-- 📰 [Resumo do Dia em Juiz de Fora (11/12): Câmara, trânsito e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-11-12-camara-transito-e-vagas>)
-- 📰 [Projeto propõe dispensar certidão fiscal para obras e Habite-se](<https://www.rcwtv.com.br/noticia/projeto-propoe-dispensar-certidao-fiscal-para-obras-e-habite-se>)
+- 📰 [Resumo do Dia em Juiz de Fora (12/12): serviços, Câmara e salários](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-12-12-servicos-camara-e-salarios>)
+- 📰 [Gols perdidos custam caro, e Palmeiras se despede da Copa Intercontinental nos pênaltis](<https://www.rcwtv.com.br/noticia/gols-perdidos-custam-caro-e-palmeiras-se-despede-da-copa-intercontinental-nos-penaltis>)
+- 📰 [Justiça dá sentenças variadas para Yuri Alberto e André; um está liberado, o outro fica (por enquanto)](<https://www.rcwtv.com.br/noticia/justica-da-sentencas-variadas-para-yuri-alberto-e-andre-um-esta-liberado-o-outro-fica-por-enquanto>)
+- 📰 [Palmeiras encara Mamelodi querendo vaga na final](<https://www.rcwtv.com.br/noticia/palmeiras-encara-mamelodi-querendo-vaga-na-final>)
+- 📰 [Fábrica da Petrobras em Montes Claros pode ampliar exportações](<https://www.rcwtv.com.br/noticia/fabrica-da-petrobras-em-montes-claros-pode-ampliar-exportacoes>)
+- 📰 [Câmara Municipal de Juiz de Fora aprova o Programa de Valorização](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-o-programa-de-valorizacao-89515>)
+- 📰 [ANEEL aprova cobrança por horário na conta de luz](<https://www.rcwtv.com.br/noticia/aneel-aprova-cobranca-por-horario-na-conta-de-luz>)
+- 📰 [Prefeitura de Juiz de Fora nomeia 82 novos servidores da educação](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-nomeia-82-novos-servidores-da-educacao>)
+- 📰 [Saiba quem pode tomar a nova vacina contra a mpox e como funciona o esquema de doses](<https://www.rcwtv.com.br/noticia/saiba-quem-pode-tomar-a-nova-vacina-contra-a-mpox-e-como-funciona-o-esquema-de-doses>)
+- 📰 [Nova tarifa de ônibus entra em vigor na próxima terça-feira](<https://www.rcwtv.com.br/noticia/nova-tarifa-de-onibus-entra-em-vigor-na-proxima-terca-feira>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

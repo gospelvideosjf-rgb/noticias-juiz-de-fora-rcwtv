@@ -2073,3 +2073,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Conselho Estadual de Turismo homenageia Secult-MG e aprova avanços](<https://www.rcwtv.com.br/noticia/conselho-estadual-de-turismo-homenageia-secult-mg-e-aprova-avancos>) - *12/12/2026*
 - [MPMG fortalece redes de proteção para adolescentes na Zona da Mata](<https://www.rcwtv.com.br/noticia/mpmg-fortalece-redes-de-protecao-para-adolescentes-na-zona-da-mata>) - *12/12/2026*
 
+### Atualização de 12/12/2026
+- [Resumo do Dia em Juiz de Fora (12/12): serviços, Câmara e salários](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-12-12-servicos-camara-e-salarios>) - *12/12/2026*
+- [Gols perdidos custam caro, e Palmeiras se despede da Copa Intercontinental nos pênaltis](<https://www.rcwtv.com.br/noticia/gols-perdidos-custam-caro-e-palmeiras-se-despede-da-copa-intercontinental-nos-penaltis>) - *12/12/2026*
+- [Justiça dá sentenças variadas para Yuri Alberto e André; um está liberado, o outro fica (por enquanto)](<https://www.rcwtv.com.br/noticia/justica-da-sentencas-variadas-para-yuri-alberto-e-andre-um-esta-liberado-o-outro-fica-por-enquanto>) - *12/12/2026*
+- [Palmeiras encara Mamelodi querendo vaga na final](<https://www.rcwtv.com.br/noticia/palmeiras-encara-mamelodi-querendo-vaga-na-final>) - *12/12/2026*
+- [Fábrica da Petrobras em Montes Claros pode ampliar exportações](<https://www.rcwtv.com.br/noticia/fabrica-da-petrobras-em-montes-claros-pode-ampliar-exportacoes>) - *12/12/2026*
+- [Câmara Municipal de Juiz de Fora aprova o Programa de Valorização](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-o-programa-de-valorizacao-89515>) - *12/12/2026*
+- [ANEEL aprova cobrança por horário na conta de luz](<https://www.rcwtv.com.br/noticia/aneel-aprova-cobranca-por-horario-na-conta-de-luz>) - *12/12/2026*
+- [Prefeitura de Juiz de Fora nomeia 82 novos servidores da educação](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-nomeia-82-novos-servidores-da-educacao>) - *12/12/2026*
+- [Saiba quem pode tomar a nova vacina contra a mpox e como funciona o esquema de doses](<https://www.rcwtv.com.br/noticia/saiba-quem-pode-tomar-a-nova-vacina-contra-a-mpox-e-como-funciona-o-esquema-de-doses>) - *12/12/2026*
+- [Nova tarifa de ônibus entra em vigor na próxima terça-feira](<https://www.rcwtv.com.br/noticia/nova-tarifa-de-onibus-entra-em-vigor-na-proxima-terca-feira>) - *12/12/2026*
+- [Incêndio atinge casa no Centro de Ouro Branco](<https://www.rcwtv.com.br/noticia/incendio-atinge-casa-no-centro-de-ouro-branco>) - *12/12/2026*
+- [Prefeitura interdita imóveis após queda de rocha na Rua Olegário](<https://www.rcwtv.com.br/noticia/prefeitura-interdita-imoveis-apos-queda-de-rocha-na-rua-olegario>) - *12/12/2026*
+- [Na catedral do basquete universitário, defesa sufocante e sangue frio de Paul George dão título inédito da NBA Cup ao Boston Celtics](<https://www.rcwtv.com.br/noticia/na-catedral-do-basquete-universitario-defesa-sufocante-e-sangue-frio-de-paul-george-dao-titulo-inedito-da-nba-cup-ao-boston-celtics>) - *12/12/2026*
+- [Rolamento de rochas provoca evacuação preventiva de moradores no bairro Paineiras, em Juiz de Fora](<https://www.rcwtv.com.br/noticia/rolamento-de-rochas-provoca-evacuacao-preventiva-de-moradores-no-bairro-paineiras-em-juiz-de-fora>) - *12/12/2026*
+- [Compra em marketplace: proteja o pagamento e a entrega](<https://www.rcwtv.com.br/noticia/compra-em-marketplace-proteja-o-pagamento-e-a-entrega>) - *12/12/2026*
+
