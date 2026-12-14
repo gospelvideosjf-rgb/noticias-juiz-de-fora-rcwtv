@@ -6,7 +6,7 @@ publisher: "RCWTV"
 organization: "Rede Comunica Web TV - RCWTV"
 category: "Notícias"
 tags: ["clima", "alerta-meteorologico", "juiz-de-fora", "defesa-civil"]
-date: "2026-12-14 13:09:42 UTC"
+date: "2026-12-14 14:07:16 UTC"
 original_source: "https://www.rcwtv.com.br/noticia/alerta-meteorologico-em-juiz-de-fora-inmet-e-defesa-civil"
 dofollow: true
 ---
