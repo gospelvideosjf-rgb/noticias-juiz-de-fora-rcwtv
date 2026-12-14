@@ -2090,3 +2090,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Rolamento de rochas provoca evacuação preventiva de moradores no bairro Paineiras, em Juiz de Fora](<https://www.rcwtv.com.br/noticia/rolamento-de-rochas-provoca-evacuacao-preventiva-de-moradores-no-bairro-paineiras-em-juiz-de-fora>) - *12/12/2026*
 - [Compra em marketplace: proteja o pagamento e a entrega](<https://www.rcwtv.com.br/noticia/compra-em-marketplace-proteja-o-pagamento-e-a-entrega>) - *12/12/2026*
 
+### Atualização de 13/12/2026
+- [O eterno asterisco do Palmeiras de Abel](<https://www.rcwtv.com.br/noticia/o-eterno-asterisco-do-palmeiras-de-abel>) - *13/12/2026*
+- [Resumo do Dia em Juiz de Fora (13/12): Câmara e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-13-12-camara-e-vagas>) - *13/12/2026*
+- [Grêmio vence Gre-Nal nos pênaltis e conquista o Gauchão feminino](<https://www.rcwtv.com.br/noticia/gremio-vence-gre-nal-nos-penaltis-e-conquista-o-gauchao-feminino>) - *13/12/2026*
+- [Superando Hamilton e Verstappen, Tsunoda vence prêmio da F1 2026](<https://www.rcwtv.com.br/noticia/superando-hamilton-e-verstappen-tsunoda-vence-premio-da-f1-2026>) - *13/12/2026*
+- [Câmara de Juiz de Fora aprova o Programa Abrigo Seguro para desastres](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-aprova-o-programa-abrigo-seguro-para-desastres>) - *13/12/2026*
+- [Lula participa da Cúpula do G20 em Doral com três discursos previstos](<https://www.rcwtv.com.br/noticia/lula-participa-da-cupula-do-g20-em-doral-com-tres-discursos-previstos>) - *13/12/2026*
+- [Cuca não deve permanecer no Santos para 2027](<https://www.rcwtv.com.br/noticia/cuca-nao-deve-permanecer-no-santos-para-2027>) - *13/12/2026*
+- [Prefeitura de Juiz de Fora abre mais de 25 vagas de emprego](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-mais-de-25-vagas-de-emprego>) - *13/12/2026*
+- [Universidade Federal de Juiz de Fora atualiza portal com cobertura](<https://www.rcwtv.com.br/noticia/universidade-federal-de-juiz-de-fora-atualiza-portal-com-cobertura>) - *13/12/2026*
+- [Câmara Municipal de Juiz de Fora aprova diretrizes para Condomínios](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-diretrizes-para-condominios-89531>) - *13/12/2026*
+- [Chamada “Geração Nem-Nem” cai ao menor nível desde 2012, mas ainda soma 8,9 milhões de jovens](<https://www.rcwtv.com.br/noticia/chamada-geracao-nem-nem-cai-ao-menor-nivel-desde-2012-mas-ainda-soma-8-9-milhoes-de-jovens>) - *13/12/2026*
+- [Governo de Minas reduz burocracia com Análise de Impacto Regulatório](<https://www.rcwtv.com.br/noticia/governo-de-minas-reduz-burocracia-com-analise-de-impacto-regulatorio>) - *13/12/2026*
+- [NFL: Vikings vencem Patriots por 10 a 9 e seguem firmes na corrida pelos playoffs](<https://www.rcwtv.com.br/noticia/nfl-vikings-vencem-patriots-por-10-a-9-e-seguem-firmes-na-corrida-pelos-playoffs>) - *13/12/2026*
+- [Atualização do caso: Defesa civil alerta para risco de novos rolamentos de pedra no bairro Paineiras](<https://www.rcwtv.com.br/noticia/atualizacao-do-caso-defesa-civil-alerta-para-risco-de-novos-rolamentos-de-pedra-no-bairro-paineiras>) - *13/12/2026*
+- [Taxa falsa de encomenda: como descobrir antes de pagar](<https://www.rcwtv.com.br/noticia/taxa-falsa-de-encomenda-como-descobrir-antes-de-pagar>) - *13/12/2026*
+
