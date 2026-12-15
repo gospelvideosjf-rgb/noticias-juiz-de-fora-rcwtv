@@ -2107,3 +2107,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Atualização do caso: Defesa civil alerta para risco de novos rolamentos de pedra no bairro Paineiras](<https://www.rcwtv.com.br/noticia/atualizacao-do-caso-defesa-civil-alerta-para-risco-de-novos-rolamentos-de-pedra-no-bairro-paineiras>) - *13/12/2026*
 - [Taxa falsa de encomenda: como descobrir antes de pagar](<https://www.rcwtv.com.br/noticia/taxa-falsa-de-encomenda-como-descobrir-antes-de-pagar>) - *13/12/2026*
 
+### Atualização de 15/12/2026
+- [Secretário Destaca atuação de Noraldino Júnior pela reabertura](<https://www.rcwtv.com.br/noticia/secretario-destaca-atuacao-de-noraldino-junior-pela-reabertura>) - *15/12/2026*
+- [Plantão Digital da Polícia Civil em Juiz de Fora é alvo](<https://www.rcwtv.com.br/noticia/plantao-digital-da-policia-civil-em-juiz-de-fora-e-alvo>) - *15/12/2026*
+- [Pai denuncia espera de mais de 8 horas por atendimento na UPA](<https://www.rcwtv.com.br/noticia/pai-denuncia-espera-de-mais-de-8-horas-por-atendimento-na-upa>) - *15/12/2026*
+- [Crise financeira da prefeitura atinge educação em Juiz de Fora](<https://www.rcwtv.com.br/noticia/crise-financeira-da-prefeitura-atinge-educacao-em-juiz-de-fora>) - *15/12/2026*
+- [Papai Noel do Santa Cruz Shopping circula pelas ruas de Juiz de Fora](<https://www.rcwtv.com.br/noticia/papai-noel-do-santa-cruz-shopping-circula-pelas-ruas-de-juiz-de-fora>) - *15/12/2026*
+- [Carlos Eduardo Ferreira Pinto assume comando do Ministério Público](<https://www.rcwtv.com.br/noticia/carlos-eduardo-ferreira-pinto-assume-comando-do-ministerio-publico>) - *15/12/2026*
+- [Moradores denunciam lixão a céu aberto e abandono na Zona Sul](<https://www.rcwtv.com.br/noticia/moradores-denunciam-lixao-a-ceu-aberto-e-abandono-na-zona-sul>) - *15/12/2026*
+- [Mulher é agredida e sofre estupro após encontro em Juiz de Fora](<https://www.rcwtv.com.br/noticia/mulher-e-agredida-e-sofre-estupro-apos-encontro-em-juiz-de-fora>) - *15/12/2026*
+- [Manifestantes protestam em Juiz de Fora contra aumento da passagem](<https://www.rcwtv.com.br/noticia/manifestantes-protestam-em-juiz-de-fora-contra-aumento-da-passagem>) - *15/12/2026*
+- [Novo cadastro da Receita Federal começa a valer em janeiro](<https://www.rcwtv.com.br/noticia/novo-cadastro-da-receita-federal-comeca-a-valer-em-janeiro>) - *15/12/2026*
+- [Justiça suspende aumento da passagem de ônibus e tarifa segue em R$](<https://www.rcwtv.com.br/noticia/justica-suspende-aumento-da-passagem-de-onibus-e-tarifa-segue-em-r>) - *15/12/2026*
+- [Cesama realiza manutenção na ETA CDI nesta terça-feira em Juiz](<https://www.rcwtv.com.br/noticia/cesama-realiza-manutencao-na-eta-cdi-nesta-terca-feira-em-juiz>) - *15/12/2026*
+- [Fhemig formaliza parceria para gestão do Hospital Regional João](<https://www.rcwtv.com.br/noticia/fhemig-formaliza-parceria-para-gestao-do-hospital-regional-joao>) - *15/12/2026*
+- [Justiça suspende decreto que elevaria tarifa de ônibus em Juiz](<https://www.rcwtv.com.br/noticia/justica-suspende-decreto-que-elevaria-tarifa-de-onibus-em-juiz>) - *15/12/2026*
+- [Resumo do Dia em Juiz de Fora (14/12/2026)](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-14-12-2026>) - *15/12/2026*
+
