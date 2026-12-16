@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Secretário Destaca atuação de Noraldino Júnior pela reabertura](<https://www.rcwtv.com.br/noticia/secretario-destaca-atuacao-de-noraldino-junior-pela-reabertura>)
-- 📰 [Plantão Digital da Polícia Civil em Juiz de Fora é alvo](<https://www.rcwtv.com.br/noticia/plantao-digital-da-policia-civil-em-juiz-de-fora-e-alvo>)
-- 📰 [Pai denuncia espera de mais de 8 horas por atendimento na UPA](<https://www.rcwtv.com.br/noticia/pai-denuncia-espera-de-mais-de-8-horas-por-atendimento-na-upa>)
-- 📰 [Crise financeira da prefeitura atinge educação em Juiz de Fora](<https://www.rcwtv.com.br/noticia/crise-financeira-da-prefeitura-atinge-educacao-em-juiz-de-fora>)
-- 📰 [Papai Noel do Santa Cruz Shopping circula pelas ruas de Juiz de Fora](<https://www.rcwtv.com.br/noticia/papai-noel-do-santa-cruz-shopping-circula-pelas-ruas-de-juiz-de-fora>)
-- 📰 [Carlos Eduardo Ferreira Pinto assume comando do Ministério Público](<https://www.rcwtv.com.br/noticia/carlos-eduardo-ferreira-pinto-assume-comando-do-ministerio-publico>)
-- 📰 [Moradores denunciam lixão a céu aberto e abandono na Zona Sul](<https://www.rcwtv.com.br/noticia/moradores-denunciam-lixao-a-ceu-aberto-e-abandono-na-zona-sul>)
-- 📰 [Mulher é agredida e sofre estupro após encontro em Juiz de Fora](<https://www.rcwtv.com.br/noticia/mulher-e-agredida-e-sofre-estupro-apos-encontro-em-juiz-de-fora>)
-- 📰 [Manifestantes protestam em Juiz de Fora contra aumento da passagem](<https://www.rcwtv.com.br/noticia/manifestantes-protestam-em-juiz-de-fora-contra-aumento-da-passagem>)
-- 📰 [Novo cadastro da Receita Federal começa a valer em janeiro](<https://www.rcwtv.com.br/noticia/novo-cadastro-da-receita-federal-comeca-a-valer-em-janeiro>)
+- 📰 [Deputado Anuncia desbloqueio da nova Câmara de Juiz de Fora](<https://www.rcwtv.com.br/noticia/deputado-anuncia-desbloqueio-da-nova-camara-de-juiz-de-fora>)
+- 📰 [Caminhão com leite sai da pista e cai em córrego na BR-267](<https://www.rcwtv.com.br/noticia/caminhao-com-leite-sai-da-pista-e-cai-em-corrego-na-br-267>)
+- 📰 [Praça Prefeito Tarcísio Delgado recebe a última Missa do Impossível](<https://www.rcwtv.com.br/noticia/praca-prefeito-tarcisio-delgado-recebe-a-ultima-missa-do-impossivel>)
+- 📰 [Briga em academia no bairro Jardim Esperança termina com três](<https://www.rcwtv.com.br/noticia/briga-em-academia-no-bairro-jardim-esperanca-termina-com-tres>)
+- 📰 [Prefeitura de Juiz de Fora divulga mais de 30 vagas de emprego](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-divulga-mais-de-30-vagas-de-emprego-89755>)
+- 📰 [Impasse é destravado para transferência do antigo Fórum Benjamin](<https://www.rcwtv.com.br/noticia/impasse-e-destravado-para-transferencia-do-antigo-forum-benjamin>)
+- 📰 [Comércio de Juiz de Fora amplia horário para o Natal a partir](<https://www.rcwtv.com.br/noticia/comercio-de-juiz-de-fora-amplia-horario-para-o-natal-a-partir>)
+- 📰 [Câmara Municipal de Juiz de Fora aprova SAMU para saúde mental](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-samu-para-saude-mental>)
+- 📰 [Prédio do Fórum Benjamin Colucci será a nova sede da Câmara de Juiz](<https://www.rcwtv.com.br/noticia/predio-do-forum-benjamin-colucci-sera-a-nova-sede-da-camara-de-juiz>)
+- 📰 [Atualização sobre a escala 5x2](<https://www.rcwtv.com.br/noticia/atualizacao-sobre-a-escala-5x2>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

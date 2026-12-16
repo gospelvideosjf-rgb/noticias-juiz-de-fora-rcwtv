@@ -2124,3 +2124,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Justiça suspende decreto que elevaria tarifa de ônibus em Juiz](<https://www.rcwtv.com.br/noticia/justica-suspende-decreto-que-elevaria-tarifa-de-onibus-em-juiz>) - *15/12/2026*
 - [Resumo do Dia em Juiz de Fora (14/12/2026)](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-14-12-2026>) - *15/12/2026*
 
+### Atualização de 16/12/2026
+- [Deputado Anuncia desbloqueio da nova Câmara de Juiz de Fora](<https://www.rcwtv.com.br/noticia/deputado-anuncia-desbloqueio-da-nova-camara-de-juiz-de-fora>) - *16/12/2026*
+- [Caminhão com leite sai da pista e cai em córrego na BR-267](<https://www.rcwtv.com.br/noticia/caminhao-com-leite-sai-da-pista-e-cai-em-corrego-na-br-267>) - *16/12/2026*
+- [Praça Prefeito Tarcísio Delgado recebe a última Missa do Impossível](<https://www.rcwtv.com.br/noticia/praca-prefeito-tarcisio-delgado-recebe-a-ultima-missa-do-impossivel>) - *16/12/2026*
+- [Briga em academia no bairro Jardim Esperança termina com três](<https://www.rcwtv.com.br/noticia/briga-em-academia-no-bairro-jardim-esperanca-termina-com-tres>) - *16/12/2026*
+- [Prefeitura de Juiz de Fora divulga mais de 30 vagas de emprego](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-divulga-mais-de-30-vagas-de-emprego-89755>) - *16/12/2026*
+- [Impasse é destravado para transferência do antigo Fórum Benjamin](<https://www.rcwtv.com.br/noticia/impasse-e-destravado-para-transferencia-do-antigo-forum-benjamin>) - *16/12/2026*
+- [Comércio de Juiz de Fora amplia horário para o Natal a partir](<https://www.rcwtv.com.br/noticia/comercio-de-juiz-de-fora-amplia-horario-para-o-natal-a-partir>) - *16/12/2026*
+- [Câmara Municipal de Juiz de Fora aprova SAMU para saúde mental](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-samu-para-saude-mental>) - *16/12/2026*
+- [Prédio do Fórum Benjamin Colucci será a nova sede da Câmara de Juiz](<https://www.rcwtv.com.br/noticia/predio-do-forum-benjamin-colucci-sera-a-nova-sede-da-camara-de-juiz>) - *16/12/2026*
+- [Atualização sobre a escala 5x2](<https://www.rcwtv.com.br/noticia/atualizacao-sobre-a-escala-5x2>) - *16/12/2026*
+- [Câmara Municipal de Juiz de Fora aprova correção anual do limite](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-correcao-anual-do-limite>) - *16/12/2026*
+- [Cruzeiro oficializa renovação com Lucas Villalba até 2028](<https://www.rcwtv.com.br/noticia/cruzeiro-oficializa-renovacao-com-lucas-villalba-ate-2028>) - *16/12/2026*
+- [Acordo na ALMG destrava transferência do antigo Fórum Benjamin](<https://www.rcwtv.com.br/noticia/acordo-na-almg-destrava-transferencia-do-antigo-forum-benjamin>) - *16/12/2026*
+- [CPI das Emendas Impositivas aprova convocação de secretários](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-impositivas-aprova-convocacao-de-secretarios-89746>) - *16/12/2026*
+- [Resumo do Dia em Juiz de Fora (15/12): Câmara, trânsito e segurança](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-15-12-camara-transito-e-seguranca>) - *16/12/2026*
+
