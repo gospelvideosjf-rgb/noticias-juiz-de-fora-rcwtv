@@ -1,12 +1,12 @@
 ---
 title: "Alerta meteorológico em Juiz de Fora: INMET e Defesa Civil"
-description: "Perigo: Tempestade. Vigência informada: 2026-12-16 23:59."
+description: "Perigo: Chuvas Intensas. Vigência informada: 2026-12-17 23:59."
 canonical_url: "https://www.rcwtv.com.br/noticia/alerta-meteorologico-em-juiz-de-fora-inmet-e-defesa-civil"
 publisher: "RCWTV"
 organization: "Rede Comunica Web TV - RCWTV"
 category: "Notícias"
 tags: ["clima", "alerta-meteorologico", "juiz-de-fora", "defesa-civil"]
-date: "2026-12-16 04:31:34 UTC"
+date: "2026-12-17 11:12:05 UTC"
 original_source: "https://www.rcwtv.com.br/noticia/alerta-meteorologico-em-juiz-de-fora-inmet-e-defesa-civil"
 dofollow: true
 ---
@@ -15,7 +15,7 @@ dofollow: true
 
 > **Press Release Editorial RCWTV** | Fonte Oficial: [https://www.rcwtv.com.br/noticia/alerta-meteorologico-em-juiz-de-fora-inmet-e-defesa-civil](https://www.rcwtv.com.br/noticia/alerta-meteorologico-em-juiz-de-fora-inmet-e-defesa-civil)
 
-Perigo: Tempestade. Vigência informada: 2026-12-16 23:59.
+Perigo: Chuvas Intensas. Vigência informada: 2026-12-17 23:59.
 
 ---
 
