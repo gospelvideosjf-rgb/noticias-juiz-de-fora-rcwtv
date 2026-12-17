@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [E se o Neymar jogasse a “Master Liga” na Vila: e o Santos buscasse astros livres na Europa?](<https://www.rcwtv.com.br/noticia/e-se-o-neymar-jogasse-a-master-liga-na-vila-e-o-santos-buscasse-astros-livres-na-europa>)
-- 📰 [Palmeiras negocia por Danilo, mas esbarra em pedida do Botafogo](<https://www.rcwtv.com.br/noticia/palmeiras-negocia-por-danilo-mas-esbarra-em-pedida-do-botafogo>)
-- 📰 [Guanaes pede informações sobre Matheus Ferreira, e volante pode ganhar chance no São Paulo em 2027](<https://www.rcwtv.com.br/noticia/guanaes-pede-informacoes-sobre-matheus-ferreira-e-volante-pode-ganhar-chance-no-sao-paulo-em-2027>)
-- 📰 [JOIA DA BASE EXPLODE NO GALO E DESBANCA ÍDOLO! CRIA DE 18 ANOS ENTRA NA MIRA DO CONTINENTE E FAZ GOL HISTÓRICO](<https://www.rcwtv.com.br/noticia/joia-da-base-explode-no-galo-e-desbanca-idolo-cria-de-18-anos-entra-na-mira-do-continente-e-faz-gol-historico>)
-- 📰 [Vai alugar um imóvel para o Réveillon? Cinco cuidados para evitar golpes](<https://www.rcwtv.com.br/noticia/vai-alugar-um-imovel-para-o-reveillon-cinco-cuidados-para-evitar-golpes>)
-- 📰 [Com Natal de R$ 15 milhões e 55 escalas de cruzeiros, Balneário Camboriú se reinventa como destino turístico](<https://www.rcwtv.com.br/noticia/com-natal-de-r-15-milhoes-e-55-escalas-de-cruzeiros-balneario-camboriu-se-reinventa-como-destino-turistico>)
-- 📰 [Empresários investem R$ 20 milhões em projetos para destravar obras bilionárias no litoral de SC](<https://www.rcwtv.com.br/noticia/empresarios-investem-r-20-milhoes-em-projetos-para-destravar-obras-bilionarias-no-litoral-de-sc-89815>)
-- 📰 [Só 16,5% dos projetos inicialmente mapeados como bairros planejados atendem a critérios técnicos](<https://www.rcwtv.com.br/noticia/so-16-5-dos-projetos-inicialmente-mapeados-como-bairros-planejados-atendem-a-criterios-tecnicos>)
-- 📰 [Réveillon em hotel ou no iate? Com diárias abaixo de R$ 400 em marina, passar a virada a bordo é alternativa para turistas](<https://www.rcwtv.com.br/noticia/reveillon-em-hotel-ou-no-iate-com-diarias-abaixo-de-r-400-em-marina-passar-a-virada-a-bordo-e-alternativa-para-turistas>)
-- 📰 [Biópsia líquida prevê avanço do câncer meses antes dos exames de imagem](<https://www.rcwtv.com.br/noticia/biopsia-liquida-preve-avanco-do-cancer-meses-antes-dos-exames-de-imagem>)
+- 📰 [JF Empregos atualiza quadro com oportunidades em diversos setores](<https://www.rcwtv.com.br/noticia/jf-empregos-atualiza-quadro-com-oportunidades-em-diversos-setores>)
+- 📰 [Operação policial mira fraude virtual em licitações públicas em 12](<https://www.rcwtv.com.br/noticia/operacao-policial-mira-fraude-virtual-em-licitacoes-publicas-em-12>)
+- 📰 [Plataforma Vagou JF abre novas oportunidades de emprego](<https://www.rcwtv.com.br/noticia/plataforma-vagou-jf-abre-novas-oportunidades-de-emprego>)
+- 📰 [Juiz de Fora registra morte de jovem de 21 anos dentro de residência no bairro Cascatinha](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-morte-de-jovem-de-21-anos-dentro-de-residencia-no-bairro-cascatinha>)
+- 📰 [JF Empregos abre novas oportunidades com salários de até R$ 2.578](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-novas-oportunidades-com-salarios-de-ate-r-2-578>)
+- 📰 [Seis novos radares entram em operação em Juiz de Fora; veja os locais](<https://www.rcwtv.com.br/noticia/seis-novos-radares-entram-em-operacao-em-juiz-de-fora-veja-os-locais>)
+- 📰 [Câmara Municipal de Juiz de Fora aprova Lei Orçamentária de R$ 5,93](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-lei-orcamentaria-de-r-5-93>)
+- 📰 [Orquestra do Conservatório de Música se apresenta no Mercado](<https://www.rcwtv.com.br/noticia/orquestra-do-conservatorio-de-musica-se-apresenta-no-mercado>)
+- 📰 [Comércio de Montes Claros projeta alta de 3% nas vendas de Natal](<https://www.rcwtv.com.br/noticia/comercio-de-montes-claros-projeta-alta-de-3-nas-vendas-de-natal>)
+- 📰 [Governo de Minas inaugura UAI em Ressaquinha e amplia atendimento](<https://www.rcwtv.com.br/noticia/governo-de-minas-inaugura-uai-em-ressaquinha-e-amplia-atendimento>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

@@ -2158,3 +2158,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Juiz de Fora recebe espetáculo gratuito “O Boi e o Burro no Caminho de Belém” neste domingo (20/12)](<https://www.rcwtv.com.br/noticia/juiz-de-fora-recebe-espetaculo-gratuito-o-boi-e-o-burro-no-caminho-de-belem-neste-domingo-20-12>) - *16/12/2026*
 - [Governo de Minas paga R$ 105,7 milhões de dívida à União](<https://www.rcwtv.com.br/noticia/governo-de-minas-paga-r-105-7-milhoes-de-divida-a-uniao>) - *16/12/2026*
 
+### Atualização de 17/12/2026
+- [JF Empregos atualiza quadro com oportunidades em diversos setores](<https://www.rcwtv.com.br/noticia/jf-empregos-atualiza-quadro-com-oportunidades-em-diversos-setores>) - *17/12/2026*
+- [Operação policial mira fraude virtual em licitações públicas em 12](<https://www.rcwtv.com.br/noticia/operacao-policial-mira-fraude-virtual-em-licitacoes-publicas-em-12>) - *17/12/2026*
+- [Plataforma Vagou JF abre novas oportunidades de emprego](<https://www.rcwtv.com.br/noticia/plataforma-vagou-jf-abre-novas-oportunidades-de-emprego>) - *17/12/2026*
+- [Juiz de Fora registra morte de jovem de 21 anos dentro de residência no bairro Cascatinha](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-morte-de-jovem-de-21-anos-dentro-de-residencia-no-bairro-cascatinha>) - *17/12/2026*
+- [JF Empregos abre novas oportunidades com salários de até R$ 2.578](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-novas-oportunidades-com-salarios-de-ate-r-2-578>) - *17/12/2026*
+- [Seis novos radares entram em operação em Juiz de Fora; veja os locais](<https://www.rcwtv.com.br/noticia/seis-novos-radares-entram-em-operacao-em-juiz-de-fora-veja-os-locais>) - *17/12/2026*
+- [Câmara Municipal de Juiz de Fora aprova Lei Orçamentária de R$ 5,93](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-lei-orcamentaria-de-r-5-93>) - *17/12/2026*
+- [Orquestra do Conservatório de Música se apresenta no Mercado](<https://www.rcwtv.com.br/noticia/orquestra-do-conservatorio-de-musica-se-apresenta-no-mercado>) - *17/12/2026*
+- [Comércio de Montes Claros projeta alta de 3% nas vendas de Natal](<https://www.rcwtv.com.br/noticia/comercio-de-montes-claros-projeta-alta-de-3-nas-vendas-de-natal>) - *17/12/2026*
+- [Governo de Minas inaugura UAI em Ressaquinha e amplia atendimento](<https://www.rcwtv.com.br/noticia/governo-de-minas-inaugura-uai-em-ressaquinha-e-amplia-atendimento>) - *17/12/2026*
+- [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta>) - *17/12/2026*
+- [Minas Gerais registra alta de 30% nos gastos de turistas e atrai](<https://www.rcwtv.com.br/noticia/minas-gerais-registra-alta-de-30-nos-gastos-de-turistas-e-atrai>) - *17/12/2026*
+- [Ex-policial militar suspeito de ameaçar deputadas estaduais de Minas](<https://www.rcwtv.com.br/noticia/ex-policial-militar-suspeito-de-ameacar-deputadas-estaduais-de-minas>) - *17/12/2026*
+- [Parque Halfeld recebe serviços gratuitos do Fala JOTAEFE](<https://www.rcwtv.com.br/noticia/parque-halfeld-recebe-servicos-gratuitos-do-fala-jotaefe>) - *17/12/2026*
+- [Minas Gerais soma mais de 70 mil médicos com maioria atuando no interior](<https://www.rcwtv.com.br/noticia/minas-gerais-soma-mais-de-70-mil-medicos-com-maioria-atuando-no-interior>) - *17/12/2026*
+
