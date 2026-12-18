@@ -2192,3 +2192,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Riquelme é chamado para a Seleção Brasileira Sub-20 e disputará Sul-Americano](<https://www.rcwtv.com.br/noticia/riquelme-e-chamado-para-a-selecao-brasileira-sub-20-e-disputara-sul-americano>) - *17/12/2026*
 - [Câmara municipal Juiz de Fora analisa projeto para criar transporte](<https://www.rcwtv.com.br/noticia/camara-municipal-juiz-de-fora-analisa-projeto-para-criar-transporte>) - *17/12/2026*
 
+### Atualização de 18/12/2026
+- [MPMG e Polícia Civil deflagram operação contra grupo suspeito](<https://www.rcwtv.com.br/noticia/mpmg-e-policia-civil-deflagram-operacao-contra-grupo-suspeito>) - *18/12/2026*
+- [Polícia Civil conclui inquéritos sobre fraudes em contratos](<https://www.rcwtv.com.br/noticia/policia-civil-conclui-inqueritos-sobre-fraudes-em-contratos>) - *18/12/2026*
+- [Prefeitura de Juiz de Fora inicia transição para criar a Polícia](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-inicia-transicao-para-criar-a-policia>) - *18/12/2026*
+- [Polícia Civil de Minas Gerais investiga em Ubá o desaparecimento de mulher vista pela última vez em 12/12](<https://www.rcwtv.com.br/noticia/policia-civil-de-minas-gerais-investiga-em-uba-o-desaparecimento-de-mulher-vista-pela-ultima-vez-em-12-12>) - *18/12/2026*
+- [49ers batem Chargers no Thursday Night, chegam a 13-1 e batem recorde histórico na NFL 2026](<https://www.rcwtv.com.br/noticia/49ers-batem-chargers-no-thursday-night-chegam-a-13-1-e-batem-recorde-historico-na-nfl-2026>) - *18/12/2026*
+- [Governo de Minas nomeia 3 mil candidatos excedentes do concurso](<https://www.rcwtv.com.br/noticia/governo-de-minas-nomeia-3-mil-candidatos-excedentes-do-concurso>) - *18/12/2026*
+- [Marés atmosféricas influenciam o relógio biológico e o comportamento de insetos](<https://www.rcwtv.com.br/noticia/mares-atmosfericas-influenciam-o-relogio-biologico-e-o-comportamento-de-insetos>) - *18/12/2026*
+- [Polícia Civil investiga morte de Karen Kemper em Juiz de Fora](<https://www.rcwtv.com.br/noticia/policia-civil-investiga-morte-de-karen-kemper-em-juiz-de-fora>) - *18/12/2026*
+- [Governo de Minas nomeia 3 mil excedentes do concurso público da educação](<https://www.rcwtv.com.br/noticia/governo-de-minas-nomeia-3-mil-excedentes-do-concurso-publico-da-educacao>) - *18/12/2026*
+- [Seu celular realmente escuta suas conversas? Descubra por que aparecem anúncios sobre o que você fala](<https://www.rcwtv.com.br/noticia/seu-celular-realmente-escuta-suas-conversas-descubra-por-que-aparecem-anuncios-sobre-o-que-voce-fala>) - *18/12/2026*
+- [Por que anunciar em veículos de comunicação digitais pode fortalecer sua empresa?](<https://www.rcwtv.com.br/noticia/por-que-anunciar-em-veiculos-de-comunicacao-digitais-pode-fortalecer-sua-empresa>) - *18/12/2026*
+- [CPI das Emendas da Saúde convoca mais dois nomes e pede documentos](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-da-saude-convoca-mais-dois-nomes-e-pede-documentos>) - *18/12/2026*
+- [Justiça derruba liminar que suspendia reajuste da tarifa de ônibus](<https://www.rcwtv.com.br/noticia/justica-derruba-liminar-que-suspendia-reajuste-da-tarifa-de-onibus>) - *18/12/2026*
+- [Portal JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90020>) - *18/12/2026*
+- [Polícia Militar prende dois adultos e apreende adolescente por tráfico de drogas em Ouro Branco](<https://www.rcwtv.com.br/noticia/policia-militar-prende-dois-adultos-e-apreende-adolescente-por-trafico-de-drogas-em-ouro-branco>) - *18/12/2026*
+

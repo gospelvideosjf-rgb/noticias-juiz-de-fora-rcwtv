@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Marlon Siqueira defende controle de gastos e novos serviços na Câmara](<https://www.rcwtv.com.br/noticia/marlon-siqueira-defende-controle-de-gastos-e-novos-servicos-na-camara>)
-- 📰 [JF Empregos abre vagas com salários de até R$ 2.000 na semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-na-semana>)
-- 📰 [Fim de semana em Juiz de Fora terá calor de até 30°C e trovoadas](<https://www.rcwtv.com.br/noticia/fim-de-semana-em-juiz-de-fora-tera-calor-de-ate-30-c-e-trovoadas>)
-- 📰 [Câmara Municipal aprova orçamento de R$ 5,9 bilhões para Juiz](<https://www.rcwtv.com.br/noticia/camara-municipal-aprova-orcamento-de-r-5-9-bilhoes-para-juiz-89945>)
-- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-89944>)
-- 📰 [Resumo do Dia em Juiz de Fora (17/12): trânsito, Câmara e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-17-12-transito-camara-e-vagas>)
-- 📰 [Resumo do Dia em Juiz de Fora (17/12/2026)](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-17-12-2026>)
-- 📰 [Câmara de Juiz de Fora avalia regras para repasse de verbas da saúde](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-avalia-regras-para-repasse-de-verbas-da-saude-89941>)
-- 📰 [Projeto da UFJF e Prefeitura oferece testes sensoriais gratuitos](<https://www.rcwtv.com.br/noticia/projeto-da-ufjf-e-prefeitura-oferece-testes-sensoriais-gratuitos>)
-- 📰 [Ansal realiza mutirão para contratar motoristas de ônibus em Juiz](<https://www.rcwtv.com.br/noticia/ansal-realiza-mutirao-para-contratar-motoristas-de-onibus-em-juiz>)
+- 📰 [MPMG e Polícia Civil deflagram operação contra grupo suspeito](<https://www.rcwtv.com.br/noticia/mpmg-e-policia-civil-deflagram-operacao-contra-grupo-suspeito>)
+- 📰 [Polícia Civil conclui inquéritos sobre fraudes em contratos](<https://www.rcwtv.com.br/noticia/policia-civil-conclui-inqueritos-sobre-fraudes-em-contratos>)
+- 📰 [Prefeitura de Juiz de Fora inicia transição para criar a Polícia](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-inicia-transicao-para-criar-a-policia>)
+- 📰 [Polícia Civil de Minas Gerais investiga em Ubá o desaparecimento de mulher vista pela última vez em 12/12](<https://www.rcwtv.com.br/noticia/policia-civil-de-minas-gerais-investiga-em-uba-o-desaparecimento-de-mulher-vista-pela-ultima-vez-em-12-12>)
+- 📰 [49ers batem Chargers no Thursday Night, chegam a 13-1 e batem recorde histórico na NFL 2026](<https://www.rcwtv.com.br/noticia/49ers-batem-chargers-no-thursday-night-chegam-a-13-1-e-batem-recorde-historico-na-nfl-2026>)
+- 📰 [Governo de Minas nomeia 3 mil candidatos excedentes do concurso](<https://www.rcwtv.com.br/noticia/governo-de-minas-nomeia-3-mil-candidatos-excedentes-do-concurso>)
+- 📰 [Marés atmosféricas influenciam o relógio biológico e o comportamento de insetos](<https://www.rcwtv.com.br/noticia/mares-atmosfericas-influenciam-o-relogio-biologico-e-o-comportamento-de-insetos>)
+- 📰 [Polícia Civil investiga morte de Karen Kemper em Juiz de Fora](<https://www.rcwtv.com.br/noticia/policia-civil-investiga-morte-de-karen-kemper-em-juiz-de-fora>)
+- 📰 [Governo de Minas nomeia 3 mil excedentes do concurso público da educação](<https://www.rcwtv.com.br/noticia/governo-de-minas-nomeia-3-mil-excedentes-do-concurso-publico-da-educacao>)
+- 📰 [Seu celular realmente escuta suas conversas? Descubra por que aparecem anúncios sobre o que você fala](<https://www.rcwtv.com.br/noticia/seu-celular-realmente-escuta-suas-conversas-descubra-por-que-aparecem-anuncios-sobre-o-que-voce-fala>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
