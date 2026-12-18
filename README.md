@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [JF Empregos atualiza quadro com oportunidades em diversos setores](<https://www.rcwtv.com.br/noticia/jf-empregos-atualiza-quadro-com-oportunidades-em-diversos-setores>)
-- 📰 [Operação policial mira fraude virtual em licitações públicas em 12](<https://www.rcwtv.com.br/noticia/operacao-policial-mira-fraude-virtual-em-licitacoes-publicas-em-12>)
-- 📰 [Plataforma Vagou JF abre novas oportunidades de emprego](<https://www.rcwtv.com.br/noticia/plataforma-vagou-jf-abre-novas-oportunidades-de-emprego>)
-- 📰 [Juiz de Fora registra morte de jovem de 21 anos dentro de residência no bairro Cascatinha](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-morte-de-jovem-de-21-anos-dentro-de-residencia-no-bairro-cascatinha>)
-- 📰 [JF Empregos abre novas oportunidades com salários de até R$ 2.578](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-novas-oportunidades-com-salarios-de-ate-r-2-578>)
-- 📰 [Seis novos radares entram em operação em Juiz de Fora; veja os locais](<https://www.rcwtv.com.br/noticia/seis-novos-radares-entram-em-operacao-em-juiz-de-fora-veja-os-locais>)
-- 📰 [Câmara Municipal de Juiz de Fora aprova Lei Orçamentária de R$ 5,93](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-lei-orcamentaria-de-r-5-93>)
-- 📰 [Orquestra do Conservatório de Música se apresenta no Mercado](<https://www.rcwtv.com.br/noticia/orquestra-do-conservatorio-de-musica-se-apresenta-no-mercado>)
-- 📰 [Comércio de Montes Claros projeta alta de 3% nas vendas de Natal](<https://www.rcwtv.com.br/noticia/comercio-de-montes-claros-projeta-alta-de-3-nas-vendas-de-natal>)
-- 📰 [Governo de Minas inaugura UAI em Ressaquinha e amplia atendimento](<https://www.rcwtv.com.br/noticia/governo-de-minas-inaugura-uai-em-ressaquinha-e-amplia-atendimento>)
+- 📰 [Marlon Siqueira defende controle de gastos e novos serviços na Câmara](<https://www.rcwtv.com.br/noticia/marlon-siqueira-defende-controle-de-gastos-e-novos-servicos-na-camara>)
+- 📰 [JF Empregos abre vagas com salários de até R$ 2.000 na semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-na-semana>)
+- 📰 [Fim de semana em Juiz de Fora terá calor de até 30°C e trovoadas](<https://www.rcwtv.com.br/noticia/fim-de-semana-em-juiz-de-fora-tera-calor-de-ate-30-c-e-trovoadas>)
+- 📰 [Câmara Municipal aprova orçamento de R$ 5,9 bilhões para Juiz](<https://www.rcwtv.com.br/noticia/camara-municipal-aprova-orcamento-de-r-5-9-bilhoes-para-juiz-89945>)
+- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-89944>)
+- 📰 [Resumo do Dia em Juiz de Fora (17/12): trânsito, Câmara e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-17-12-transito-camara-e-vagas>)
+- 📰 [Resumo do Dia em Juiz de Fora (17/12/2026)](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-17-12-2026>)
+- 📰 [Câmara de Juiz de Fora avalia regras para repasse de verbas da saúde](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-avalia-regras-para-repasse-de-verbas-da-saude-89941>)
+- 📰 [Projeto da UFJF e Prefeitura oferece testes sensoriais gratuitos](<https://www.rcwtv.com.br/noticia/projeto-da-ufjf-e-prefeitura-oferece-testes-sensoriais-gratuitos>)
+- 📰 [Ansal realiza mutirão para contratar motoristas de ônibus em Juiz](<https://www.rcwtv.com.br/noticia/ansal-realiza-mutirao-para-contratar-motoristas-de-onibus-em-juiz>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

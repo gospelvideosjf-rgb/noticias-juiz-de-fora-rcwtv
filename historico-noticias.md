@@ -2175,3 +2175,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Parque Halfeld recebe serviços gratuitos do Fala JOTAEFE](<https://www.rcwtv.com.br/noticia/parque-halfeld-recebe-servicos-gratuitos-do-fala-jotaefe>) - *17/12/2026*
 - [Minas Gerais soma mais de 70 mil médicos com maioria atuando no interior](<https://www.rcwtv.com.br/noticia/minas-gerais-soma-mais-de-70-mil-medicos-com-maioria-atuando-no-interior>) - *17/12/2026*
 
+### Atualização de 17/12/2026
+- [Marlon Siqueira defende controle de gastos e novos serviços na Câmara](<https://www.rcwtv.com.br/noticia/marlon-siqueira-defende-controle-de-gastos-e-novos-servicos-na-camara>) - *17/12/2026*
+- [JF Empregos abre vagas com salários de até R$ 2.000 na semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-na-semana>) - *17/12/2026*
+- [Fim de semana em Juiz de Fora terá calor de até 30°C e trovoadas](<https://www.rcwtv.com.br/noticia/fim-de-semana-em-juiz-de-fora-tera-calor-de-ate-30-c-e-trovoadas>) - *17/12/2026*
+- [Câmara Municipal aprova orçamento de R$ 5,9 bilhões para Juiz](<https://www.rcwtv.com.br/noticia/camara-municipal-aprova-orcamento-de-r-5-9-bilhoes-para-juiz-89945>) - *17/12/2026*
+- [JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-89944>) - *17/12/2026*
+- [Resumo do Dia em Juiz de Fora (17/12): trânsito, Câmara e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-17-12-transito-camara-e-vagas>) - *17/12/2026*
+- [Resumo do Dia em Juiz de Fora (17/12/2026)](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-17-12-2026>) - *17/12/2026*
+- [Câmara de Juiz de Fora avalia regras para repasse de verbas da saúde](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-avalia-regras-para-repasse-de-verbas-da-saude-89941>) - *17/12/2026*
+- [Projeto da UFJF e Prefeitura oferece testes sensoriais gratuitos](<https://www.rcwtv.com.br/noticia/projeto-da-ufjf-e-prefeitura-oferece-testes-sensoriais-gratuitos>) - *17/12/2026*
+- [Ansal realiza mutirão para contratar motoristas de ônibus em Juiz](<https://www.rcwtv.com.br/noticia/ansal-realiza-mutirao-para-contratar-motoristas-de-onibus-em-juiz>) - *17/12/2026*
+- [Câmara Municipal celebra Natal em Juiz de Fora com show gospel](<https://www.rcwtv.com.br/noticia/camara-municipal-celebra-natal-em-juiz-de-fora-com-show-gospel>) - *17/12/2026*
+- [Secretaria de Mobilidade Urbana realiza ações educativas de trânsito](<https://www.rcwtv.com.br/noticia/secretaria-de-mobilidade-urbana-realiza-acoes-educativas-de-transito>) - *17/12/2026*
+- [Campo do Cerâmica recebe o 1º Jogo das Lendas do Futebol em Juiz](<https://www.rcwtv.com.br/noticia/campo-do-ceramica-recebe-o-1-jogo-das-lendas-do-futebol-em-juiz>) - *17/12/2026*
+- [Riquelme é chamado para a Seleção Brasileira Sub-20 e disputará Sul-Americano](<https://www.rcwtv.com.br/noticia/riquelme-e-chamado-para-a-selecao-brasileira-sub-20-e-disputara-sul-americano>) - *17/12/2026*
+- [Câmara municipal Juiz de Fora analisa projeto para criar transporte](<https://www.rcwtv.com.br/noticia/camara-municipal-juiz-de-fora-analisa-projeto-para-criar-transporte>) - *17/12/2026*
+
