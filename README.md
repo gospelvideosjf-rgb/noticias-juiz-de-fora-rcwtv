@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Santos possui conversas iniciais com Thiago Maia](<https://www.rcwtv.com.br/noticia/santos-possui-conversas-iniciais-com-thiago-maia>)
-- 📰 [Polícia Civil prende militar reformado por ameaçar companheira](<https://www.rcwtv.com.br/noticia/policia-civil-prende-militar-reformado-por-ameacar-companheira>)
-- 📰 [Vice-prefeito Marcelo Detoni comenta discussões sobre a sucessão](<https://www.rcwtv.com.br/noticia/vice-prefeito-marcelo-detoni-comenta-discussoes-sobre-a-sucessao>)
-- 📰 [Resumo do Dia em Juiz de Fora (18/12): vagas, radares e saúde](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-18-12-vagas-radares-e-saude>)
-- 📰 [Botafogo solicita à Justiça autorização para negociar 23 jogadores; veja valores mínimos de venda](<https://www.rcwtv.com.br/noticia/botafogo-solicita-a-justica-autorizacao-para-negociar-23-jogadores-veja-valores-minimos-de-venda>)
-- 📰 [2ª Corrida da Drogaria Souza altera trânsito na Cidade Alta neste](<https://www.rcwtv.com.br/noticia/2-corrida-da-drogaria-souza-altera-transito-na-cidade-alta-neste>)
-- 📰 [Portal JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90085>)
-- 📰 [Vitinho assume presidência e Maurício Delgado relatoria da segunda](<https://www.rcwtv.com.br/noticia/vitinho-assume-presidencia-e-mauricio-delgado-relatoria-da-segunda>)
-- 📰 [Prefeitura de Juiz de Fora debate obras do Periferia Viva](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-debate-obras-do-periferia-viva>)
-- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90082>)
+- 📰 [Biolab assina acordo para adquirir a MedQuímica e fábrica em Juiz](<https://www.rcwtv.com.br/noticia/biolab-assina-acordo-para-adquirir-a-medquimica-e-fabrica-em-juiz>)
+- 📰 [Conselheiro Lafaiete firma acordo para implantar o projeto Olho Vivo](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-o-projeto-olho-vivo>)
+- 📰 [Conselheiro Lafaiete firma acordo para implantar sistema](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-sistema>)
+- 📰 [Pedido de abertura da CPI dos Repasses da Saúde reúne oito](<https://www.rcwtv.com.br/noticia/pedido-de-abertura-da-cpi-dos-repasses-da-saude-reune-oito>)
+- 📰 [Motorista perde controle de caminhonete L200 e atinge veículos](<https://www.rcwtv.com.br/noticia/motorista-perde-controle-de-caminhonete-l200-e-atinge-veiculos>)
+- 📰 [Pesquisa da UFJF investiga materiais para tornar casas mais frescas](<https://www.rcwtv.com.br/noticia/pesquisa-da-ufjf-investiga-materiais-para-tornar-casas-mais-frescas>)
+- 📰 [Sistema S pode perder 5 mil vagas em Minas Gerais devido a ajuste](<https://www.rcwtv.com.br/noticia/sistema-s-pode-perder-5-mil-vagas-em-minas-gerais-devido-a-ajuste>)
+- 📰 [Morador enfrenta risco de perder plano de saúde após suspensão](<https://www.rcwtv.com.br/noticia/morador-enfrenta-risco-de-perder-plano-de-saude-apos-suspensao>)
+- 📰 [Piscina em Matias Barbosa abre ao público neste sábado](<https://www.rcwtv.com.br/noticia/piscina-em-matias-barbosa-abre-ao-publico-neste-sabado>)
+- 📰 [Governo de Minas premia destaques do esporte estadual em cerimônia](<https://www.rcwtv.com.br/noticia/governo-de-minas-premia-destaques-do-esporte-estadual-em-cerimonia>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

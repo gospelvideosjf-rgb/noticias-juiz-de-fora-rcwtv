@@ -2226,3 +2226,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Portal JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90078>) - *18/12/2026*
 - [Enem PPL registra recorde em Minas Gerais com mais de 10 mil](<https://www.rcwtv.com.br/noticia/enem-ppl-registra-recorde-em-minas-gerais-com-mais-de-10-mil>) - *18/12/2026*
 
+### Atualização de 19/12/2026
+- [Biolab assina acordo para adquirir a MedQuímica e fábrica em Juiz](<https://www.rcwtv.com.br/noticia/biolab-assina-acordo-para-adquirir-a-medquimica-e-fabrica-em-juiz>) - *19/12/2026*
+- [Conselheiro Lafaiete firma acordo para implantar o projeto Olho Vivo](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-o-projeto-olho-vivo>) - *19/12/2026*
+- [Conselheiro Lafaiete firma acordo para implantar sistema](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-sistema>) - *19/12/2026*
+- [Pedido de abertura da CPI dos Repasses da Saúde reúne oito](<https://www.rcwtv.com.br/noticia/pedido-de-abertura-da-cpi-dos-repasses-da-saude-reune-oito>) - *19/12/2026*
+- [Motorista perde controle de caminhonete L200 e atinge veículos](<https://www.rcwtv.com.br/noticia/motorista-perde-controle-de-caminhonete-l200-e-atinge-veiculos>) - *19/12/2026*
+- [Pesquisa da UFJF investiga materiais para tornar casas mais frescas](<https://www.rcwtv.com.br/noticia/pesquisa-da-ufjf-investiga-materiais-para-tornar-casas-mais-frescas>) - *19/12/2026*
+- [Sistema S pode perder 5 mil vagas em Minas Gerais devido a ajuste](<https://www.rcwtv.com.br/noticia/sistema-s-pode-perder-5-mil-vagas-em-minas-gerais-devido-a-ajuste>) - *19/12/2026*
+- [Morador enfrenta risco de perder plano de saúde após suspensão](<https://www.rcwtv.com.br/noticia/morador-enfrenta-risco-de-perder-plano-de-saude-apos-suspensao>) - *19/12/2026*
+- [Piscina em Matias Barbosa abre ao público neste sábado](<https://www.rcwtv.com.br/noticia/piscina-em-matias-barbosa-abre-ao-publico-neste-sabado>) - *19/12/2026*
+- [Governo de Minas premia destaques do esporte estadual em cerimônia](<https://www.rcwtv.com.br/noticia/governo-de-minas-premia-destaques-do-esporte-estadual-em-cerimonia>) - *19/12/2026*
+- [Weize Baterias oferece atendimento 24 horas e entrega grátis em Juiz](<https://www.rcwtv.com.br/noticia/weize-baterias-oferece-atendimento-24-horas-e-entrega-gratis-em-juiz>) - *19/12/2026*
+- [Nauana Silva dá show, conquista ouro inédito no World Masters de Judô e encerra jejum do Brasil](<https://www.rcwtv.com.br/noticia/nauana-silva-da-show-conquista-ouro-inedito-no-world-masters-de-judo-e-encerra-jejum-do-brasil>) - *19/12/2026*
+- [Avenida Deusdedith Salgado tem trânsito interditado após manobra](<https://www.rcwtv.com.br/noticia/avenida-deusdedith-salgado-tem-transito-interditado-apos-manobra>) - *19/12/2026*
+- [Produtores do Triângulo e Alto Paranaíba acessam R$ 3,3 bilhões](<https://www.rcwtv.com.br/noticia/produtores-do-triangulo-e-alto-paranaiba-acessam-r-3-3-bilhoes>) - *19/12/2026*
+- [Carreta bloqueia trânsito no sentido BR-040 após manobra inadequada](<https://www.rcwtv.com.br/noticia/carreta-bloqueia-transito-no-sentido-br-040-apos-manobra-inadequada>) - *19/12/2026*
+
