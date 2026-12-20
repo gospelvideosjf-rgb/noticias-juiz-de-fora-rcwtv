@@ -2243,3 +2243,17 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Produtores do Triângulo e Alto Paranaíba acessam R$ 3,3 bilhões](<https://www.rcwtv.com.br/noticia/produtores-do-triangulo-e-alto-paranaiba-acessam-r-3-3-bilhoes>) - *19/12/2026*
 - [Carreta bloqueia trânsito no sentido BR-040 após manobra inadequada](<https://www.rcwtv.com.br/noticia/carreta-bloqueia-transito-no-sentido-br-040-apos-manobra-inadequada>) - *19/12/2026*
 
+### Atualização de 20/12/2026
+- [Rio Paraibuna enfrenta degradação e milhões de metros cúbicos](<https://www.rcwtv.com.br/noticia/rio-paraibuna-enfrenta-degradacao-e-milhoes-de-metros-cubicos>) - *20/12/2026*
+- [Museu de Arte Murilo Mendes completa 21 anos de preservação cultural](<https://www.rcwtv.com.br/noticia/museu-de-arte-murilo-mendes-completa-21-anos-de-preservacao-cultural>) - *20/12/2026*
+- [Portal JF Empregos abre oportunidades com salários de até R$ 3.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-3-000>) - *20/12/2026*
+- [A conta para os 45 pontos no Brasileirão 2027 já começou! São Paulo estreiará contra Ceni e já tem problemas para o Majestoso](<https://www.rcwtv.com.br/noticia/a-conta-para-os-45-pontos-no-brasileirao-2027-ja-comecou-sao-paulo-estreiara-contra-ceni-e-ja-tem-problemas-para-o-majestoso>) - *20/12/2026*
+- [Familiares buscam por Bianca, de 49 anos, desaparecida em Juiz](<https://www.rcwtv.com.br/noticia/familiares-buscam-por-bianca-de-49-anos-desaparecida-em-juiz>) - *20/12/2026*
+- [Vice-prefeito de Juiz de Fora diz que não integra núcleo de Margarida](<https://www.rcwtv.com.br/noticia/vice-prefeito-de-juiz-de-fora-diz-que-nao-integra-nucleo-de-margarida>) - *20/12/2026*
+- [Prefeitura de Juiz de Fora abre 146 vagas de emprego no portal Vagou](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-146-vagas-de-emprego-no-portal-vagou>) - *20/12/2026*
+- [Cleitinho Azevedo prevê calamidade financeira no Governo de Minas](<https://www.rcwtv.com.br/noticia/cleitinho-azevedo-preve-calamidade-financeira-no-governo-de-minas>) - *20/12/2026*
+- [JF Empregos abre vagas com contratação imediata e salários de até R$](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-contratacao-imediata-e-salarios-de-ate-r-90151>) - *20/12/2026*
+- [Aeroporto da Serrinha foi inaugurado por Juscelino Kubitschek em 1958](<https://www.rcwtv.com.br/noticia/aeroporto-da-serrinha-foi-inaugurado-por-juscelino-kubitschek-em-1958>) - *20/12/2026*
+- [Bom Dia Juiz de Fora (20/12): notícias, serviços e tempo (21°C](<https://www.rcwtv.com.br/noticia/bom-dia-juiz-de-fora-20-12-noticias-servicos-e-tempo-21-c>) - *20/12/2026*
+- [Deepfake em golpes: como desconfiar de vídeos convincentes](<https://www.rcwtv.com.br/noticia/deepfake-em-golpes-como-desconfiar-de-videos-convincentes>) - *20/12/2026*
+

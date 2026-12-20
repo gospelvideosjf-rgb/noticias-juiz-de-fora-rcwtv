@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Biolab assina acordo para adquirir a MedQuímica e fábrica em Juiz](<https://www.rcwtv.com.br/noticia/biolab-assina-acordo-para-adquirir-a-medquimica-e-fabrica-em-juiz>)
-- 📰 [Conselheiro Lafaiete firma acordo para implantar o projeto Olho Vivo](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-o-projeto-olho-vivo>)
-- 📰 [Conselheiro Lafaiete firma acordo para implantar sistema](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-sistema>)
-- 📰 [Pedido de abertura da CPI dos Repasses da Saúde reúne oito](<https://www.rcwtv.com.br/noticia/pedido-de-abertura-da-cpi-dos-repasses-da-saude-reune-oito>)
-- 📰 [Motorista perde controle de caminhonete L200 e atinge veículos](<https://www.rcwtv.com.br/noticia/motorista-perde-controle-de-caminhonete-l200-e-atinge-veiculos>)
-- 📰 [Pesquisa da UFJF investiga materiais para tornar casas mais frescas](<https://www.rcwtv.com.br/noticia/pesquisa-da-ufjf-investiga-materiais-para-tornar-casas-mais-frescas>)
-- 📰 [Sistema S pode perder 5 mil vagas em Minas Gerais devido a ajuste](<https://www.rcwtv.com.br/noticia/sistema-s-pode-perder-5-mil-vagas-em-minas-gerais-devido-a-ajuste>)
-- 📰 [Morador enfrenta risco de perder plano de saúde após suspensão](<https://www.rcwtv.com.br/noticia/morador-enfrenta-risco-de-perder-plano-de-saude-apos-suspensao>)
-- 📰 [Piscina em Matias Barbosa abre ao público neste sábado](<https://www.rcwtv.com.br/noticia/piscina-em-matias-barbosa-abre-ao-publico-neste-sabado>)
-- 📰 [Governo de Minas premia destaques do esporte estadual em cerimônia](<https://www.rcwtv.com.br/noticia/governo-de-minas-premia-destaques-do-esporte-estadual-em-cerimonia>)
+- 📰 [Rio Paraibuna enfrenta degradação e milhões de metros cúbicos](<https://www.rcwtv.com.br/noticia/rio-paraibuna-enfrenta-degradacao-e-milhoes-de-metros-cubicos>)
+- 📰 [Museu de Arte Murilo Mendes completa 21 anos de preservação cultural](<https://www.rcwtv.com.br/noticia/museu-de-arte-murilo-mendes-completa-21-anos-de-preservacao-cultural>)
+- 📰 [Portal JF Empregos abre oportunidades com salários de até R$ 3.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-3-000>)
+- 📰 [A conta para os 45 pontos no Brasileirão 2027 já começou! São Paulo estreiará contra Ceni e já tem problemas para o Majestoso](<https://www.rcwtv.com.br/noticia/a-conta-para-os-45-pontos-no-brasileirao-2027-ja-comecou-sao-paulo-estreiara-contra-ceni-e-ja-tem-problemas-para-o-majestoso>)
+- 📰 [Familiares buscam por Bianca, de 49 anos, desaparecida em Juiz](<https://www.rcwtv.com.br/noticia/familiares-buscam-por-bianca-de-49-anos-desaparecida-em-juiz>)
+- 📰 [Vice-prefeito de Juiz de Fora diz que não integra núcleo de Margarida](<https://www.rcwtv.com.br/noticia/vice-prefeito-de-juiz-de-fora-diz-que-nao-integra-nucleo-de-margarida>)
+- 📰 [Prefeitura de Juiz de Fora abre 146 vagas de emprego no portal Vagou](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-146-vagas-de-emprego-no-portal-vagou>)
+- 📰 [Cleitinho Azevedo prevê calamidade financeira no Governo de Minas](<https://www.rcwtv.com.br/noticia/cleitinho-azevedo-preve-calamidade-financeira-no-governo-de-minas>)
+- 📰 [JF Empregos abre vagas com contratação imediata e salários de até R$](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-contratacao-imediata-e-salarios-de-ate-r-90151>)
+- 📰 [Aeroporto da Serrinha foi inaugurado por Juscelino Kubitschek em 1958](<https://www.rcwtv.com.br/noticia/aeroporto-da-serrinha-foi-inaugurado-por-juscelino-kubitschek-em-1958>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
