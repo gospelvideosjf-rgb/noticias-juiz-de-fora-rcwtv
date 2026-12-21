@@ -2257,3 +2257,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Bom Dia Juiz de Fora (20/12): notícias, serviços e tempo (21°C](<https://www.rcwtv.com.br/noticia/bom-dia-juiz-de-fora-20-12-noticias-servicos-e-tempo-21-c>) - *20/12/2026*
 - [Deepfake em golpes: como desconfiar de vídeos convincentes](<https://www.rcwtv.com.br/noticia/deepfake-em-golpes-como-desconfiar-de-videos-convincentes>) - *20/12/2026*
 
+### Atualização de 20/12/2026
+- [Signo de Leão: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-leao-datas-personalidade-amor-e-trabalho>) - *20/12/2026*
+- [Signo de Câncer: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-cancer-datas-personalidade-amor-e-trabalho>) - *20/12/2026*
+- [Signo de Touro: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-touro-datas-personalidade-amor-e-trabalho>) - *20/12/2026*
+- [Signo de Gêmeos: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-gemeos-datas-personalidade-amor-e-trabalho>) - *20/12/2026*
+- [Signo de Áries: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-aries-datas-personalidade-amor-e-trabalho>) - *20/12/2026*
+- [JF Empregos abre oportunidades em Juiz de Fora com salários de até R$ 2 mil](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-em-juiz-de-fora-com-salarios-de-ate-r-2-mil>) - *20/12/2026*
+- [HPS de Juiz de Fora restringe atendimentos após desabamentos neste domingo](<https://www.rcwtv.com.br/noticia/hps-de-juiz-de-fora-restringe-atendimentos-apos-desabamentos-neste-domingo>) - *20/12/2026*
+- [Horóscopo de hoje (20/12/2026): previsões para todos os signos](<https://www.rcwtv.com.br/noticia/horoscopo-de-hoje-20-12-2026-previsoes-para-todos-os-signos-90200>) - *20/12/2026*
+- [Horóscopo de hoje (20/12/2026): previsões para todos os signos](<https://www.rcwtv.com.br/noticia/horoscopo-de-hoje-20-12-2026-previsoes-para-todos-os-signos>) - *20/12/2026*
+- [Novo desabamento é registrado em Juiz de Fora neste domingo](<https://www.rcwtv.com.br/noticia/novo-desabamento-e-registrado-em-juiz-de-fora-neste-domingo>) - *20/12/2026*
+- [UFJF recebe R$ 1,35 milhão para desenvolver método alternativo ao uso de animais](<https://www.rcwtv.com.br/noticia/ufjf-recebe-r-1-35-milhao-para-desenvolver-metodo-alternativo-ao-uso-de-animais>) - *20/12/2026*
+- [Casa desaba na Rua José Lourenço e equipes atuam no bairro Borboleta](<https://www.rcwtv.com.br/noticia/casa-desaba-na-rua-jose-lourenco-e-equipes-atuam-no-bairro-borboleta>) - *20/12/2026*
+- [Associação de Moradores do Granbery diz que já alertava para riscos após desabamento em JF](<https://www.rcwtv.com.br/noticia/associacao-de-moradores-do-granbery-diz-que-ja-alertava-para-riscos-apos-desabamento-em-jf>) - *20/12/2026*
+- [Botafogo acerta contratação de Rodrigo Caetano como CEO de futebol](<https://www.rcwtv.com.br/noticia/botafogo-acerta-contratacao-de-rodrigo-caetano-como-ceo-de-futebol>) - *20/12/2026*
+- [Camping de basquete reúne jovens na Arena Faefid da UFJF](<https://www.rcwtv.com.br/noticia/camping-de-basquete-reune-jovens-na-arena-faefid-da-ufjf>) - *20/12/2026*
+
