@@ -2274,3 +2274,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Botafogo acerta contratação de Rodrigo Caetano como CEO de futebol](<https://www.rcwtv.com.br/noticia/botafogo-acerta-contratacao-de-rodrigo-caetano-como-ceo-de-futebol>) - *20/12/2026*
 - [Camping de basquete reúne jovens na Arena Faefid da UFJF](<https://www.rcwtv.com.br/noticia/camping-de-basquete-reune-jovens-na-arena-faefid-da-ufjf>) - *20/12/2026*
 
+### Atualização de 21/12/2026
+- [Defesa Civil intercala 54 unidades e decreta calamidade após desabamentos](<https://www.rcwtv.com.br/noticia/defesa-civil-intercala-54-unidades-e-decreta-calamidade-apos-desabamentos>) - *21/12/2026*
+- [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90377>) - *21/12/2026*
+- [Dívida do Santos chega a R$ 1,3 bilhão](<https://www.rcwtv.com.br/noticia/divida-do-santos-chega-a-r-1-3-bilhao>) - *21/12/2026*
+- [Moradores questionam qualidade de serviço na rua Major Maximiano](<https://www.rcwtv.com.br/noticia/moradores-questionam-qualidade-de-servico-na-rua-major-maximiano>) - *21/12/2026*
+- [BOMBA NA CIDADE DO GALO! Atlético muda comando, usa Sub-20 no Mineiro e vê “plano A” fechar com rival](<https://www.rcwtv.com.br/noticia/bomba-na-cidade-do-galo-atletico-muda-comando-usa-sub-20-no-mineiro-e-ve-plano-a-fechar-com-rival>) - *21/12/2026*
+- [Empresa Guardiões do Resgate é condenada por irregularidades no transporte do SUS](<https://www.rcwtv.com.br/noticia/empresa-guardioes-do-resgate-e-condenada-por-irregularidades-no-transporte-do-sus>) - *21/12/2026*
+- [Antigo Expominas vira FIEMG Expo Center com inauguração marcada para 28 de dezembro](<https://www.rcwtv.com.br/noticia/antigo-expominas-vira-fiemg-expo-center-com-inauguracao-marcada-para-28-de-dezembro>) - *21/12/2026*
+- [Nova sede da Câmara de Juiz de Fora pode homenagear Itamar Franco](<https://www.rcwtv.com.br/noticia/nova-sede-da-camara-de-juiz-de-fora-pode-homenagear-itamar-franco>) - *21/12/2026*
+- [Defesa civil interdita 54 casas no Granbery e no Borboleta](<https://www.rcwtv.com.br/noticia/defesa-civil-interdita-54-casas-no-granbery-e-no-borboleta>) - *21/12/2026*
+- [Cadela Áquila auxilia Corpo de Bombeiros em buscas após fortes chuvas](<https://www.rcwtv.com.br/noticia/cadela-aquila-auxilia-corpo-de-bombeiros-em-buscas-apos-fortes-chuvas>) - *21/12/2026*
+- [Neymar segue no Santos em 2027](<https://www.rcwtv.com.br/noticia/neymar-segue-no-santos-em-2027>) - *21/12/2026*
+- [BOMBA NO GALO! Esqueça Rodrigo Caetano: cúpula alvinegra fecha com ex-Grupo City para tentar salvar o clube](<https://www.rcwtv.com.br/noticia/bomba-no-galo-esqueca-rodrigo-caetano-cupula-alvinegra-fecha-com-ex-grupo-city-para-tentar-salvar-o-clube>) - *21/12/2026*
+- [Câmara Municipal de Juiz de Fora rejeita pedido de impeachment da prefeita Margarida Salomão](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-rejeita-pedido-de-impeachment-da-prefeita-margarida-salomao>) - *21/12/2026*
+- [Corpo em estado de decomposição é localizado no Rio Paraibuna em Juiz de Fora](<https://www.rcwtv.com.br/noticia/corpo-em-estado-de-decomposicao-e-localizado-no-rio-paraibuna-em-juiz-de-fora>) - *21/12/2026*
+- [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90364>) - *21/12/2026*
+

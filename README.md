@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Signo de Leão: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-leao-datas-personalidade-amor-e-trabalho>)
-- 📰 [Signo de Câncer: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-cancer-datas-personalidade-amor-e-trabalho>)
-- 📰 [Signo de Touro: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-touro-datas-personalidade-amor-e-trabalho>)
-- 📰 [Signo de Gêmeos: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-gemeos-datas-personalidade-amor-e-trabalho>)
-- 📰 [Signo de Áries: datas, personalidade, amor e trabalho](<https://www.rcwtv.com.br/noticia/signo-de-aries-datas-personalidade-amor-e-trabalho>)
-- 📰 [JF Empregos abre oportunidades em Juiz de Fora com salários de até R$ 2 mil](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-em-juiz-de-fora-com-salarios-de-ate-r-2-mil>)
-- 📰 [HPS de Juiz de Fora restringe atendimentos após desabamentos neste domingo](<https://www.rcwtv.com.br/noticia/hps-de-juiz-de-fora-restringe-atendimentos-apos-desabamentos-neste-domingo>)
-- 📰 [Horóscopo de hoje (20/12/2026): previsões para todos os signos](<https://www.rcwtv.com.br/noticia/horoscopo-de-hoje-20-12-2026-previsoes-para-todos-os-signos-90200>)
-- 📰 [Horóscopo de hoje (20/12/2026): previsões para todos os signos](<https://www.rcwtv.com.br/noticia/horoscopo-de-hoje-20-12-2026-previsoes-para-todos-os-signos>)
-- 📰 [Novo desabamento é registrado em Juiz de Fora neste domingo](<https://www.rcwtv.com.br/noticia/novo-desabamento-e-registrado-em-juiz-de-fora-neste-domingo>)
+- 📰 [Defesa Civil intercala 54 unidades e decreta calamidade após desabamentos](<https://www.rcwtv.com.br/noticia/defesa-civil-intercala-54-unidades-e-decreta-calamidade-apos-desabamentos>)
+- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90377>)
+- 📰 [Dívida do Santos chega a R$ 1,3 bilhão](<https://www.rcwtv.com.br/noticia/divida-do-santos-chega-a-r-1-3-bilhao>)
+- 📰 [Moradores questionam qualidade de serviço na rua Major Maximiano](<https://www.rcwtv.com.br/noticia/moradores-questionam-qualidade-de-servico-na-rua-major-maximiano>)
+- 📰 [BOMBA NA CIDADE DO GALO! Atlético muda comando, usa Sub-20 no Mineiro e vê “plano A” fechar com rival](<https://www.rcwtv.com.br/noticia/bomba-na-cidade-do-galo-atletico-muda-comando-usa-sub-20-no-mineiro-e-ve-plano-a-fechar-com-rival>)
+- 📰 [Empresa Guardiões do Resgate é condenada por irregularidades no transporte do SUS](<https://www.rcwtv.com.br/noticia/empresa-guardioes-do-resgate-e-condenada-por-irregularidades-no-transporte-do-sus>)
+- 📰 [Antigo Expominas vira FIEMG Expo Center com inauguração marcada para 28 de dezembro](<https://www.rcwtv.com.br/noticia/antigo-expominas-vira-fiemg-expo-center-com-inauguracao-marcada-para-28-de-dezembro>)
+- 📰 [Nova sede da Câmara de Juiz de Fora pode homenagear Itamar Franco](<https://www.rcwtv.com.br/noticia/nova-sede-da-camara-de-juiz-de-fora-pode-homenagear-itamar-franco>)
+- 📰 [Defesa civil interdita 54 casas no Granbery e no Borboleta](<https://www.rcwtv.com.br/noticia/defesa-civil-interdita-54-casas-no-granbery-e-no-borboleta>)
+- 📰 [Cadela Áquila auxilia Corpo de Bombeiros em buscas após fortes chuvas](<https://www.rcwtv.com.br/noticia/cadela-aquila-auxilia-corpo-de-bombeiros-em-buscas-apos-fortes-chuvas>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
