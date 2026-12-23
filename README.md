@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Defesa Civil intercala 54 unidades e decreta calamidade após desabamentos](<https://www.rcwtv.com.br/noticia/defesa-civil-intercala-54-unidades-e-decreta-calamidade-apos-desabamentos>)
-- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90377>)
-- 📰 [Dívida do Santos chega a R$ 1,3 bilhão](<https://www.rcwtv.com.br/noticia/divida-do-santos-chega-a-r-1-3-bilhao>)
-- 📰 [Moradores questionam qualidade de serviço na rua Major Maximiano](<https://www.rcwtv.com.br/noticia/moradores-questionam-qualidade-de-servico-na-rua-major-maximiano>)
-- 📰 [BOMBA NA CIDADE DO GALO! Atlético muda comando, usa Sub-20 no Mineiro e vê “plano A” fechar com rival](<https://www.rcwtv.com.br/noticia/bomba-na-cidade-do-galo-atletico-muda-comando-usa-sub-20-no-mineiro-e-ve-plano-a-fechar-com-rival>)
-- 📰 [Empresa Guardiões do Resgate é condenada por irregularidades no transporte do SUS](<https://www.rcwtv.com.br/noticia/empresa-guardioes-do-resgate-e-condenada-por-irregularidades-no-transporte-do-sus>)
-- 📰 [Antigo Expominas vira FIEMG Expo Center com inauguração marcada para 28 de dezembro](<https://www.rcwtv.com.br/noticia/antigo-expominas-vira-fiemg-expo-center-com-inauguracao-marcada-para-28-de-dezembro>)
-- 📰 [Nova sede da Câmara de Juiz de Fora pode homenagear Itamar Franco](<https://www.rcwtv.com.br/noticia/nova-sede-da-camara-de-juiz-de-fora-pode-homenagear-itamar-franco>)
-- 📰 [Defesa civil interdita 54 casas no Granbery e no Borboleta](<https://www.rcwtv.com.br/noticia/defesa-civil-interdita-54-casas-no-granbery-e-no-borboleta>)
-- 📰 [Cadela Áquila auxilia Corpo de Bombeiros em buscas após fortes chuvas](<https://www.rcwtv.com.br/noticia/cadela-aquila-auxilia-corpo-de-bombeiros-em-buscas-apos-fortes-chuvas>)
+- 📰 [JF Empregos atualiza quadro com oportunidades e salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/jf-empregos-atualiza-quadro-com-oportunidades-e-salarios-de-ate-r-2-000>)
+- 📰 [Operação policial apreende 7,5 kg de drogas e prende duas pessoas em Juiz de Fora](<https://www.rcwtv.com.br/noticia/operacao-policial-apreende-7-5-kg-de-drogas-e-prende-duas-pessoas-em-juiz-de-fora>)
+- 📰 [Polícia Civil e Militar prendem quatro suspeitos por tráfico em Perdões](<https://www.rcwtv.com.br/noticia/policia-civil-e-militar-prendem-quatro-suspeitos-por-trafico-em-perdoes>)
+- 📰 [Endrick e o milhão de gols](<https://www.rcwtv.com.br/noticia/endrick-e-o-milhao-de-gols>)
+- 📰 [Homem investigado em 51 inquéritos por furto de veículos é preso em Barbacena](<https://www.rcwtv.com.br/noticia/homem-investigado-em-51-inqueritos-por-furto-de-veiculos-e-preso-em-barbacena>)
+- 📰 [JF Empregos abre vagas com salários de até R$ 2.000 e início imediato](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-e-inicio-imediato>)
+- 📰 [Moradores organizam campanha de ajuda após desabamento no Borboleta](<https://www.rcwtv.com.br/noticia/moradores-organizam-campanha-de-ajuda-apos-desabamento-no-borboleta>)
+- 📰 [Carro cai de viaduto de 40 metros e deixa família ferida em Santos Dumont](<https://www.rcwtv.com.br/noticia/carro-cai-de-viaduto-de-40-metros-e-deixa-familia-ferida-em-santos-dumont>)
+- 📰 [SAMU atende quatro ocorrências graves na Zona da Mata entre 22/12 e 23/12](<https://www.rcwtv.com.br/noticia/samu-atende-quatro-ocorrencias-graves-na-zona-da-mata-entre-22-12-e-23-12>)
+- 📰 [Polícia Civil de Minas Gerais recebe doação de equipamentos hidráulicos](<https://www.rcwtv.com.br/noticia/policia-civil-de-minas-gerais-recebe-doacao-de-equipamentos-hidraulicos>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
