@@ -2325,3 +2325,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Câmara Municipal de Juiz de Fora aprova regras para venda de merenda escolar](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-regras-para-venda-de-merenda-escolar>) - *23/12/2026*
 - [Plano Diretor Participativo avança em Juiz de Fora com previsão de conclusão em 2027](<https://www.rcwtv.com.br/noticia/plano-diretor-participativo-avanca-em-juiz-de-fora-com-previsao-de-conclusao-em-2027>) - *23/12/2026*
 
+### Atualização de 24/12/2026
+- [Saúde mental no Natal: psicóloga orienta sobre empatia e apoio emocional](<https://www.rcwtv.com.br/noticia/saude-mental-no-natal-psicologa-orienta-sobre-empatia-e-apoio-emocional>) - *24/12/2026*
+- [Padaria Trigofrios abre vaga de atendente de padaria em Juiz de Fora](<https://www.rcwtv.com.br/noticia/padaria-trigofrios-abre-vaga-de-atendente-de-padaria-em-juiz-de-fora>) - *24/12/2026*
+- [Polícia desmantela laboratório de drogas em Juiz de Fora e prende mulher com 40 barras](<https://www.rcwtv.com.br/noticia/policia-desmantela-laboratorio-de-drogas-em-juiz-de-fora-e-prende-mulher-com-40-barras>) - *24/12/2026*
+- [Gomes Metalúrgica abre vaga de Vendedor(a) no Centro](<https://www.rcwtv.com.br/noticia/gomes-metalurgica-abre-vaga-de-vendedor-a-no-centro>) - *24/12/2026*
+- [Defesa Civil emite alerta de onda de calor em Juiz de Fora até o dia 31](<https://www.rcwtv.com.br/noticia/defesa-civil-emite-alerta-de-onda-de-calor-em-juiz-de-fora-ate-o-dia-31>) - *24/12/2026*
+- [Polícia Militar apreende 86 barras de cocaína, armas e laboratório em ações na Zona da Mata](<https://www.rcwtv.com.br/noticia/policia-militar-apreende-86-barras-de-cocaina-armas-e-laboratorio-em-acoes-na-zona-da-mata>) - *24/12/2026*
+- [Prefeitura assina contrato de R$ 35 milhões para segunda etapa de obras](<https://www.rcwtv.com.br/noticia/prefeitura-assina-contrato-de-r-35-milhoes-para-segunda-etapa-de-obras>) - *24/12/2026*
+- [I9 Administradora de Condomínios abre vaga de secretária em Juiz de Fora](<https://www.rcwtv.com.br/noticia/i9-administradora-de-condominios-abre-vaga-de-secretaria-em-juiz-de-fora>) - *24/12/2026*
+- [Incêndio em apartamento no Marumbi mobiliza o Corpo de Bombeiros](<https://www.rcwtv.com.br/noticia/incendio-em-apartamento-no-marumbi-mobiliza-o-corpo-de-bombeiros>) - *24/12/2026*
+- [Indústria farmacêutica anuncia investimento de R$ 180 milhões no Norte de Minas](<https://www.rcwtv.com.br/noticia/industria-farmaceutica-anuncia-investimento-de-r-180-milhoes-no-norte-de-minas>) - *24/12/2026*
+- [Empresa LMX abre vaga de estágio em administração em Juiz de Fora](<https://www.rcwtv.com.br/noticia/empresa-lmx-abre-vaga-de-estagio-em-administracao-em-juiz-de-fora>) - *24/12/2026*
+- [Obras de R$ 35 milhões no Córrego São Pedro incluem parque linear](<https://www.rcwtv.com.br/noticia/obras-de-r-35-milhoes-no-corrego-sao-pedro-incluem-parque-linear>) - *24/12/2026*
+- [Entrefarma abre vaga de consultora de vendas em Juiz de Fora](<https://www.rcwtv.com.br/noticia/entrefarma-abre-vaga-de-consultora-de-vendas-em-juiz-de-fora>) - *24/12/2026*
+- [Acidente na BR-267 em Leopoldina deixa um morto e três feridos graves](<https://www.rcwtv.com.br/noticia/acidente-na-br-267-em-leopoldina-deixa-um-morto-e-tres-feridos-graves>) - *24/12/2026*
+- [Incêndio em apartamento no bairro Marumbi mobiliza bombeiros em Juiz de Fora](<https://www.rcwtv.com.br/noticia/incendio-em-apartamento-no-bairro-marumbi-mobiliza-bombeiros-em-juiz-de-fora>) - *24/12/2026*
+

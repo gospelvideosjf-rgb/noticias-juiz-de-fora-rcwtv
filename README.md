@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Promessa de fim de alagamentos em bairros acumula atrasos e impasses](<https://www.rcwtv.com.br/noticia/promessa-de-fim-de-alagamentos-em-bairros-acumula-atrasos-e-impasses>)
-- 📰 [Servidores do HPS promovem ação de Natal para pacientes internados em Juiz de Fora](<https://www.rcwtv.com.br/noticia/servidores-do-hps-promovem-acao-de-natal-para-pacientes-internados-em-juiz-de-fora>)
-- 📰 [Suspeito de ser o mentor de latrocínio em Mar de Espanha é preso no Santa Cruz](<https://www.rcwtv.com.br/noticia/suspeito-de-ser-o-mentor-de-latrocinio-em-mar-de-espanha-e-preso-no-santa-cruz>)
-- 📰 [Prefeitura rescinde contrato de R$ 161 milhões para obras no Santa Luzia](<https://www.rcwtv.com.br/noticia/prefeitura-rescinde-contrato-de-r-161-milhoes-para-obras-no-santa-luzia>)
-- 📰 [Câmara Municipal promulga lei que cria a Política de Conectividade Digital](<https://www.rcwtv.com.br/noticia/camara-municipal-promulga-lei-que-cria-a-politica-de-conectividade-digital>)
-- 📰 [Projeto Tela Brasileira reúne mais de 1.900 pessoas em um ano em Juiz de Fora](<https://www.rcwtv.com.br/noticia/projeto-tela-brasileira-reune-mais-de-1-900-pessoas-em-um-ano-em-juiz-de-fora>)
-- 📰 [Pijama infantil de natal em Juiz de Fora custa menos de R$ 50](<https://www.rcwtv.com.br/noticia/pijama-infantil-de-natal-em-juiz-de-fora-custa-menos-de-r-50>)
-- 📰 [Resumo do Dia em Juiz de Fora (23/12): serviços, educação e trânsito](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-23-12-servicos-educacao-e-transito>)
-- 📰 [São Paulo mira destaques da Série B e muda estratégia no mercado para 2027](<https://www.rcwtv.com.br/noticia/sao-paulo-mira-destaques-da-serie-b-e-muda-estrategia-no-mercado-para-2027>)
-- 📰 [Arthur renova com o Santos](<https://www.rcwtv.com.br/noticia/arthur-renova-com-o-santos>)
+- 📰 [Saúde mental no Natal: psicóloga orienta sobre empatia e apoio emocional](<https://www.rcwtv.com.br/noticia/saude-mental-no-natal-psicologa-orienta-sobre-empatia-e-apoio-emocional>)
+- 📰 [Padaria Trigofrios abre vaga de atendente de padaria em Juiz de Fora](<https://www.rcwtv.com.br/noticia/padaria-trigofrios-abre-vaga-de-atendente-de-padaria-em-juiz-de-fora>)
+- 📰 [Polícia desmantela laboratório de drogas em Juiz de Fora e prende mulher com 40 barras](<https://www.rcwtv.com.br/noticia/policia-desmantela-laboratorio-de-drogas-em-juiz-de-fora-e-prende-mulher-com-40-barras>)
+- 📰 [Gomes Metalúrgica abre vaga de Vendedor(a) no Centro](<https://www.rcwtv.com.br/noticia/gomes-metalurgica-abre-vaga-de-vendedor-a-no-centro>)
+- 📰 [Defesa Civil emite alerta de onda de calor em Juiz de Fora até o dia 31](<https://www.rcwtv.com.br/noticia/defesa-civil-emite-alerta-de-onda-de-calor-em-juiz-de-fora-ate-o-dia-31>)
+- 📰 [Polícia Militar apreende 86 barras de cocaína, armas e laboratório em ações na Zona da Mata](<https://www.rcwtv.com.br/noticia/policia-militar-apreende-86-barras-de-cocaina-armas-e-laboratorio-em-acoes-na-zona-da-mata>)
+- 📰 [Prefeitura assina contrato de R$ 35 milhões para segunda etapa de obras](<https://www.rcwtv.com.br/noticia/prefeitura-assina-contrato-de-r-35-milhoes-para-segunda-etapa-de-obras>)
+- 📰 [I9 Administradora de Condomínios abre vaga de secretária em Juiz de Fora](<https://www.rcwtv.com.br/noticia/i9-administradora-de-condominios-abre-vaga-de-secretaria-em-juiz-de-fora>)
+- 📰 [Incêndio em apartamento no Marumbi mobiliza o Corpo de Bombeiros](<https://www.rcwtv.com.br/noticia/incendio-em-apartamento-no-marumbi-mobiliza-o-corpo-de-bombeiros>)
+- 📰 [Indústria farmacêutica anuncia investimento de R$ 180 milhões no Norte de Minas](<https://www.rcwtv.com.br/noticia/industria-farmaceutica-anuncia-investimento-de-r-180-milhoes-no-norte-de-minas>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
