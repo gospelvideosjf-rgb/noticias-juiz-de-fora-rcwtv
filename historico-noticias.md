@@ -2308,3 +2308,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Patriots chocam Arrowhead no fim, vencem Chiefs e derrubam invencibilidade de KC em casa](<https://www.rcwtv.com.br/noticia/patriots-chocam-arrowhead-no-fim-vencem-chiefs-e-derrubam-invencibilidade-de-kc-em-casa>) - *23/12/2026*
 - [Faculdade de Letras da UFJF promove primeira colônia de férias gratuita para adolescentes](<https://www.rcwtv.com.br/noticia/faculdade-de-letras-da-ufjf-promove-primeira-colonia-de-ferias-gratuita-para-adolescentes>) - *23/12/2026*
 
+### Atualização de 23/12/2026
+- [Promessa de fim de alagamentos em bairros acumula atrasos e impasses](<https://www.rcwtv.com.br/noticia/promessa-de-fim-de-alagamentos-em-bairros-acumula-atrasos-e-impasses>) - *23/12/2026*
+- [Servidores do HPS promovem ação de Natal para pacientes internados em Juiz de Fora](<https://www.rcwtv.com.br/noticia/servidores-do-hps-promovem-acao-de-natal-para-pacientes-internados-em-juiz-de-fora>) - *23/12/2026*
+- [Suspeito de ser o mentor de latrocínio em Mar de Espanha é preso no Santa Cruz](<https://www.rcwtv.com.br/noticia/suspeito-de-ser-o-mentor-de-latrocinio-em-mar-de-espanha-e-preso-no-santa-cruz>) - *23/12/2026*
+- [Prefeitura rescinde contrato de R$ 161 milhões para obras no Santa Luzia](<https://www.rcwtv.com.br/noticia/prefeitura-rescinde-contrato-de-r-161-milhoes-para-obras-no-santa-luzia>) - *23/12/2026*
+- [Câmara Municipal promulga lei que cria a Política de Conectividade Digital](<https://www.rcwtv.com.br/noticia/camara-municipal-promulga-lei-que-cria-a-politica-de-conectividade-digital>) - *23/12/2026*
+- [Projeto Tela Brasileira reúne mais de 1.900 pessoas em um ano em Juiz de Fora](<https://www.rcwtv.com.br/noticia/projeto-tela-brasileira-reune-mais-de-1-900-pessoas-em-um-ano-em-juiz-de-fora>) - *23/12/2026*
+- [Pijama infantil de natal em Juiz de Fora custa menos de R$ 50](<https://www.rcwtv.com.br/noticia/pijama-infantil-de-natal-em-juiz-de-fora-custa-menos-de-r-50>) - *23/12/2026*
+- [Resumo do Dia em Juiz de Fora (23/12): serviços, educação e trânsito](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-23-12-servicos-educacao-e-transito>) - *23/12/2026*
+- [São Paulo mira destaques da Série B e muda estratégia no mercado para 2027](<https://www.rcwtv.com.br/noticia/sao-paulo-mira-destaques-da-serie-b-e-muda-estrategia-no-mercado-para-2027>) - *23/12/2026*
+- [Arthur renova com o Santos](<https://www.rcwtv.com.br/noticia/arthur-renova-com-o-santos>) - *23/12/2026*
+- [Prefeitura de Juiz de Fora assina contrato para segunda etapa de obras no Córrego São Pedro](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-assina-contrato-para-segunda-etapa-de-obras-no-corrego-sao-pedro>) - *23/12/2026*
+- [Portal Olá Juiz de Fora celebra marca histórica de 100 mil seguidores](<https://www.rcwtv.com.br/noticia/portal-ola-juiz-de-fora-celebra-marca-historica-de-100-mil-seguidores>) - *23/12/2026*
+- [Ex-procuradores-gerais de Justiça relembram Marcos da história do MPMG](<https://www.rcwtv.com.br/noticia/ex-procuradores-gerais-de-justica-relembram-marcos-da-historia-do-mpmg>) - *23/12/2026*
+- [Câmara Municipal de Juiz de Fora aprova regras para venda de merenda escolar](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-aprova-regras-para-venda-de-merenda-escolar>) - *23/12/2026*
+- [Plano Diretor Participativo avança em Juiz de Fora com previsão de conclusão em 2027](<https://www.rcwtv.com.br/noticia/plano-diretor-participativo-avanca-em-juiz-de-fora-com-previsao-de-conclusao-em-2027>) - *23/12/2026*
+

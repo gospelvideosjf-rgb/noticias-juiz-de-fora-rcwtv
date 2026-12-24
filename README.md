@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [JF Empregos atualiza quadro com oportunidades e salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/jf-empregos-atualiza-quadro-com-oportunidades-e-salarios-de-ate-r-2-000>)
-- 📰 [Operação policial apreende 7,5 kg de drogas e prende duas pessoas em Juiz de Fora](<https://www.rcwtv.com.br/noticia/operacao-policial-apreende-7-5-kg-de-drogas-e-prende-duas-pessoas-em-juiz-de-fora>)
-- 📰 [Polícia Civil e Militar prendem quatro suspeitos por tráfico em Perdões](<https://www.rcwtv.com.br/noticia/policia-civil-e-militar-prendem-quatro-suspeitos-por-trafico-em-perdoes>)
-- 📰 [Endrick e o milhão de gols](<https://www.rcwtv.com.br/noticia/endrick-e-o-milhao-de-gols>)
-- 📰 [Homem investigado em 51 inquéritos por furto de veículos é preso em Barbacena](<https://www.rcwtv.com.br/noticia/homem-investigado-em-51-inqueritos-por-furto-de-veiculos-e-preso-em-barbacena>)
-- 📰 [JF Empregos abre vagas com salários de até R$ 2.000 e início imediato](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-e-inicio-imediato>)
-- 📰 [Moradores organizam campanha de ajuda após desabamento no Borboleta](<https://www.rcwtv.com.br/noticia/moradores-organizam-campanha-de-ajuda-apos-desabamento-no-borboleta>)
-- 📰 [Carro cai de viaduto de 40 metros e deixa família ferida em Santos Dumont](<https://www.rcwtv.com.br/noticia/carro-cai-de-viaduto-de-40-metros-e-deixa-familia-ferida-em-santos-dumont>)
-- 📰 [SAMU atende quatro ocorrências graves na Zona da Mata entre 22/12 e 23/12](<https://www.rcwtv.com.br/noticia/samu-atende-quatro-ocorrencias-graves-na-zona-da-mata-entre-22-12-e-23-12>)
-- 📰 [Polícia Civil de Minas Gerais recebe doação de equipamentos hidráulicos](<https://www.rcwtv.com.br/noticia/policia-civil-de-minas-gerais-recebe-doacao-de-equipamentos-hidraulicos>)
+- 📰 [Promessa de fim de alagamentos em bairros acumula atrasos e impasses](<https://www.rcwtv.com.br/noticia/promessa-de-fim-de-alagamentos-em-bairros-acumula-atrasos-e-impasses>)
+- 📰 [Servidores do HPS promovem ação de Natal para pacientes internados em Juiz de Fora](<https://www.rcwtv.com.br/noticia/servidores-do-hps-promovem-acao-de-natal-para-pacientes-internados-em-juiz-de-fora>)
+- 📰 [Suspeito de ser o mentor de latrocínio em Mar de Espanha é preso no Santa Cruz](<https://www.rcwtv.com.br/noticia/suspeito-de-ser-o-mentor-de-latrocinio-em-mar-de-espanha-e-preso-no-santa-cruz>)
+- 📰 [Prefeitura rescinde contrato de R$ 161 milhões para obras no Santa Luzia](<https://www.rcwtv.com.br/noticia/prefeitura-rescinde-contrato-de-r-161-milhoes-para-obras-no-santa-luzia>)
+- 📰 [Câmara Municipal promulga lei que cria a Política de Conectividade Digital](<https://www.rcwtv.com.br/noticia/camara-municipal-promulga-lei-que-cria-a-politica-de-conectividade-digital>)
+- 📰 [Projeto Tela Brasileira reúne mais de 1.900 pessoas em um ano em Juiz de Fora](<https://www.rcwtv.com.br/noticia/projeto-tela-brasileira-reune-mais-de-1-900-pessoas-em-um-ano-em-juiz-de-fora>)
+- 📰 [Pijama infantil de natal em Juiz de Fora custa menos de R$ 50](<https://www.rcwtv.com.br/noticia/pijama-infantil-de-natal-em-juiz-de-fora-custa-menos-de-r-50>)
+- 📰 [Resumo do Dia em Juiz de Fora (23/12): serviços, educação e trânsito](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-23-12-servicos-educacao-e-transito>)
+- 📰 [São Paulo mira destaques da Série B e muda estratégia no mercado para 2027](<https://www.rcwtv.com.br/noticia/sao-paulo-mira-destaques-da-serie-b-e-muda-estrategia-no-mercado-para-2027>)
+- 📰 [Arthur renova com o Santos](<https://www.rcwtv.com.br/noticia/arthur-renova-com-o-santos>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
