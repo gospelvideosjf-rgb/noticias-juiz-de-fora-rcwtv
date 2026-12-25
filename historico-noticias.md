@@ -2342,3 +2342,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Acidente na BR-267 em Leopoldina deixa um morto e três feridos graves](<https://www.rcwtv.com.br/noticia/acidente-na-br-267-em-leopoldina-deixa-um-morto-e-tres-feridos-graves>) - *24/12/2026*
 - [Incêndio em apartamento no bairro Marumbi mobiliza bombeiros em Juiz de Fora](<https://www.rcwtv.com.br/noticia/incendio-em-apartamento-no-bairro-marumbi-mobiliza-bombeiros-em-juiz-de-fora>) - *24/12/2026*
 
+### Atualização de 24/12/2026
+- [Prefeitura de Juiz de Fora reforça proibição de fogos ruidosos](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-reforca-proibicao-de-fogos-ruidosos>) - *24/12/2026*
+- [Contrato até 2030 e missão explosiva: Cadu Santoro chega ao Galo para estancar a crise e dar fim aos achismos!](<https://www.rcwtv.com.br/noticia/contrato-ate-2030-e-missao-explosiva-cadu-santoro-chega-ao-galo-para-estancar-a-crise-e-dar-fim-aos-achismos>) - *24/12/2026*
+- [Homem é encontrado morto no Rio Paraibuna na altura do Jóquei Clube II](<https://www.rcwtv.com.br/noticia/homem-e-encontrado-morto-no-rio-paraibuna-na-altura-do-joquei-clube-ii>) - *24/12/2026*
+- [Resumo do Dia em Juiz de Fora (24/12): salários, Câmara e saúde](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-24-12-salarios-camara-e-saude>) - *24/12/2026*
+- [Campanha em Juiz de Fora arrecada alimentos para o Natal Solidário](<https://www.rcwtv.com.br/noticia/campanha-em-juiz-de-fora-arrecada-alimentos-para-o-natal-solidario>) - *24/12/2026*
+- [Bairro Araújo ganha nova área verde batizada com o nome de Praça Dona Maria de Lourdes Cosso](<https://www.rcwtv.com.br/noticia/bairro-araujo-ganha-nova-area-verde-batizada-com-o-nome-de-praca-dona-maria-de-lourdes-cosso>) - *24/12/2026*
+- [Resumo do Dia em Juiz de Fora (24/12): Câmara, saúde e salários](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-24-12-camara-saude-e-salarios>) - *24/12/2026*
+- [Sisu 2027 define datas de inscrições e regras para o processo seletivo](<https://www.rcwtv.com.br/noticia/sisu-2027-define-datas-de-inscricoes-e-regras-para-o-processo-seletivo>) - *24/12/2026*
+- [Novo projeto propõe transporte coletivo por lotação em Juiz de Fora](<https://www.rcwtv.com.br/noticia/novo-projeto-propoe-transporte-coletivo-por-lotacao-em-juiz-de-fora>) - *24/12/2026*
+- [NATES/UFJF celebra 30 anos de atuação e fortalecimento do Sistema Único de Saúde](<https://www.rcwtv.com.br/noticia/nates-ufjf-celebra-30-anos-de-atuacao-e-fortalecimento-do-sistema-unico-de-saude>) - *24/12/2026*
+- [CPI do Saúde Servidor define presidência e vai investigar plano de saúde](<https://www.rcwtv.com.br/noticia/cpi-do-saude-servidor-define-presidencia-e-vai-investigar-plano-de-saude>) - *24/12/2026*
+- [Mais de 2.200 famílias são habilitadas ao programa minha casa](<https://www.rcwtv.com.br/noticia/mais-de-2-200-familias-sao-habilitadas-ao-programa-minha-casa>) - *24/12/2026*
+- [Rua José Lourenço é parcialmente liberada após avaliações no Borboleta](<https://www.rcwtv.com.br/noticia/rua-jose-lourenco-e-parcialmente-liberada-apos-avaliacoes-no-borboleta>) - *24/12/2026*
+- [Militar reformado transforma triciclo em Papai Noel nas ruas](<https://www.rcwtv.com.br/noticia/militar-reformado-transforma-triciclo-em-papai-noel-nas-ruas>) - *24/12/2026*
+- [Prefeitura de Juiz de Fora assina contrato de R$ 35 milhões para obras de macrodrenagem](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-assina-contrato-de-r-35-milhoes-para-obras-de-macrodrenagem>) - *24/12/2026*
+

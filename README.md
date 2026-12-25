@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Saúde mental no Natal: psicóloga orienta sobre empatia e apoio emocional](<https://www.rcwtv.com.br/noticia/saude-mental-no-natal-psicologa-orienta-sobre-empatia-e-apoio-emocional>)
-- 📰 [Padaria Trigofrios abre vaga de atendente de padaria em Juiz de Fora](<https://www.rcwtv.com.br/noticia/padaria-trigofrios-abre-vaga-de-atendente-de-padaria-em-juiz-de-fora>)
-- 📰 [Polícia desmantela laboratório de drogas em Juiz de Fora e prende mulher com 40 barras](<https://www.rcwtv.com.br/noticia/policia-desmantela-laboratorio-de-drogas-em-juiz-de-fora-e-prende-mulher-com-40-barras>)
-- 📰 [Gomes Metalúrgica abre vaga de Vendedor(a) no Centro](<https://www.rcwtv.com.br/noticia/gomes-metalurgica-abre-vaga-de-vendedor-a-no-centro>)
-- 📰 [Defesa Civil emite alerta de onda de calor em Juiz de Fora até o dia 31](<https://www.rcwtv.com.br/noticia/defesa-civil-emite-alerta-de-onda-de-calor-em-juiz-de-fora-ate-o-dia-31>)
-- 📰 [Polícia Militar apreende 86 barras de cocaína, armas e laboratório em ações na Zona da Mata](<https://www.rcwtv.com.br/noticia/policia-militar-apreende-86-barras-de-cocaina-armas-e-laboratorio-em-acoes-na-zona-da-mata>)
-- 📰 [Prefeitura assina contrato de R$ 35 milhões para segunda etapa de obras](<https://www.rcwtv.com.br/noticia/prefeitura-assina-contrato-de-r-35-milhoes-para-segunda-etapa-de-obras>)
-- 📰 [I9 Administradora de Condomínios abre vaga de secretária em Juiz de Fora](<https://www.rcwtv.com.br/noticia/i9-administradora-de-condominios-abre-vaga-de-secretaria-em-juiz-de-fora>)
-- 📰 [Incêndio em apartamento no Marumbi mobiliza o Corpo de Bombeiros](<https://www.rcwtv.com.br/noticia/incendio-em-apartamento-no-marumbi-mobiliza-o-corpo-de-bombeiros>)
-- 📰 [Indústria farmacêutica anuncia investimento de R$ 180 milhões no Norte de Minas](<https://www.rcwtv.com.br/noticia/industria-farmaceutica-anuncia-investimento-de-r-180-milhoes-no-norte-de-minas>)
+- 📰 [Prefeitura de Juiz de Fora reforça proibição de fogos ruidosos](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-reforca-proibicao-de-fogos-ruidosos>)
+- 📰 [Contrato até 2030 e missão explosiva: Cadu Santoro chega ao Galo para estancar a crise e dar fim aos achismos!](<https://www.rcwtv.com.br/noticia/contrato-ate-2030-e-missao-explosiva-cadu-santoro-chega-ao-galo-para-estancar-a-crise-e-dar-fim-aos-achismos>)
+- 📰 [Homem é encontrado morto no Rio Paraibuna na altura do Jóquei Clube II](<https://www.rcwtv.com.br/noticia/homem-e-encontrado-morto-no-rio-paraibuna-na-altura-do-joquei-clube-ii>)
+- 📰 [Resumo do Dia em Juiz de Fora (24/12): salários, Câmara e saúde](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-24-12-salarios-camara-e-saude>)
+- 📰 [Campanha em Juiz de Fora arrecada alimentos para o Natal Solidário](<https://www.rcwtv.com.br/noticia/campanha-em-juiz-de-fora-arrecada-alimentos-para-o-natal-solidario>)
+- 📰 [Bairro Araújo ganha nova área verde batizada com o nome de Praça Dona Maria de Lourdes Cosso](<https://www.rcwtv.com.br/noticia/bairro-araujo-ganha-nova-area-verde-batizada-com-o-nome-de-praca-dona-maria-de-lourdes-cosso>)
+- 📰 [Resumo do Dia em Juiz de Fora (24/12): Câmara, saúde e salários](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-24-12-camara-saude-e-salarios>)
+- 📰 [Sisu 2027 define datas de inscrições e regras para o processo seletivo](<https://www.rcwtv.com.br/noticia/sisu-2027-define-datas-de-inscricoes-e-regras-para-o-processo-seletivo>)
+- 📰 [Novo projeto propõe transporte coletivo por lotação em Juiz de Fora](<https://www.rcwtv.com.br/noticia/novo-projeto-propoe-transporte-coletivo-por-lotacao-em-juiz-de-fora>)
+- 📰 [NATES/UFJF celebra 30 anos de atuação e fortalecimento do Sistema Único de Saúde](<https://www.rcwtv.com.br/noticia/nates-ufjf-celebra-30-anos-de-atuacao-e-fortalecimento-do-sistema-unico-de-saude>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
