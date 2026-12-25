@@ -6,7 +6,7 @@ publisher: "RCWTV"
 organization: "Rede Comunica Web TV - RCWTV"
 category: "Notícias"
 tags: ["noticias", "rcwtv"]
-date: "2026-12-25 16:55:38 UTC"
+date: "2026-12-25 18:50:10 UTC"
 original_source: "https://www.rcwtv.com.br/noticia/vaga-de-cozinheiro-escolar-aberta-na-empresa-o-encantamento-em-juiz-de-fora"
 dofollow: true
 ---
