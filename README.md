@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Semana 16 da NFL pega fogo no Natal. Vitórias dramáticas de Texans e Bears nos segundos finais](<https://www.rcwtv.com.br/noticia/semana-16-da-nfl-pega-fogo-no-natal-vitorias-dramaticas-de-texans-e-bears-nos-segundos-finais>)
-- 📰 [Boston Celtics tritura o Miami Heat no Natal e chega a sua 11ª vitória consecutiva](<https://www.rcwtv.com.br/noticia/boston-celtics-tritura-o-miami-heat-no-natal-e-chega-a-sua-11-vitoria-consecutiva>)
-- 📰 [Prefeitura do Rio mantém nível de Calor 5 pelo quarto dia consecutivo na cidade](<https://www.rcwtv.com.br/noticia/prefeitura-do-rio-mantem-nivel-de-calor-5-pelo-quarto-dia-consecutivo-na-cidade>)
-- 📰 [Câmara Municipal de Juiz de Fora lamenta falecimento do ex-vereador Paulo Gutierrez](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-lamenta-falecimento-do-ex-vereador-paulo-gutierrez>)
-- 📰 [JF Empregos reúne 12 vagas de trabalho em Juiz de Fora nesta data](<https://www.rcwtv.com.br/noticia/jf-empregos-reune-12-vagas-de-trabalho-em-juiz-de-fora-nesta-data>)
-- 📰 [Universidade Federal de Juiz de Fora abre 500 vagas para pós-graduação](<https://www.rcwtv.com.br/noticia/universidade-federal-de-juiz-de-fora-abre-500-vagas-para-pos-graduacao>)
-- 📰 [Vaga de Analista Administrativo-Financeiro na OHME em Juiz de Fora](<https://www.rcwtv.com.br/noticia/vaga-de-analista-administrativo-financeiro-na-ohme-em-juiz-de-fora>)
-- 📰 [Knicks perde revanche da final da NBA para o Spurs e passa Natal com recorde negativo](<https://www.rcwtv.com.br/noticia/knicks-perde-revanche-da-final-da-nba-para-o-spurs-e-passa-natal-com-recorde-negativo>)
-- 📰 [Bills vencem Broncos com TD heroico de DJ Moore no fim e encaminham liderança geral da AFC](<https://www.rcwtv.com.br/noticia/bills-vencem-broncos-com-td-heroico-de-dj-moore-no-fim-e-encaminham-lideranca-geral-da-afc>)
-- 📰 [Light deve religar energia no Rio de Janeiro em 24 horas por decisão judicial](<https://www.rcwtv.com.br/noticia/light-deve-religar-energia-no-rio-de-janeiro-em-24-horas-por-decisao-judicial>)
+- 📰 [Resumo do Dia em Juiz de Fora (26/12): saúde, vagas e Câmara](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-26-12-saude-vagas-e-camara>)
+- 📰 [Resumo do Dia em Juiz de Fora (26/12): calor de 31°C, voos e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-26-12-calor-de-31-c-voos-e-vagas>)
+- 📰 [Termômetros chegam a 36 graus neste sábado em Juiz de Fora](<https://www.rcwtv.com.br/noticia/termometros-chegam-a-36-graus-neste-sabado-em-juiz-de-fora>)
+- 📰 [Polícia Civil apura morte de Daniel dos Santos, de 16 anos, na Cidade de Deus](<https://www.rcwtv.com.br/noticia/policia-civil-apura-morte-de-daniel-dos-santos-de-16-anos-na-cidade-de-deus>)
+- 📰 [Edson Fachin dá cinco dias para André Mendonça responder no caso Master](<https://www.rcwtv.com.br/noticia/edson-fachin-da-cinco-dias-para-andre-mendonca-responder-no-caso-master>)
+- 📰 [ANÁLISE: Por que o Inter foi rebaixado?](<https://www.rcwtv.com.br/noticia/analise-por-que-o-inter-foi-rebaixado>)
+- 📰 [Receitas médicas do SUS terão desenhos e vídeos a partir de 2027](<https://www.rcwtv.com.br/noticia/receitas-medicas-do-sus-terao-desenhos-e-videos-a-partir-de-2027>)
+- 📰 [Lula anuncia Gilberto Kassab e Fátima Bezerra para compor sua equipe ministerial](<https://www.rcwtv.com.br/noticia/lula-anuncia-gilberto-kassab-e-fatima-bezerra-para-compor-sua-equipe-ministerial>)
+- 📰 [ANÁLISE: Por que o Grêmio decaiu tanto?](<https://www.rcwtv.com.br/noticia/analise-por-que-o-gremio-decaiu-tanto>)
+- 📰 [Projeto Vagou Juiz de Fora divulga mais de 146 vagas de emprego com novas oportunidades](<https://www.rcwtv.com.br/noticia/projeto-vagou-juiz-de-fora-divulga-mais-de-146-vagas-de-emprego-com-novas-oportunidades>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

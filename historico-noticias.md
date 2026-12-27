@@ -2376,3 +2376,16 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Prepara Cursos abre vaga de estágio de recepção no Centro com bolsa de R$ 600](<https://www.rcwtv.com.br/noticia/prepara-cursos-abre-vaga-de-estagio-de-recepcao-no-centro-com-bolsa-de-r-600>) - *26/12/2026*
 - [Estripulia abre vaga de fiscal de loja com benefícios em Juiz de Fora](<https://www.rcwtv.com.br/noticia/estripulia-abre-vaga-de-fiscal-de-loja-com-beneficios-em-juiz-de-fora>) - *26/12/2026*
 
+### Atualização de 26/12/2026
+- [Resumo do Dia em Juiz de Fora (26/12): saúde, vagas e Câmara](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-26-12-saude-vagas-e-camara>) - *26/12/2026*
+- [Resumo do Dia em Juiz de Fora (26/12): calor de 31°C, voos e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-26-12-calor-de-31-c-voos-e-vagas>) - *26/12/2026*
+- [Termômetros chegam a 36 graus neste sábado em Juiz de Fora](<https://www.rcwtv.com.br/noticia/termometros-chegam-a-36-graus-neste-sabado-em-juiz-de-fora>) - *26/12/2026*
+- [Polícia Civil apura morte de Daniel dos Santos, de 16 anos, na Cidade de Deus](<https://www.rcwtv.com.br/noticia/policia-civil-apura-morte-de-daniel-dos-santos-de-16-anos-na-cidade-de-deus>) - *26/12/2026*
+- [Edson Fachin dá cinco dias para André Mendonça responder no caso Master](<https://www.rcwtv.com.br/noticia/edson-fachin-da-cinco-dias-para-andre-mendonca-responder-no-caso-master>) - *26/12/2026*
+- [ANÁLISE: Por que o Inter foi rebaixado?](<https://www.rcwtv.com.br/noticia/analise-por-que-o-inter-foi-rebaixado>) - *26/12/2026*
+- [Receitas médicas do SUS terão desenhos e vídeos a partir de 2027](<https://www.rcwtv.com.br/noticia/receitas-medicas-do-sus-terao-desenhos-e-videos-a-partir-de-2027>) - *26/12/2026*
+- [Lula anuncia Gilberto Kassab e Fátima Bezerra para compor sua equipe ministerial](<https://www.rcwtv.com.br/noticia/lula-anuncia-gilberto-kassab-e-fatima-bezerra-para-compor-sua-equipe-ministerial>) - *26/12/2026*
+- [ANÁLISE: Por que o Grêmio decaiu tanto?](<https://www.rcwtv.com.br/noticia/analise-por-que-o-gremio-decaiu-tanto>) - *26/12/2026*
+- [Projeto Vagou Juiz de Fora divulga mais de 146 vagas de emprego com novas oportunidades](<https://www.rcwtv.com.br/noticia/projeto-vagou-juiz-de-fora-divulga-mais-de-146-vagas-de-emprego-com-novas-oportunidades>) - *26/12/2026*
+- [Papai Noe leva presentes a crianças do Parque Burnier após tragédia das chuvas em Juiz de Fora](<https://www.rcwtv.com.br/noticia/papai-noe-leva-presentes-a-criancas-do-parque-burnier-apos-tragedia-das-chuvas-em-juiz-de-fora>) - *26/12/2026*
+
