@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Resumo do Dia em Juiz de Fora (26/12): saúde, vagas e Câmara](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-26-12-saude-vagas-e-camara>)
-- 📰 [Resumo do Dia em Juiz de Fora (26/12): calor de 31°C, voos e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-26-12-calor-de-31-c-voos-e-vagas>)
-- 📰 [Termômetros chegam a 36 graus neste sábado em Juiz de Fora](<https://www.rcwtv.com.br/noticia/termometros-chegam-a-36-graus-neste-sabado-em-juiz-de-fora>)
-- 📰 [Polícia Civil apura morte de Daniel dos Santos, de 16 anos, na Cidade de Deus](<https://www.rcwtv.com.br/noticia/policia-civil-apura-morte-de-daniel-dos-santos-de-16-anos-na-cidade-de-deus>)
-- 📰 [Edson Fachin dá cinco dias para André Mendonça responder no caso Master](<https://www.rcwtv.com.br/noticia/edson-fachin-da-cinco-dias-para-andre-mendonca-responder-no-caso-master>)
-- 📰 [ANÁLISE: Por que o Inter foi rebaixado?](<https://www.rcwtv.com.br/noticia/analise-por-que-o-inter-foi-rebaixado>)
-- 📰 [Receitas médicas do SUS terão desenhos e vídeos a partir de 2027](<https://www.rcwtv.com.br/noticia/receitas-medicas-do-sus-terao-desenhos-e-videos-a-partir-de-2027>)
-- 📰 [Lula anuncia Gilberto Kassab e Fátima Bezerra para compor sua equipe ministerial](<https://www.rcwtv.com.br/noticia/lula-anuncia-gilberto-kassab-e-fatima-bezerra-para-compor-sua-equipe-ministerial>)
-- 📰 [ANÁLISE: Por que o Grêmio decaiu tanto?](<https://www.rcwtv.com.br/noticia/analise-por-que-o-gremio-decaiu-tanto>)
-- 📰 [Projeto Vagou Juiz de Fora divulga mais de 146 vagas de emprego com novas oportunidades](<https://www.rcwtv.com.br/noticia/projeto-vagou-juiz-de-fora-divulga-mais-de-146-vagas-de-emprego-com-novas-oportunidades>)
+- 📰 [Juiz de Fora recebe máquina para retirada gratuita de kits de prevenção ao HIV](<https://www.rcwtv.com.br/noticia/juiz-de-fora-recebe-maquina-para-retirada-gratuita-de-kits-de-prevencao-ao-hiv>)
+- 📰 [Polícia Federal prende advogado Matheus Diniz Sathler Garcia investigado em MG](<https://www.rcwtv.com.br/noticia/policia-federal-prende-advogado-matheus-diniz-sathler-garcia-investigado-em-mg>)
+- 📰 [De saída! Vasco acerta venda de Nuno Moreira para clube mexicano](<https://www.rcwtv.com.br/noticia/de-saida-vasco-acerta-venda-de-nuno-moreira-para-clube-mexicano>)
+- 📰 [Juiz de Fora registra calor de até 33°C e umidade em 63% neste domingo](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-calor-de-ate-33-c-e-umidade-em-63-neste-domingo>)
+- 📰 [Férias escolares não autorizam redução de pensão alimentícia](<https://www.rcwtv.com.br/noticia/ferias-escolares-nao-autorizam-reducao-de-pensao-alimenticia>)
+- 📰 [iPhone protegido: ajustes de privacidade e conta para conferir](<https://www.rcwtv.com.br/noticia/iphone-protegido-ajustes-de-privacidade-e-conta-para-conferir>)
+- 📰 [Estudantes da PUC-Campinas criam assistente agronômico e vão à final da Hack Brasil 2026](<https://www.rcwtv.com.br/noticia/estudantes-da-puc-campinas-criam-assistente-agronomico-e-vao-a-final-da-hack-brasil-2026>)
+- 📰 [Estudantes do IFSP conquistam 93 medalhas na OBMEP 2026](<https://www.rcwtv.com.br/noticia/estudantes-do-ifsp-conquistam-93-medalhas-na-obmep-2026>)
+- 📰 [UEMS abre 20 vagas para alunos especiais em mestrado com inscrições até fevereiro](<https://www.rcwtv.com.br/noticia/uems-abre-20-vagas-para-alunos-especiais-em-mestrado-com-inscricoes-ate-fevereiro>)
+- 📰 [UFCG abre inscrições para Doutorado em Desenvolvimento e Inovação Tecnológica](<https://www.rcwtv.com.br/noticia/ufcg-abre-inscricoes-para-doutorado-em-desenvolvimento-e-inovacao-tecnologica>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

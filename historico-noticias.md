@@ -2389,3 +2389,17 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Projeto Vagou Juiz de Fora divulga mais de 146 vagas de emprego com novas oportunidades](<https://www.rcwtv.com.br/noticia/projeto-vagou-juiz-de-fora-divulga-mais-de-146-vagas-de-emprego-com-novas-oportunidades>) - *26/12/2026*
 - [Papai Noe leva presentes a crianças do Parque Burnier após tragédia das chuvas em Juiz de Fora](<https://www.rcwtv.com.br/noticia/papai-noe-leva-presentes-a-criancas-do-parque-burnier-apos-tragedia-das-chuvas-em-juiz-de-fora>) - *26/12/2026*
 
+### Atualização de 27/12/2026
+- [Juiz de Fora recebe máquina para retirada gratuita de kits de prevenção ao HIV](<https://www.rcwtv.com.br/noticia/juiz-de-fora-recebe-maquina-para-retirada-gratuita-de-kits-de-prevencao-ao-hiv>) - *27/12/2026*
+- [Polícia Federal prende advogado Matheus Diniz Sathler Garcia investigado em MG](<https://www.rcwtv.com.br/noticia/policia-federal-prende-advogado-matheus-diniz-sathler-garcia-investigado-em-mg>) - *27/12/2026*
+- [De saída! Vasco acerta venda de Nuno Moreira para clube mexicano](<https://www.rcwtv.com.br/noticia/de-saida-vasco-acerta-venda-de-nuno-moreira-para-clube-mexicano>) - *27/12/2026*
+- [Juiz de Fora registra calor de até 33°C e umidade em 63% neste domingo](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-calor-de-ate-33-c-e-umidade-em-63-neste-domingo>) - *27/12/2026*
+- [Férias escolares não autorizam redução de pensão alimentícia](<https://www.rcwtv.com.br/noticia/ferias-escolares-nao-autorizam-reducao-de-pensao-alimenticia>) - *27/12/2026*
+- [iPhone protegido: ajustes de privacidade e conta para conferir](<https://www.rcwtv.com.br/noticia/iphone-protegido-ajustes-de-privacidade-e-conta-para-conferir>) - *27/12/2026*
+- [Estudantes da PUC-Campinas criam assistente agronômico e vão à final da Hack Brasil 2026](<https://www.rcwtv.com.br/noticia/estudantes-da-puc-campinas-criam-assistente-agronomico-e-vao-a-final-da-hack-brasil-2026>) - *27/12/2026*
+- [Estudantes do IFSP conquistam 93 medalhas na OBMEP 2026](<https://www.rcwtv.com.br/noticia/estudantes-do-ifsp-conquistam-93-medalhas-na-obmep-2026>) - *27/12/2026*
+- [UEMS abre 20 vagas para alunos especiais em mestrado com inscrições até fevereiro](<https://www.rcwtv.com.br/noticia/uems-abre-20-vagas-para-alunos-especiais-em-mestrado-com-inscricoes-ate-fevereiro>) - *27/12/2026*
+- [UFCG abre inscrições para Doutorado em Desenvolvimento e Inovação Tecnológica](<https://www.rcwtv.com.br/noticia/ufcg-abre-inscricoes-para-doutorado-em-desenvolvimento-e-inovacao-tecnologica>) - *27/12/2026*
+- [Universidade Presbiteriana Mackenzie divulga valores e prazos da pós-graduação](<https://www.rcwtv.com.br/noticia/universidade-presbiteriana-mackenzie-divulga-valores-e-prazos-da-pos-graduacao>) - *27/12/2026*
+- [Após quatro temporadas no Vasco, Jair acerta com o Botafogo até 2028](<https://www.rcwtv.com.br/noticia/apos-quatro-temporadas-no-vasco-jair-acerta-com-o-botafogo-ate-2028>) - *27/12/2026*
+
