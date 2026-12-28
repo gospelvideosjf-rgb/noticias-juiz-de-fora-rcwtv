@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Felipe Morais, William e outros atletas do Cruzeiro se apresentam e passam por exames médicos de olho na temporada de 2027](<https://www.rcwtv.com.br/noticia/felipe-morais-william-e-outros-atletas-do-cruzeiro-se-apresentam-e-passam-por-exames-medicos-de-olho-na-temporada-de-2027>)
-- 📰 [Com futuro ainda não traçado, Chico da Costa se reapresenta para a temporada de 2027](<https://www.rcwtv.com.br/noticia/com-futuro-ainda-nao-tracado-chico-da-costa-se-reapresenta-para-a-temporada-de-2027>)
-- 📰 [Pesquisadores brasileiros pedem o reconhecimento da ciência indígena como autônoma](<https://www.rcwtv.com.br/noticia/pesquisadores-brasileiros-pedem-o-reconhecimento-da-ciencia-indigena-como-autonoma>)
-- 📰 [Inscrição no CNPJ técnico para autônomos é prorrogada para março de 2027](<https://www.rcwtv.com.br/noticia/inscricao-no-cnpj-tecnico-para-autonomos-e-prorrogada-para-marco-de-2027>)
-- 📰 [Flamengo renova contrato por empréstimo de jovem da base por mais 1 ano](<https://www.rcwtv.com.br/noticia/flamengo-renova-contrato-por-emprestimo-de-jovem-da-base-por-mais-1-ano>)
-- 📰 [Economia Circular vai integrar base curricular da educação profissional no Brasil](<https://www.rcwtv.com.br/noticia/economia-circular-vai-integrar-base-curricular-da-educacao-profissional-no-brasil>)
-- 📰 [Em busca de reforçar o meio-campo, Palmeiras avalia Alexander](<https://www.rcwtv.com.br/noticia/em-busca-de-reforcar-o-meio-campo-palmeiras-avalia-alexander>)
-- 📰 [Empresa Brasil de Comunicação esclarece atuação na cobertura da posse](<https://www.rcwtv.com.br/noticia/empresa-brasil-de-comunicacao-esclarece-atuacao-na-cobertura-da-posse>)
-- 📰 [Juiz de Fora recebe máquina para retirada gratuita de kits de prevenção ao HIV](<https://www.rcwtv.com.br/noticia/juiz-de-fora-recebe-maquina-para-retirada-gratuita-de-kits-de-prevencao-ao-hiv>)
-- 📰 [Polícia Federal prende advogado Matheus Diniz Sathler Garcia investigado em MG](<https://www.rcwtv.com.br/noticia/policia-federal-prende-advogado-matheus-diniz-sathler-garcia-investigado-em-mg>)
+- 📰 [São Paulo libera Patryck Lanza, que deve seguir para o Sport](<https://www.rcwtv.com.br/noticia/sao-paulo-libera-patryck-lanza-que-deve-seguir-para-o-sport>)
+- 📰 [Flamengo prepara reformulação no elenco e busca negociar De La Cruz, Allan e Viña na janela de transferências](<https://www.rcwtv.com.br/noticia/flamengo-prepara-reformulacao-no-elenco-e-busca-negociar-de-la-cruz-allan-e-vina-na-janela-de-transferencias>)
+- 📰 [Vereadores de Juiz de Fora destinam R$ 46,3 milhões em 806 emendas ao Orçamento](<https://www.rcwtv.com.br/noticia/vereadores-de-juiz-de-fora-destinam-r-46-3-milhoes-em-806-emendas-ao-orcamento>)
+- 📰 [Câmara Municipal de Juiz de Fora registra mais de 19 mil proposições no biênio](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-registra-mais-de-19-mil-proposicoes-no-bienio>)
+- 📰 [Cruzeiro e Santos encaminham acerto por novo empréstimo de Gabigol: Saiba as condições !](<https://www.rcwtv.com.br/noticia/cruzeiro-e-santos-encaminham-acerto-por-novo-emprestimo-de-gabigol-saiba-as-condicoes>)
+- 📰 [Câmara Municipal de Juiz de Fora registra média de quase 27 proposições por dia](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-registra-media-de-quase-27-proposicoes-por-dia>)
+- 📰 [Batida entre carro e moto deixa jovem ferido na Rua Bady Geara](<https://www.rcwtv.com.br/noticia/batida-entre-carro-e-moto-deixa-jovem-ferido-na-rua-bady-geara>)
+- 📰 [Anvisa proíbe comercialização de lotes falsificados de bioestimuladores](<https://www.rcwtv.com.br/noticia/anvisa-proibe-comercializacao-de-lotes-falsificados-de-bioestimuladores>)
+- 📰 [Pais têm até 15 de janeiro para efetivar matrícula na rede estadual de Minas Gerais](<https://www.rcwtv.com.br/noticia/pais-tem-ate-15-de-janeiro-para-efetivar-matricula-na-rede-estadual-de-minas-gerais>)
+- 📰 [Victória Pijamas lança pijama completo por R$ 29,90 em Juiz de Fora](<https://www.rcwtv.com.br/noticia/victoria-pijamas-lanca-pijama-completo-por-r-29-90-em-juiz-de-fora>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

@@ -2413,3 +2413,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Em busca de reforçar o meio-campo, Palmeiras avalia Alexander](<https://www.rcwtv.com.br/noticia/em-busca-de-reforcar-o-meio-campo-palmeiras-avalia-alexander>) - *27/12/2026*
 - [Empresa Brasil de Comunicação esclarece atuação na cobertura da posse](<https://www.rcwtv.com.br/noticia/empresa-brasil-de-comunicacao-esclarece-atuacao-na-cobertura-da-posse>) - *27/12/2026*
 
+### Atualização de 28/12/2026
+- [São Paulo libera Patryck Lanza, que deve seguir para o Sport](<https://www.rcwtv.com.br/noticia/sao-paulo-libera-patryck-lanza-que-deve-seguir-para-o-sport>) - *28/12/2026*
+- [Flamengo prepara reformulação no elenco e busca negociar De La Cruz, Allan e Viña na janela de transferências](<https://www.rcwtv.com.br/noticia/flamengo-prepara-reformulacao-no-elenco-e-busca-negociar-de-la-cruz-allan-e-vina-na-janela-de-transferencias>) - *28/12/2026*
+- [Vereadores de Juiz de Fora destinam R$ 46,3 milhões em 806 emendas ao Orçamento](<https://www.rcwtv.com.br/noticia/vereadores-de-juiz-de-fora-destinam-r-46-3-milhoes-em-806-emendas-ao-orcamento>) - *28/12/2026*
+- [Câmara Municipal de Juiz de Fora registra mais de 19 mil proposições no biênio](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-registra-mais-de-19-mil-proposicoes-no-bienio>) - *28/12/2026*
+- [Cruzeiro e Santos encaminham acerto por novo empréstimo de Gabigol: Saiba as condições !](<https://www.rcwtv.com.br/noticia/cruzeiro-e-santos-encaminham-acerto-por-novo-emprestimo-de-gabigol-saiba-as-condicoes>) - *28/12/2026*
+- [Câmara Municipal de Juiz de Fora registra média de quase 27 proposições por dia](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-registra-media-de-quase-27-proposicoes-por-dia>) - *28/12/2026*
+- [Batida entre carro e moto deixa jovem ferido na Rua Bady Geara](<https://www.rcwtv.com.br/noticia/batida-entre-carro-e-moto-deixa-jovem-ferido-na-rua-bady-geara>) - *28/12/2026*
+- [Anvisa proíbe comercialização de lotes falsificados de bioestimuladores](<https://www.rcwtv.com.br/noticia/anvisa-proibe-comercializacao-de-lotes-falsificados-de-bioestimuladores>) - *28/12/2026*
+- [Pais têm até 15 de janeiro para efetivar matrícula na rede estadual de Minas Gerais](<https://www.rcwtv.com.br/noticia/pais-tem-ate-15-de-janeiro-para-efetivar-matricula-na-rede-estadual-de-minas-gerais>) - *28/12/2026*
+- [Victória Pijamas lança pijama completo por R$ 29,90 em Juiz de Fora](<https://www.rcwtv.com.br/noticia/victoria-pijamas-lanca-pijama-completo-por-r-29-90-em-juiz-de-fora>) - *28/12/2026*
+- [Tutu de Feijão à Mineira com Ovo e Linguiça: Receita Cremosa de Família](<https://www.rcwtv.com.br/noticia/tutu-de-feijao-a-mineira-com-ovo-e-linguica-receita-cremosa-de-familia>) - *28/12/2026*
+- [Barca cheia no Galo! Scarpa e Dudu não se reapresentam e estão fora dos planos para 2027](<https://www.rcwtv.com.br/noticia/barca-cheia-no-galo-scarpa-e-dudu-nao-se-reapresentam-e-estao-fora-dos-planos-para-2027>) - *28/12/2026*
+- [Demissões e privatização na Sabesp reduzem qualidade da água em cidades paulistas](<https://www.rcwtv.com.br/noticia/demissoes-e-privatizacao-na-sabesp-reduzem-qualidade-da-agua-em-cidades-paulistas>) - *28/12/2026*
+- [Detran-MG amplia digitalização em 2026 com mais de 4 milhões de atendimentos](<https://www.rcwtv.com.br/noticia/detran-mg-amplia-digitalizacao-em-2026-com-mais-de-4-milhoes-de-atendimentos>) - *28/12/2026*
+- [Juiz de Fora terá Réveillon de calor intenso com temperaturas de até 35°C](<https://www.rcwtv.com.br/noticia/juiz-de-fora-tera-reveillon-de-calor-intenso-com-temperaturas-de-ate-35-c>) - *28/12/2026*
+
