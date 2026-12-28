@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
+- 📰 [Felipe Morais, William e outros atletas do Cruzeiro se apresentam e passam por exames médicos de olho na temporada de 2027](<https://www.rcwtv.com.br/noticia/felipe-morais-william-e-outros-atletas-do-cruzeiro-se-apresentam-e-passam-por-exames-medicos-de-olho-na-temporada-de-2027>)
+- 📰 [Com futuro ainda não traçado, Chico da Costa se reapresenta para a temporada de 2027](<https://www.rcwtv.com.br/noticia/com-futuro-ainda-nao-tracado-chico-da-costa-se-reapresenta-para-a-temporada-de-2027>)
+- 📰 [Pesquisadores brasileiros pedem o reconhecimento da ciência indígena como autônoma](<https://www.rcwtv.com.br/noticia/pesquisadores-brasileiros-pedem-o-reconhecimento-da-ciencia-indigena-como-autonoma>)
+- 📰 [Inscrição no CNPJ técnico para autônomos é prorrogada para março de 2027](<https://www.rcwtv.com.br/noticia/inscricao-no-cnpj-tecnico-para-autonomos-e-prorrogada-para-marco-de-2027>)
+- 📰 [Flamengo renova contrato por empréstimo de jovem da base por mais 1 ano](<https://www.rcwtv.com.br/noticia/flamengo-renova-contrato-por-emprestimo-de-jovem-da-base-por-mais-1-ano>)
+- 📰 [Economia Circular vai integrar base curricular da educação profissional no Brasil](<https://www.rcwtv.com.br/noticia/economia-circular-vai-integrar-base-curricular-da-educacao-profissional-no-brasil>)
+- 📰 [Em busca de reforçar o meio-campo, Palmeiras avalia Alexander](<https://www.rcwtv.com.br/noticia/em-busca-de-reforcar-o-meio-campo-palmeiras-avalia-alexander>)
+- 📰 [Empresa Brasil de Comunicação esclarece atuação na cobertura da posse](<https://www.rcwtv.com.br/noticia/empresa-brasil-de-comunicacao-esclarece-atuacao-na-cobertura-da-posse>)
 - 📰 [Juiz de Fora recebe máquina para retirada gratuita de kits de prevenção ao HIV](<https://www.rcwtv.com.br/noticia/juiz-de-fora-recebe-maquina-para-retirada-gratuita-de-kits-de-prevencao-ao-hiv>)
 - 📰 [Polícia Federal prende advogado Matheus Diniz Sathler Garcia investigado em MG](<https://www.rcwtv.com.br/noticia/policia-federal-prende-advogado-matheus-diniz-sathler-garcia-investigado-em-mg>)
-- 📰 [De saída! Vasco acerta venda de Nuno Moreira para clube mexicano](<https://www.rcwtv.com.br/noticia/de-saida-vasco-acerta-venda-de-nuno-moreira-para-clube-mexicano>)
-- 📰 [Juiz de Fora registra calor de até 33°C e umidade em 63% neste domingo](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-calor-de-ate-33-c-e-umidade-em-63-neste-domingo>)
-- 📰 [Férias escolares não autorizam redução de pensão alimentícia](<https://www.rcwtv.com.br/noticia/ferias-escolares-nao-autorizam-reducao-de-pensao-alimenticia>)
-- 📰 [iPhone protegido: ajustes de privacidade e conta para conferir](<https://www.rcwtv.com.br/noticia/iphone-protegido-ajustes-de-privacidade-e-conta-para-conferir>)
-- 📰 [Estudantes da PUC-Campinas criam assistente agronômico e vão à final da Hack Brasil 2026](<https://www.rcwtv.com.br/noticia/estudantes-da-puc-campinas-criam-assistente-agronomico-e-vao-a-final-da-hack-brasil-2026>)
-- 📰 [Estudantes do IFSP conquistam 93 medalhas na OBMEP 2026](<https://www.rcwtv.com.br/noticia/estudantes-do-ifsp-conquistam-93-medalhas-na-obmep-2026>)
-- 📰 [UEMS abre 20 vagas para alunos especiais em mestrado com inscrições até fevereiro](<https://www.rcwtv.com.br/noticia/uems-abre-20-vagas-para-alunos-especiais-em-mestrado-com-inscricoes-ate-fevereiro>)
-- 📰 [UFCG abre inscrições para Doutorado em Desenvolvimento e Inovação Tecnológica](<https://www.rcwtv.com.br/noticia/ufcg-abre-inscricoes-para-doutorado-em-desenvolvimento-e-inovacao-tecnologica>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

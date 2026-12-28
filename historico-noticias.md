@@ -2403,3 +2403,13 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Universidade Presbiteriana Mackenzie divulga valores e prazos da pós-graduação](<https://www.rcwtv.com.br/noticia/universidade-presbiteriana-mackenzie-divulga-valores-e-prazos-da-pos-graduacao>) - *27/12/2026*
 - [Após quatro temporadas no Vasco, Jair acerta com o Botafogo até 2028](<https://www.rcwtv.com.br/noticia/apos-quatro-temporadas-no-vasco-jair-acerta-com-o-botafogo-ate-2028>) - *27/12/2026*
 
+### Atualização de 27/12/2026
+- [Felipe Morais, William e outros atletas do Cruzeiro se apresentam e passam por exames médicos de olho na temporada de 2027](<https://www.rcwtv.com.br/noticia/felipe-morais-william-e-outros-atletas-do-cruzeiro-se-apresentam-e-passam-por-exames-medicos-de-olho-na-temporada-de-2027>) - *27/12/2026*
+- [Com futuro ainda não traçado, Chico da Costa se reapresenta para a temporada de 2027](<https://www.rcwtv.com.br/noticia/com-futuro-ainda-nao-tracado-chico-da-costa-se-reapresenta-para-a-temporada-de-2027>) - *27/12/2026*
+- [Pesquisadores brasileiros pedem o reconhecimento da ciência indígena como autônoma](<https://www.rcwtv.com.br/noticia/pesquisadores-brasileiros-pedem-o-reconhecimento-da-ciencia-indigena-como-autonoma>) - *27/12/2026*
+- [Inscrição no CNPJ técnico para autônomos é prorrogada para março de 2027](<https://www.rcwtv.com.br/noticia/inscricao-no-cnpj-tecnico-para-autonomos-e-prorrogada-para-marco-de-2027>) - *27/12/2026*
+- [Flamengo renova contrato por empréstimo de jovem da base por mais 1 ano](<https://www.rcwtv.com.br/noticia/flamengo-renova-contrato-por-emprestimo-de-jovem-da-base-por-mais-1-ano>) - *27/12/2026*
+- [Economia Circular vai integrar base curricular da educação profissional no Brasil](<https://www.rcwtv.com.br/noticia/economia-circular-vai-integrar-base-curricular-da-educacao-profissional-no-brasil>) - *27/12/2026*
+- [Em busca de reforçar o meio-campo, Palmeiras avalia Alexander](<https://www.rcwtv.com.br/noticia/em-busca-de-reforcar-o-meio-campo-palmeiras-avalia-alexander>) - *27/12/2026*
+- [Empresa Brasil de Comunicação esclarece atuação na cobertura da posse](<https://www.rcwtv.com.br/noticia/empresa-brasil-de-comunicacao-esclarece-atuacao-na-cobertura-da-posse>) - *27/12/2026*
+
