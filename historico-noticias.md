@@ -2430,3 +2430,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Detran-MG amplia digitalização em 2026 com mais de 4 milhões de atendimentos](<https://www.rcwtv.com.br/noticia/detran-mg-amplia-digitalizacao-em-2026-com-mais-de-4-milhoes-de-atendimentos>) - *28/12/2026*
 - [Juiz de Fora terá Réveillon de calor intenso com temperaturas de até 35°C](<https://www.rcwtv.com.br/noticia/juiz-de-fora-tera-reveillon-de-calor-intenso-com-temperaturas-de-ate-35-c>) - *28/12/2026*
 
+### Atualização de 29/12/2026
+- [Câmara Municipal de Juiz de Fora lança editora e novo site](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-lanca-editora-e-novo-site>) - *29/12/2026*
+- [Educação de Minas Gerais abre inscrições para programa de preparação para aposentadoria](<https://www.rcwtv.com.br/noticia/educacao-de-minas-gerais-abre-inscricoes-para-programa-de-preparacao-para-aposentadoria>) - *29/12/2026*
+- [CPI das Emendas da Saúde em Juiz de Fora convoca sete servidores](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-da-saude-em-juiz-de-fora-convoca-sete-servidores>) - *29/12/2026*
+- [Clima e previsão do tempo em Juiz de Fora hoje (29/12): 20°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-29-12-20-c-a-33-c-90894>) - *29/12/2026*
+- [Incêndio em vagão de trem mobiliza bombeiros em Juiz de Fora](<https://www.rcwtv.com.br/noticia/incendio-em-vagao-de-trem-mobiliza-bombeiros-em-juiz-de-fora>) - *29/12/2026*
+- [Atropelamento na Avenida Rio Branco deixa dois feridos em Juiz de Fora](<https://www.rcwtv.com.br/noticia/atropelamento-na-avenida-rio-branco-deixa-dois-feridos-em-juiz-de-fora>) - *29/12/2026*
+- [Esperança Garcia: a trajetória da primeira advogada do Brasil](<https://www.rcwtv.com.br/noticia/esperanca-garcia-a-trajetoria-da-primeira-advogada-do-brasil>) - *29/12/2026*
+- [Foragido condenado por estupro de vulnerável é preso em Ipatinga](<https://www.rcwtv.com.br/noticia/foragido-condenado-por-estupro-de-vulneravel-e-preso-em-ipatinga>) - *29/12/2026*
+- [Comissão de Constituição e Justiça aprova o programa de certificação do artesanato](<https://www.rcwtv.com.br/noticia/comissao-de-constituicao-e-justica-aprova-o-programa-de-certificacao-do-artesanato>) - *29/12/2026*
+- [Jovens que completam 18 anos em 2027 devem fazer o alistamento militar obrigatório](<https://www.rcwtv.com.br/noticia/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar-obrigatorio>) - *29/12/2026*
+- [Ano-Novo terá restrição para veículos pesados em rodovias de Minas Gerais](<https://www.rcwtv.com.br/noticia/ano-novo-tera-restricao-para-veiculos-pesados-em-rodovias-de-minas-gerais>) - *29/12/2026*
+- [O indicador IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%](<https://www.rcwtv.com.br/noticia/o-indicador-igp-m-desacelera-para-0-43-em-dezembro-e-fecha-o-ano-em-6-73>) - *29/12/2026*
+- [Canjiquinha com Costelinha de Porco: Caldo Forte para Dias Frios na Serra](<https://www.rcwtv.com.br/noticia/canjiquinha-com-costelinha-de-porco-caldo-forte-para-dias-frios-na-serra>) - *29/12/2026*
+- [Descarte irregular de lixo no Olavo Costa e outros pontos de Juiz](<https://www.rcwtv.com.br/noticia/descarte-irregular-de-lixo-no-olavo-costa-e-outros-pontos-de-juiz>) - *29/12/2026*
+- [Companhia aérea é condenada a pagar R$ 50 mil por trabalho em aborto e perseguição](<https://www.rcwtv.com.br/noticia/companhia-aerea-e-condenada-a-pagar-r-50-mil-por-trabalho-em-aborto-e-perseguicao>) - *29/12/2026*
+

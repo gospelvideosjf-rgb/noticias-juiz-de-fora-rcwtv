@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [São Paulo libera Patryck Lanza, que deve seguir para o Sport](<https://www.rcwtv.com.br/noticia/sao-paulo-libera-patryck-lanza-que-deve-seguir-para-o-sport>)
-- 📰 [Flamengo prepara reformulação no elenco e busca negociar De La Cruz, Allan e Viña na janela de transferências](<https://www.rcwtv.com.br/noticia/flamengo-prepara-reformulacao-no-elenco-e-busca-negociar-de-la-cruz-allan-e-vina-na-janela-de-transferencias>)
-- 📰 [Vereadores de Juiz de Fora destinam R$ 46,3 milhões em 806 emendas ao Orçamento](<https://www.rcwtv.com.br/noticia/vereadores-de-juiz-de-fora-destinam-r-46-3-milhoes-em-806-emendas-ao-orcamento>)
-- 📰 [Câmara Municipal de Juiz de Fora registra mais de 19 mil proposições no biênio](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-registra-mais-de-19-mil-proposicoes-no-bienio>)
-- 📰 [Cruzeiro e Santos encaminham acerto por novo empréstimo de Gabigol: Saiba as condições !](<https://www.rcwtv.com.br/noticia/cruzeiro-e-santos-encaminham-acerto-por-novo-emprestimo-de-gabigol-saiba-as-condicoes>)
-- 📰 [Câmara Municipal de Juiz de Fora registra média de quase 27 proposições por dia](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-registra-media-de-quase-27-proposicoes-por-dia>)
-- 📰 [Batida entre carro e moto deixa jovem ferido na Rua Bady Geara](<https://www.rcwtv.com.br/noticia/batida-entre-carro-e-moto-deixa-jovem-ferido-na-rua-bady-geara>)
-- 📰 [Anvisa proíbe comercialização de lotes falsificados de bioestimuladores](<https://www.rcwtv.com.br/noticia/anvisa-proibe-comercializacao-de-lotes-falsificados-de-bioestimuladores>)
-- 📰 [Pais têm até 15 de janeiro para efetivar matrícula na rede estadual de Minas Gerais](<https://www.rcwtv.com.br/noticia/pais-tem-ate-15-de-janeiro-para-efetivar-matricula-na-rede-estadual-de-minas-gerais>)
-- 📰 [Victória Pijamas lança pijama completo por R$ 29,90 em Juiz de Fora](<https://www.rcwtv.com.br/noticia/victoria-pijamas-lanca-pijama-completo-por-r-29-90-em-juiz-de-fora>)
+- 📰 [Câmara Municipal de Juiz de Fora lança editora e novo site](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-lanca-editora-e-novo-site>)
+- 📰 [Educação de Minas Gerais abre inscrições para programa de preparação para aposentadoria](<https://www.rcwtv.com.br/noticia/educacao-de-minas-gerais-abre-inscricoes-para-programa-de-preparacao-para-aposentadoria>)
+- 📰 [CPI das Emendas da Saúde em Juiz de Fora convoca sete servidores](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-da-saude-em-juiz-de-fora-convoca-sete-servidores>)
+- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (29/12): 20°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-29-12-20-c-a-33-c-90894>)
+- 📰 [Incêndio em vagão de trem mobiliza bombeiros em Juiz de Fora](<https://www.rcwtv.com.br/noticia/incendio-em-vagao-de-trem-mobiliza-bombeiros-em-juiz-de-fora>)
+- 📰 [Atropelamento na Avenida Rio Branco deixa dois feridos em Juiz de Fora](<https://www.rcwtv.com.br/noticia/atropelamento-na-avenida-rio-branco-deixa-dois-feridos-em-juiz-de-fora>)
+- 📰 [Esperança Garcia: a trajetória da primeira advogada do Brasil](<https://www.rcwtv.com.br/noticia/esperanca-garcia-a-trajetoria-da-primeira-advogada-do-brasil>)
+- 📰 [Foragido condenado por estupro de vulnerável é preso em Ipatinga](<https://www.rcwtv.com.br/noticia/foragido-condenado-por-estupro-de-vulneravel-e-preso-em-ipatinga>)
+- 📰 [Comissão de Constituição e Justiça aprova o programa de certificação do artesanato](<https://www.rcwtv.com.br/noticia/comissao-de-constituicao-e-justica-aprova-o-programa-de-certificacao-do-artesanato>)
+- 📰 [Jovens que completam 18 anos em 2027 devem fazer o alistamento militar obrigatório](<https://www.rcwtv.com.br/noticia/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar-obrigatorio>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
