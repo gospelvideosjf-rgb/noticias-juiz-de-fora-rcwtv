@@ -2464,3 +2464,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Tarifa de ônibus em Juiz de Fora custaria R$ 8 sem subsídio](<https://www.rcwtv.com.br/noticia/tarifa-de-onibus-em-juiz-de-fora-custaria-r-8-sem-subsidio>) - *29/12/2026*
 - [Palmeiras destaca integração entre base e profissional na preparação para a Copinha](<https://www.rcwtv.com.br/noticia/palmeiras-destaca-integracao-entre-base-e-profissional-na-preparacao-para-a-copinha>) - *29/12/2026*
 
+### Atualização de 30/12/2026
+- [Clima e previsão do tempo em Juiz de Fora hoje (30/12): 19°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-30-12-19-c-a-33-c-91010>) - *30/12/2026*
+- [Riquelme Felipe é vendido ao RB Bragantino por R$ 48 milhões](<https://www.rcwtv.com.br/noticia/riquelme-felipe-e-vendido-ao-rb-bragantino-por-r-48-milhoes>) - *30/12/2026*
+- [Helena e Miguel lideram ranking de nomes mais escolhidos em Juiz de Fora](<https://www.rcwtv.com.br/noticia/helena-e-miguel-lideram-ranking-de-nomes-mais-escolhidos-em-juiz-de-fora>) - *30/12/2026*
+- [Judiciário mineiro debate o impacto da reparação histórica](<https://www.rcwtv.com.br/noticia/judiciario-mineiro-debate-o-impacto-da-reparacao-historica>) - *30/12/2026*
+- [Luiz Marinho associa queda no emprego no Brasil a juros altos e fatores externos](<https://www.rcwtv.com.br/noticia/luiz-marinho-associa-queda-no-emprego-no-brasil-a-juros-altos-e-fatores-externos>) - *30/12/2026*
+- [Caminhão desgovernado atinge moto e para em árvore no bairro Bom](<https://www.rcwtv.com.br/noticia/caminhao-desgovernado-atinge-moto-e-para-em-arvore-no-bairro-bom>) - *30/12/2026*
+- [PMMG registra homicídio, prisões e apreensão de mais de 470 porções de drogas em Ubá e Rio Pomba](<https://www.rcwtv.com.br/noticia/pmmg-registra-homicidio-prisoes-e-apreensao-de-mais-de-470-porcoes-de-drogas-em-uba-e-rio-pomba>) - *30/12/2026*
+- [Fundação João Pinheiro homologa concurso público com 26 vagas](<https://www.rcwtv.com.br/noticia/fundacao-joao-pinheiro-homologa-concurso-publico-com-26-vagas>) - *30/12/2026*
+- [Réveillon Savanna celebra a chegada de 2027 em Juiz de Fora](<https://www.rcwtv.com.br/noticia/reveillon-savanna-celebra-a-chegada-de-2027-em-juiz-de-fora>) - *30/12/2026*
+- [Rosca Rainha Mineira Recheada: Tradição de Padaria do Interior no Café da Tarde](<https://www.rcwtv.com.br/noticia/rosca-rainha-mineira-recheada-tradicao-de-padaria-do-interior-no-cafe-da-tarde>) - *30/12/2026*
+- [Agentes de Transporte em Juiz de Fora atenderam 10,4 mil ocorrências em 2026](<https://www.rcwtv.com.br/noticia/agentes-de-transporte-em-juiz-de-fora-atenderam-10-4-mil-ocorrencias-em-2026>) - *30/12/2026*
+- [Prefeitura de Juiz de Fora altera funcionamento de serviços no feriado de Ano-Novo](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-altera-funcionamento-de-servicos-no-feriado-de-ano-novo>) - *30/12/2026*
+- [Monte Azul relata perda total do milho devido à seca](<https://www.rcwtv.com.br/noticia/monte-azul-relata-perda-total-do-milho-devido-a-seca>) - *30/12/2026*
+- [Motorista de ônibus é assaltado com facão no bairro Barbosa Lage](<https://www.rcwtv.com.br/noticia/motorista-de-onibus-e-assaltado-com-facao-no-bairro-barbosa-lage>) - *30/12/2026*
+- [Banco Central abre concurso público com 150 vagas e ampla participação](<https://www.rcwtv.com.br/noticia/banco-central-abre-concurso-publico-com-150-vagas-e-ampla-participacao>) - *30/12/2026*
+

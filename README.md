@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [SERGIO ROCHET DEIXA O COLORADO E IRÁ PARA O INTER MIAMI](<https://www.rcwtv.com.br/noticia/sergio-rochet-deixa-o-colorado-e-ira-para-o-inter-miami>)
-- 📰 [De maior esperança a prejuízo milionário: Galo empresta Júnior Santos ao Juventude pagando 60% do salário](<https://www.rcwtv.com.br/noticia/de-maior-esperanca-a-prejuizo-milionario-galo-empresta-junior-santos-ao-juventude-pagando-60-do-salario>)
-- 📰 [Botafogo contrata Benedetti e se prepara para possível saída de Alex Telles em 2027](<https://www.rcwtv.com.br/noticia/botafogo-contrata-benedetti-e-se-prepara-para-possivel-saida-de-alex-telles-em-2027>)
-- 📰 [São Judas campus Unimonte promove exposição sobre violência sexual](<https://www.rcwtv.com.br/noticia/sao-judas-campus-unimonte-promove-exposicao-sobre-violencia-sexual>)
-- 📰 [Pesquisadores têm até 7 de janeiro para solicitar bolsas de produtividade do CNPq](<https://www.rcwtv.com.br/noticia/pesquisadores-tem-ate-7-de-janeiro-para-solicitar-bolsas-de-produtividade-do-cnpq>)
-- 📰 [Professor da Uece realiza missão científica em Cabo Verde](<https://www.rcwtv.com.br/noticia/professor-da-uece-realiza-missao-cientifica-em-cabo-verde>)
-- 📰 [Universidade da integração Internacional celebra 10 anos de fundação](<https://www.rcwtv.com.br/noticia/universidade-da-integracao-internacional-celebra-10-anos-de-fundacao>)
-- 📰 [Lula assume quarto mandato presidencial em 5 de janeiro de 2027](<https://www.rcwtv.com.br/noticia/lula-assume-quarto-mandato-presidencial-em-5-de-janeiro-de-2027>)
-- 📰 [Forças Armadas realizam evacuação aeromédica de gestante na Terra Yanomami](<https://www.rcwtv.com.br/noticia/forcas-armadas-realizam-evacuacao-aeromedica-de-gestante-na-terra-yanomami>)
-- 📰 [TCU orienta estados e municípios sobre regularização das contas do Fundeb](<https://www.rcwtv.com.br/noticia/tcu-orienta-estados-e-municipios-sobre-regularizacao-das-contas-do-fundeb>)
+- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (30/12): 19°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-30-12-19-c-a-33-c-91010>)
+- 📰 [Riquelme Felipe é vendido ao RB Bragantino por R$ 48 milhões](<https://www.rcwtv.com.br/noticia/riquelme-felipe-e-vendido-ao-rb-bragantino-por-r-48-milhoes>)
+- 📰 [Helena e Miguel lideram ranking de nomes mais escolhidos em Juiz de Fora](<https://www.rcwtv.com.br/noticia/helena-e-miguel-lideram-ranking-de-nomes-mais-escolhidos-em-juiz-de-fora>)
+- 📰 [Judiciário mineiro debate o impacto da reparação histórica](<https://www.rcwtv.com.br/noticia/judiciario-mineiro-debate-o-impacto-da-reparacao-historica>)
+- 📰 [Luiz Marinho associa queda no emprego no Brasil a juros altos e fatores externos](<https://www.rcwtv.com.br/noticia/luiz-marinho-associa-queda-no-emprego-no-brasil-a-juros-altos-e-fatores-externos>)
+- 📰 [Caminhão desgovernado atinge moto e para em árvore no bairro Bom](<https://www.rcwtv.com.br/noticia/caminhao-desgovernado-atinge-moto-e-para-em-arvore-no-bairro-bom>)
+- 📰 [PMMG registra homicídio, prisões e apreensão de mais de 470 porções de drogas em Ubá e Rio Pomba](<https://www.rcwtv.com.br/noticia/pmmg-registra-homicidio-prisoes-e-apreensao-de-mais-de-470-porcoes-de-drogas-em-uba-e-rio-pomba>)
+- 📰 [Fundação João Pinheiro homologa concurso público com 26 vagas](<https://www.rcwtv.com.br/noticia/fundacao-joao-pinheiro-homologa-concurso-publico-com-26-vagas>)
+- 📰 [Réveillon Savanna celebra a chegada de 2027 em Juiz de Fora](<https://www.rcwtv.com.br/noticia/reveillon-savanna-celebra-a-chegada-de-2027-em-juiz-de-fora>)
+- 📰 [Rosca Rainha Mineira Recheada: Tradição de Padaria do Interior no Café da Tarde](<https://www.rcwtv.com.br/noticia/rosca-rainha-mineira-recheada-tradicao-de-padaria-do-interior-no-cafe-da-tarde>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
