@@ -2447,3 +2447,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Descarte irregular de lixo no Olavo Costa e outros pontos de Juiz](<https://www.rcwtv.com.br/noticia/descarte-irregular-de-lixo-no-olavo-costa-e-outros-pontos-de-juiz>) - *29/12/2026*
 - [Companhia aérea é condenada a pagar R$ 50 mil por trabalho em aborto e perseguição](<https://www.rcwtv.com.br/noticia/companhia-aerea-e-condenada-a-pagar-r-50-mil-por-trabalho-em-aborto-e-perseguicao>) - *29/12/2026*
 
+### Atualização de 29/12/2026
+- [SERGIO ROCHET DEIXA O COLORADO E IRÁ PARA O INTER MIAMI](<https://www.rcwtv.com.br/noticia/sergio-rochet-deixa-o-colorado-e-ira-para-o-inter-miami>) - *29/12/2026*
+- [De maior esperança a prejuízo milionário: Galo empresta Júnior Santos ao Juventude pagando 60% do salário](<https://www.rcwtv.com.br/noticia/de-maior-esperanca-a-prejuizo-milionario-galo-empresta-junior-santos-ao-juventude-pagando-60-do-salario>) - *29/12/2026*
+- [Botafogo contrata Benedetti e se prepara para possível saída de Alex Telles em 2027](<https://www.rcwtv.com.br/noticia/botafogo-contrata-benedetti-e-se-prepara-para-possivel-saida-de-alex-telles-em-2027>) - *29/12/2026*
+- [São Judas campus Unimonte promove exposição sobre violência sexual](<https://www.rcwtv.com.br/noticia/sao-judas-campus-unimonte-promove-exposicao-sobre-violencia-sexual>) - *29/12/2026*
+- [Pesquisadores têm até 7 de janeiro para solicitar bolsas de produtividade do CNPq](<https://www.rcwtv.com.br/noticia/pesquisadores-tem-ate-7-de-janeiro-para-solicitar-bolsas-de-produtividade-do-cnpq>) - *29/12/2026*
+- [Professor da Uece realiza missão científica em Cabo Verde](<https://www.rcwtv.com.br/noticia/professor-da-uece-realiza-missao-cientifica-em-cabo-verde>) - *29/12/2026*
+- [Universidade da integração Internacional celebra 10 anos de fundação](<https://www.rcwtv.com.br/noticia/universidade-da-integracao-internacional-celebra-10-anos-de-fundacao>) - *29/12/2026*
+- [Lula assume quarto mandato presidencial em 5 de janeiro de 2027](<https://www.rcwtv.com.br/noticia/lula-assume-quarto-mandato-presidencial-em-5-de-janeiro-de-2027>) - *29/12/2026*
+- [Forças Armadas realizam evacuação aeromédica de gestante na Terra Yanomami](<https://www.rcwtv.com.br/noticia/forcas-armadas-realizam-evacuacao-aeromedica-de-gestante-na-terra-yanomami>) - *29/12/2026*
+- [TCU orienta estados e municípios sobre regularização das contas do Fundeb](<https://www.rcwtv.com.br/noticia/tcu-orienta-estados-e-municipios-sobre-regularizacao-das-contas-do-fundeb>) - *29/12/2026*
+- [Endividamento e incertezas colocam agronegócio mineiro em alerta para 2027](<https://www.rcwtv.com.br/noticia/endividamento-e-incertezas-colocam-agronegocio-mineiro-em-alerta-para-2027>) - *29/12/2026*
+- [Fundação Ezequiel Dias abre processo seletivo para bolsistas](<https://www.rcwtv.com.br/noticia/fundacao-ezequiel-dias-abre-processo-seletivo-para-bolsistas>) - *29/12/2026*
+- [UFCA vence concurso nacional de boas práticas de gestão com projeto de orçamento](<https://www.rcwtv.com.br/noticia/ufca-vence-concurso-nacional-de-boas-praticas-de-gestao-com-projeto-de-orcamento>) - *29/12/2026*
+- [Tarifa de ônibus em Juiz de Fora custaria R$ 8 sem subsídio](<https://www.rcwtv.com.br/noticia/tarifa-de-onibus-em-juiz-de-fora-custaria-r-8-sem-subsidio>) - *29/12/2026*
+- [Palmeiras destaca integração entre base e profissional na preparação para a Copinha](<https://www.rcwtv.com.br/noticia/palmeiras-destaca-integracao-entre-base-e-profissional-na-preparacao-para-a-copinha>) - *29/12/2026*
+

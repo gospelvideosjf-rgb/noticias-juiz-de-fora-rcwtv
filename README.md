@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Câmara Municipal de Juiz de Fora lança editora e novo site](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-lanca-editora-e-novo-site>)
-- 📰 [Educação de Minas Gerais abre inscrições para programa de preparação para aposentadoria](<https://www.rcwtv.com.br/noticia/educacao-de-minas-gerais-abre-inscricoes-para-programa-de-preparacao-para-aposentadoria>)
-- 📰 [CPI das Emendas da Saúde em Juiz de Fora convoca sete servidores](<https://www.rcwtv.com.br/noticia/cpi-das-emendas-da-saude-em-juiz-de-fora-convoca-sete-servidores>)
-- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (29/12): 20°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-29-12-20-c-a-33-c-90894>)
-- 📰 [Incêndio em vagão de trem mobiliza bombeiros em Juiz de Fora](<https://www.rcwtv.com.br/noticia/incendio-em-vagao-de-trem-mobiliza-bombeiros-em-juiz-de-fora>)
-- 📰 [Atropelamento na Avenida Rio Branco deixa dois feridos em Juiz de Fora](<https://www.rcwtv.com.br/noticia/atropelamento-na-avenida-rio-branco-deixa-dois-feridos-em-juiz-de-fora>)
-- 📰 [Esperança Garcia: a trajetória da primeira advogada do Brasil](<https://www.rcwtv.com.br/noticia/esperanca-garcia-a-trajetoria-da-primeira-advogada-do-brasil>)
-- 📰 [Foragido condenado por estupro de vulnerável é preso em Ipatinga](<https://www.rcwtv.com.br/noticia/foragido-condenado-por-estupro-de-vulneravel-e-preso-em-ipatinga>)
-- 📰 [Comissão de Constituição e Justiça aprova o programa de certificação do artesanato](<https://www.rcwtv.com.br/noticia/comissao-de-constituicao-e-justica-aprova-o-programa-de-certificacao-do-artesanato>)
-- 📰 [Jovens que completam 18 anos em 2027 devem fazer o alistamento militar obrigatório](<https://www.rcwtv.com.br/noticia/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar-obrigatorio>)
+- 📰 [SERGIO ROCHET DEIXA O COLORADO E IRÁ PARA O INTER MIAMI](<https://www.rcwtv.com.br/noticia/sergio-rochet-deixa-o-colorado-e-ira-para-o-inter-miami>)
+- 📰 [De maior esperança a prejuízo milionário: Galo empresta Júnior Santos ao Juventude pagando 60% do salário](<https://www.rcwtv.com.br/noticia/de-maior-esperanca-a-prejuizo-milionario-galo-empresta-junior-santos-ao-juventude-pagando-60-do-salario>)
+- 📰 [Botafogo contrata Benedetti e se prepara para possível saída de Alex Telles em 2027](<https://www.rcwtv.com.br/noticia/botafogo-contrata-benedetti-e-se-prepara-para-possivel-saida-de-alex-telles-em-2027>)
+- 📰 [São Judas campus Unimonte promove exposição sobre violência sexual](<https://www.rcwtv.com.br/noticia/sao-judas-campus-unimonte-promove-exposicao-sobre-violencia-sexual>)
+- 📰 [Pesquisadores têm até 7 de janeiro para solicitar bolsas de produtividade do CNPq](<https://www.rcwtv.com.br/noticia/pesquisadores-tem-ate-7-de-janeiro-para-solicitar-bolsas-de-produtividade-do-cnpq>)
+- 📰 [Professor da Uece realiza missão científica em Cabo Verde](<https://www.rcwtv.com.br/noticia/professor-da-uece-realiza-missao-cientifica-em-cabo-verde>)
+- 📰 [Universidade da integração Internacional celebra 10 anos de fundação](<https://www.rcwtv.com.br/noticia/universidade-da-integracao-internacional-celebra-10-anos-de-fundacao>)
+- 📰 [Lula assume quarto mandato presidencial em 5 de janeiro de 2027](<https://www.rcwtv.com.br/noticia/lula-assume-quarto-mandato-presidencial-em-5-de-janeiro-de-2027>)
+- 📰 [Forças Armadas realizam evacuação aeromédica de gestante na Terra Yanomami](<https://www.rcwtv.com.br/noticia/forcas-armadas-realizam-evacuacao-aeromedica-de-gestante-na-terra-yanomami>)
+- 📰 [TCU orienta estados e municípios sobre regularização das contas do Fundeb](<https://www.rcwtv.com.br/noticia/tcu-orienta-estados-e-municipios-sobre-regularizacao-das-contas-do-fundeb>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
