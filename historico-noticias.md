@@ -2481,3 +2481,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Motorista de ônibus é assaltado com facão no bairro Barbosa Lage](<https://www.rcwtv.com.br/noticia/motorista-de-onibus-e-assaltado-com-facao-no-bairro-barbosa-lage>) - *30/12/2026*
 - [Banco Central abre concurso público com 150 vagas e ampla participação](<https://www.rcwtv.com.br/noticia/banco-central-abre-concurso-publico-com-150-vagas-e-ampla-participacao>) - *30/12/2026*
 
+### Atualização de 30/12/2026
+- [Presidente Lula confirma os 41 nomes do seu novo gabinete ministerial](<https://www.rcwtv.com.br/noticia/presidente-lula-confirma-os-41-nomes-do-seu-novo-gabinete-ministerial>) - *30/12/2026*
+- [Nova medida provisória não afeta prêmio da Mega da Virada que chega a R$ 1 bilhão](<https://www.rcwtv.com.br/noticia/nova-medida-provisoria-nao-afeta-premio-da-mega-da-virada-que-chega-a-r-1-bilhao>) - *30/12/2026*
+- [Resumo do Dia em Juiz de Fora (30/12): empregos, obras e serviços](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-30-12-empregos-obras-e-servicos>) - *30/12/2026*
+- [Clima e previsão do tempo em Juiz de Fora hoje (30/12): 19°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-30-12-19-c-a-33-c-91023>) - *30/12/2026*
+- [Peta Mineira Assada Crocante: Famosa no Interior e Fácil de Fazer no Forno](<https://www.rcwtv.com.br/noticia/peta-mineira-assada-crocante-famosa-no-interior-e-facil-de-fazer-no-forno>) - *30/12/2026*
+- [Guarda Municipal de Juiz de Fora destina seis toneladas de alimentos ao Mesa Brasil](<https://www.rcwtv.com.br/noticia/guarda-municipal-de-juiz-de-fora-destina-seis-toneladas-de-alimentos-ao-mesa-brasil>) - *30/12/2026*
+- [Lei Antidesmatamento entra em vigor e impacta exportações brasileiras](<https://www.rcwtv.com.br/noticia/lei-antidesmatamento-entra-em-vigor-e-impacta-exportacoes-brasileiras>) - *30/12/2026*
+- [Prefeitura de Juiz de Fora realiza recomposição asfáltica em 31 bairros](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-realiza-recomposicao-asfaltica-em-31-bairros>) - *30/12/2026*
+- [Alexandre de Moraes rejeita nova lei e mantém penas de aliados de Bolsonaro](<https://www.rcwtv.com.br/noticia/alexandre-de-moraes-rejeita-nova-lei-e-mantem-penas-de-aliados-de-bolsonaro>) - *30/12/2026*
+- [Tesouro Nacional aponta que dívida pública federal subiu 1,82% em novembro](<https://www.rcwtv.com.br/noticia/tesouro-nacional-aponta-que-divida-publica-federal-subiu-1-82-em-novembro>) - *30/12/2026*
+- [DER-MG abre concurso público com 155 vagas e salários iniciais](<https://www.rcwtv.com.br/noticia/der-mg-abre-concurso-publico-com-155-vagas-e-salarios-iniciais>) - *30/12/2026*
+- [Biscoito de Polvilho Frito da Vovó: Receita Que Não Estoura na Panela](<https://www.rcwtv.com.br/noticia/biscoito-de-polvilho-frito-da-vovo-receita-que-nao-estoura-na-panela>) - *30/12/2026*
+- [Alexandre de Moraes nega pedido para reduzir a condenação de Jair Bolsonaro](<https://www.rcwtv.com.br/noticia/alexandre-de-moraes-nega-pedido-para-reduzir-a-condenacao-de-jair-bolsonaro>) - *30/12/2026*
+- [40 dias até a Páscoa de 2027: veja as datas e um gesto simples para cada semana](<https://www.rcwtv.com.br/noticia/40-dias-ate-a-pascoa-de-2027-veja-as-datas-e-um-gesto-simples-para-cada-semana>) - *30/12/2026*
+- [UFJF enfrenta desafios em 2026 com obras e novos cursos](<https://www.rcwtv.com.br/noticia/ufjf-enfrenta-desafios-em-2026-com-obras-e-novos-cursos>) - *30/12/2026*
+

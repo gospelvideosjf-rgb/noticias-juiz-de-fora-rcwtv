@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (30/12): 19°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-30-12-19-c-a-33-c-91010>)
-- 📰 [Riquelme Felipe é vendido ao RB Bragantino por R$ 48 milhões](<https://www.rcwtv.com.br/noticia/riquelme-felipe-e-vendido-ao-rb-bragantino-por-r-48-milhoes>)
-- 📰 [Helena e Miguel lideram ranking de nomes mais escolhidos em Juiz de Fora](<https://www.rcwtv.com.br/noticia/helena-e-miguel-lideram-ranking-de-nomes-mais-escolhidos-em-juiz-de-fora>)
-- 📰 [Judiciário mineiro debate o impacto da reparação histórica](<https://www.rcwtv.com.br/noticia/judiciario-mineiro-debate-o-impacto-da-reparacao-historica>)
-- 📰 [Luiz Marinho associa queda no emprego no Brasil a juros altos e fatores externos](<https://www.rcwtv.com.br/noticia/luiz-marinho-associa-queda-no-emprego-no-brasil-a-juros-altos-e-fatores-externos>)
-- 📰 [Caminhão desgovernado atinge moto e para em árvore no bairro Bom](<https://www.rcwtv.com.br/noticia/caminhao-desgovernado-atinge-moto-e-para-em-arvore-no-bairro-bom>)
-- 📰 [PMMG registra homicídio, prisões e apreensão de mais de 470 porções de drogas em Ubá e Rio Pomba](<https://www.rcwtv.com.br/noticia/pmmg-registra-homicidio-prisoes-e-apreensao-de-mais-de-470-porcoes-de-drogas-em-uba-e-rio-pomba>)
-- 📰 [Fundação João Pinheiro homologa concurso público com 26 vagas](<https://www.rcwtv.com.br/noticia/fundacao-joao-pinheiro-homologa-concurso-publico-com-26-vagas>)
-- 📰 [Réveillon Savanna celebra a chegada de 2027 em Juiz de Fora](<https://www.rcwtv.com.br/noticia/reveillon-savanna-celebra-a-chegada-de-2027-em-juiz-de-fora>)
-- 📰 [Rosca Rainha Mineira Recheada: Tradição de Padaria do Interior no Café da Tarde](<https://www.rcwtv.com.br/noticia/rosca-rainha-mineira-recheada-tradicao-de-padaria-do-interior-no-cafe-da-tarde>)
+- 📰 [Presidente Lula confirma os 41 nomes do seu novo gabinete ministerial](<https://www.rcwtv.com.br/noticia/presidente-lula-confirma-os-41-nomes-do-seu-novo-gabinete-ministerial>)
+- 📰 [Nova medida provisória não afeta prêmio da Mega da Virada que chega a R$ 1 bilhão](<https://www.rcwtv.com.br/noticia/nova-medida-provisoria-nao-afeta-premio-da-mega-da-virada-que-chega-a-r-1-bilhao>)
+- 📰 [Resumo do Dia em Juiz de Fora (30/12): empregos, obras e serviços](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-30-12-empregos-obras-e-servicos>)
+- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (30/12): 19°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-30-12-19-c-a-33-c-91023>)
+- 📰 [Peta Mineira Assada Crocante: Famosa no Interior e Fácil de Fazer no Forno](<https://www.rcwtv.com.br/noticia/peta-mineira-assada-crocante-famosa-no-interior-e-facil-de-fazer-no-forno>)
+- 📰 [Guarda Municipal de Juiz de Fora destina seis toneladas de alimentos ao Mesa Brasil](<https://www.rcwtv.com.br/noticia/guarda-municipal-de-juiz-de-fora-destina-seis-toneladas-de-alimentos-ao-mesa-brasil>)
+- 📰 [Lei Antidesmatamento entra em vigor e impacta exportações brasileiras](<https://www.rcwtv.com.br/noticia/lei-antidesmatamento-entra-em-vigor-e-impacta-exportacoes-brasileiras>)
+- 📰 [Prefeitura de Juiz de Fora realiza recomposição asfáltica em 31 bairros](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-realiza-recomposicao-asfaltica-em-31-bairros>)
+- 📰 [Alexandre de Moraes rejeita nova lei e mantém penas de aliados de Bolsonaro](<https://www.rcwtv.com.br/noticia/alexandre-de-moraes-rejeita-nova-lei-e-mantem-penas-de-aliados-de-bolsonaro>)
+- 📰 [Tesouro Nacional aponta que dívida pública federal subiu 1,82% em novembro](<https://www.rcwtv.com.br/noticia/tesouro-nacional-aponta-que-divida-publica-federal-subiu-1-82-em-novembro>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
