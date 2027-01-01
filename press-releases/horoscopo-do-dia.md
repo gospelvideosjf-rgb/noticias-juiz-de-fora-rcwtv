@@ -1,9 +1,9 @@
 ---
-title: "Horóscopo do dia (31/12/2026): previsões para todos os signos"
-description: "Horóscopo de hoje (quinta-feira, 31/12/2026) na RCWTV
+title: "Horóscopo do dia (01/01/2027): previsões para todos os signos"
+description: "Horóscopo de hoje (sexta-feira, 01/01/2027) na RCWTV
 
-Clima astral do dia: Equilíbrio necessário para encerrar o ciclo.
-O último dia do ano traz um convite suave para a reflexão. A energia de Libra pede harmonia enquanto o Sol em Capricórnio foca em metas.
+Clima astral do dia: Equilíbrio entre metas e descanso necessário.
+O ano começa com um convite à reflexão profunda. A energia pede ajustes sutis antes de acelerar o passo.
 
 Confira a previsão completa de Áries a Peixes (amor, trabalho, dinheiro e dica do dia) + boletim em áudio:
 https://www.rcwtv.com.br/noticia/horoscopo-do-dia
@@ -14,21 +14,21 @@ publisher: "RCWTV"
 organization: "Rede Comunica Web TV - RCWTV"
 category: "Horóscopo"
 tags: ["horoscopo", "signos", "astrologia", "rcwtv", "juiz-de-fora"]
-date: "2026-12-31 18:17:11 UTC"
+date: "2027-01-01 09:03:19 UTC"
 original_source: "https://www.rcwtv.com.br/noticia/horoscopo-do-dia"
 dofollow: true
 ---
 
-# Horóscopo do dia (31/12/2026): previsões para todos os signos
+# Horóscopo do dia (01/01/2027): previsões para todos os signos
 
 > **Press Release Editorial RCWTV** | Fonte Oficial: [https://www.rcwtv.com.br/noticia/horoscopo-do-dia](https://www.rcwtv.com.br/noticia/horoscopo-do-dia)
 
-![Horóscopo do dia (31/12/2026): previsões para todos os signos](https://www.rcwtv.com.br/uploads/images/2026/12/horoscopo-do-dia.webp)
+![Horóscopo do dia (01/01/2027): previsões para todos os signos](https://www.rcwtv.com.br/uploads/images/2026/12/horoscopo-do-dia.webp)
 
-Horóscopo de hoje (quinta-feira, 31/12/2026) na RCWTV
+Horóscopo de hoje (sexta-feira, 01/01/2027) na RCWTV
 
-Clima astral do dia: Equilíbrio necessário para encerrar o ciclo.
-O último dia do ano traz um convite suave para a reflexão. A energia de Libra pede harmonia enquanto o Sol em Capricórnio foca em metas.
+Clima astral do dia: Equilíbrio entre metas e descanso necessário.
+O ano começa com um convite à reflexão profunda. A energia pede ajustes sutis antes de acelerar o passo.
 
 Confira a previsão completa de Áries a Peixes (amor, trabalho, dinheiro e dica do dia) + boletim em áudio:
 https://www.rcwtv.com.br/noticia/horoscopo-do-dia
@@ -43,7 +43,7 @@ A **RCWTV** é um dos principais canais independentes de comunicação, jornalis
 
 🔗 **Matéria Completa no Portal Oficial**:
 Para ler este artigo na íntegra com todos os detalhes e atualizações em tempo real, visite:
-👉 [**Horóscopo do dia (31/12/2026): previsões para todos os signos na RCWTV**](https://www.rcwtv.com.br/noticia/horoscopo-do-dia)
+👉 [**Horóscopo do dia (01/01/2027): previsões para todos os signos na RCWTV**](https://www.rcwtv.com.br/noticia/horoscopo-do-dia)
 
 - **URL Canônica**: `https://www.rcwtv.com.br/noticia/horoscopo-do-dia`
 - **Organização**: RCWTV Comunicação Digital
