@@ -1,12 +1,12 @@
 ---
 title: "Alerta meteorológico em Juiz de Fora: INMET e Defesa Civil"
-description: "Grande Perigo: Onda de Calor. Vigência informada: 2027-01-02 23:59."
+description: "Perigo Potencial: Tempestade. Vigência informada: 2027-01-01 23:59."
 canonical_url: "https://www.rcwtv.com.br/noticia/alerta-meteorologico-em-juiz-de-fora-inmet-e-defesa-civil"
 publisher: "RCWTV"
 organization: "Rede Comunica Web TV - RCWTV"
 category: "Notícias"
 tags: ["clima", "alerta-meteorologico", "juiz-de-fora", "defesa-civil"]
-date: "2027-01-01 03:03:13 UTC"
+date: "2027-01-01 10:51:41 UTC"
 original_source: "https://www.rcwtv.com.br/noticia/alerta-meteorologico-em-juiz-de-fora-inmet-e-defesa-civil"
 dofollow: true
 ---
@@ -15,7 +15,7 @@ dofollow: true
 
 > **Press Release Editorial RCWTV** | Fonte Oficial: [https://www.rcwtv.com.br/noticia/alerta-meteorologico-em-juiz-de-fora-inmet-e-defesa-civil](https://www.rcwtv.com.br/noticia/alerta-meteorologico-em-juiz-de-fora-inmet-e-defesa-civil)
 
-Grande Perigo: Onda de Calor. Vigência informada: 2027-01-02 23:59.
+Perigo Potencial: Tempestade. Vigência informada: 2027-01-01 23:59.
 
 ---
 
