@@ -2515,3 +2515,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Dupla de gaúchos pedala 2 mil km de Porto Alegre ao DF para a posse de Lula](<https://www.rcwtv.com.br/noticia/dupla-de-gauchos-pedala-2-mil-km-de-porto-alegre-ao-df-para-a-posse-de-lula>) - *01/01/2027*
 - [Novo salário mínimo de R$ 1.743 entra em vigor nesta sexta-feira para trabalhadores](<https://www.rcwtv.com.br/noticia/novo-salario-minimo-de-r-1-743-entra-em-vigor-nesta-sexta-feira-para-trabalhadores>) - *01/01/2027*
 
+### Atualização de 02/01/2027
+- [São Paulo oficializa Patrick e Kanu e fica perto de fechar com goleiro Vitor Eudes](<https://www.rcwtv.com.br/noticia/sao-paulo-oficializa-patrick-e-kanu-e-fica-perto-de-fechar-com-goleiro-vitor-eudes>) - *02/01/2027*
+- [Brasil pode registrar 866 mil casos de dengue em 2027 devido ao calor](<https://www.rcwtv.com.br/noticia/brasil-pode-registrar-866-mil-casos-de-dengue-em-2027-devido-ao-calor>) - *02/01/2027*
+- [Philippe Coutinho renova com o Santos](<https://www.rcwtv.com.br/noticia/philippe-coutinho-renova-com-o-santos>) - *02/01/2027*
+- [Mexidão Mineiro de Domingo: Como Aproveitar as Sobras Com Sabor de Prato Novo](<https://www.rcwtv.com.br/noticia/mexidao-mineiro-de-domingo-como-aproveitar-as-sobras-com-sabor-de-prato-novo>) - *02/01/2027*
+- [Cruzeiro anuncia Vitinho até junho de 2030](<https://www.rcwtv.com.br/noticia/cruzeiro-anuncia-vitinho-ate-junho-de-2030>) - *02/01/2027*
+- [PM prende suspeito por tráfico de drogas no Centro de Lafaiete](<https://www.rcwtv.com.br/noticia/pm-prende-suspeito-por-trafico-de-drogas-no-centro-de-lafaiete>) - *02/01/2027*
+- [Edson Fachin cobra reunião de comissão no STF para conter guerra de liminares](<https://www.rcwtv.com.br/noticia/edson-fachin-cobra-reuniao-de-comissao-no-stf-para-conter-guerra-de-liminares>) - *02/01/2027*
+- [Criança de 4 anos morre após cair do quinto andar em Juiz de Fora](<https://www.rcwtv.com.br/noticia/crianca-de-4-anos-morre-apos-cair-do-quinto-andar-em-juiz-de-fora>) - *02/01/2027*
+- [Soteldo permanece no Fluminense para a temporada de 2027.](<https://www.rcwtv.com.br/noticia/soteldo-permanece-no-fluminense-para-a-temporada-de-2027>) - *02/01/2027*
+- [Costelinha Suína com Molho de Goiabada: Agridoce Mineiro Que Derrete na Boca](<https://www.rcwtv.com.br/noticia/costelinha-suina-com-molho-de-goiabada-agridoce-mineiro-que-derrete-na-boca>) - *02/01/2027*
+- [Cesama atua para regularizar abastecimento em quatro bairros de Juiz de Fora](<https://www.rcwtv.com.br/noticia/cesama-atua-para-regularizar-abastecimento-em-quatro-bairros-de-juiz-de-fora>) - *02/01/2027*
+- [Programa FM Café da FURG encerra 2024 com retrospectiva acadêmica](<https://www.rcwtv.com.br/noticia/programa-fm-cafe-da-furg-encerra-2024-com-retrospectiva-academica>) - *02/01/2027*
+- [Clima e previsão do tempo em Juiz de Fora hoje (02/01): 19°C a 32°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-02-01-19-c-a-32-c>) - *02/01/2027*
+- [Conselho Monetário Nacional define nova regra para a poupança e imóveis](<https://www.rcwtv.com.br/noticia/conselho-monetario-nacional-define-nova-regra-para-a-poupanca-e-imoveis>) - *02/01/2027*
+- [Famílias reaproveitam material escolar para cortar gastos no Distrito Federal](<https://www.rcwtv.com.br/noticia/familias-reaproveitam-material-escolar-para-cortar-gastos-no-distrito-federal>) - *02/01/2027*
+

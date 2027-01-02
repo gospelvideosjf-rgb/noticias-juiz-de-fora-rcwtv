@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Barba faz a limpa no Galo e libera trio de jogadores; confira quem deixa o clube na abertura do ano](<https://www.rcwtv.com.br/noticia/barba-faz-a-limpa-no-galo-e-libera-trio-de-jogadores-confira-quem-deixa-o-clube-na-abertura-do-ano>)
-- 📰 [Couve Refogada na Banha com Alho Dourado: Corte Fininho e Verdura Bem Verdinha](<https://www.rcwtv.com.br/noticia/couve-refogada-na-banha-com-alho-dourado-corte-fininho-e-verdura-bem-verdinha>)
-- 📰 [Fumaça densa e fuligem atingem bairros da Zona Norte e acendem alerta de queimada em JF](<https://www.rcwtv.com.br/noticia/densa-nuvem-de-fumaca-chama-atencao-de-moradores-e-levanta-suspeita-de-queimada-na-zona-norte-de-jf>)
-- 📰 [São Paulo encaminha saída de André Silva, que deve reforçar o Athletico-PR](<https://www.rcwtv.com.br/noticia/sao-paulo-encaminha-saida-de-andre-silva-que-deve-reforcar-o-athletico-pr>)
-- 📰 [Farofa de Banana-da-Terra com Bacon: O Acompanhamento Que Rouba a Cena no Almoço](<https://www.rcwtv.com.br/noticia/farofa-de-banana-da-terra-com-bacon-o-acompanhamento-que-rouba-a-cena-no-almoco>)
-- 📰 [São Paulo desiste de contratação de Adson e exames médicos podem ter influenciado o desfecho](<https://www.rcwtv.com.br/noticia/sao-paulo-desiste-de-contratacao-de-adson-e-exames-medicos-podem-ter-influenciado-o-desfecho>)
-- 📰 [Fiocruz alerta para riscos de quedas de energia e água em ondas de calor no Rio de Janeiro](<https://www.rcwtv.com.br/noticia/fiocruz-alerta-para-riscos-de-quedas-de-energia-e-agua-em-ondas-de-calor-no-rio-de-janeiro>)
-- 📰 [Notificações de multas de trânsito passam a ser digitais no país](<https://www.rcwtv.com.br/noticia/notificacoes-de-multas-de-transito-passam-a-ser-digitais-no-pais>)
-- 📰 [De volta ao Palmeiras, Raphael Veiga ainda pode ser peça importante?](<https://www.rcwtv.com.br/noticia/de-volta-ao-palmeiras-raphael-veiga-ainda-pode-ser-peca-importante>)
-- 📰 [Rio de Janeiro começa 2027 com 40 mil imóveis sem energia elétrica e forte calor](<https://www.rcwtv.com.br/noticia/rio-de-janeiro-comeca-2027-com-40-mil-imoveis-sem-energia-eletrica-e-forte-calor>)
+- 📰 [São Paulo oficializa Patrick e Kanu e fica perto de fechar com goleiro Vitor Eudes](<https://www.rcwtv.com.br/noticia/sao-paulo-oficializa-patrick-e-kanu-e-fica-perto-de-fechar-com-goleiro-vitor-eudes>)
+- 📰 [Brasil pode registrar 866 mil casos de dengue em 2027 devido ao calor](<https://www.rcwtv.com.br/noticia/brasil-pode-registrar-866-mil-casos-de-dengue-em-2027-devido-ao-calor>)
+- 📰 [Philippe Coutinho renova com o Santos](<https://www.rcwtv.com.br/noticia/philippe-coutinho-renova-com-o-santos>)
+- 📰 [Mexidão Mineiro de Domingo: Como Aproveitar as Sobras Com Sabor de Prato Novo](<https://www.rcwtv.com.br/noticia/mexidao-mineiro-de-domingo-como-aproveitar-as-sobras-com-sabor-de-prato-novo>)
+- 📰 [Cruzeiro anuncia Vitinho até junho de 2030](<https://www.rcwtv.com.br/noticia/cruzeiro-anuncia-vitinho-ate-junho-de-2030>)
+- 📰 [PM prende suspeito por tráfico de drogas no Centro de Lafaiete](<https://www.rcwtv.com.br/noticia/pm-prende-suspeito-por-trafico-de-drogas-no-centro-de-lafaiete>)
+- 📰 [Edson Fachin cobra reunião de comissão no STF para conter guerra de liminares](<https://www.rcwtv.com.br/noticia/edson-fachin-cobra-reuniao-de-comissao-no-stf-para-conter-guerra-de-liminares>)
+- 📰 [Criança de 4 anos morre após cair do quinto andar em Juiz de Fora](<https://www.rcwtv.com.br/noticia/crianca-de-4-anos-morre-apos-cair-do-quinto-andar-em-juiz-de-fora>)
+- 📰 [Soteldo permanece no Fluminense para a temporada de 2027.](<https://www.rcwtv.com.br/noticia/soteldo-permanece-no-fluminense-para-a-temporada-de-2027>)
+- 📰 [Costelinha Suína com Molho de Goiabada: Agridoce Mineiro Que Derrete na Boca](<https://www.rcwtv.com.br/noticia/costelinha-suina-com-molho-de-goiabada-agridoce-mineiro-que-derrete-na-boca>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
