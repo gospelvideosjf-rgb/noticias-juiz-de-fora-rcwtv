@@ -2498,3 +2498,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [40 dias até a Páscoa de 2027: veja as datas e um gesto simples para cada semana](<https://www.rcwtv.com.br/noticia/40-dias-ate-a-pascoa-de-2027-veja-as-datas-e-um-gesto-simples-para-cada-semana>) - *30/12/2026*
 - [UFJF enfrenta desafios em 2026 com obras e novos cursos](<https://www.rcwtv.com.br/noticia/ufjf-enfrenta-desafios-em-2026-com-obras-e-novos-cursos>) - *30/12/2026*
 
+### Atualização de 01/01/2027
+- [Barba faz a limpa no Galo e libera trio de jogadores; confira quem deixa o clube na abertura do ano](<https://www.rcwtv.com.br/noticia/barba-faz-a-limpa-no-galo-e-libera-trio-de-jogadores-confira-quem-deixa-o-clube-na-abertura-do-ano>) - *01/01/2027*
+- [Couve Refogada na Banha com Alho Dourado: Corte Fininho e Verdura Bem Verdinha](<https://www.rcwtv.com.br/noticia/couve-refogada-na-banha-com-alho-dourado-corte-fininho-e-verdura-bem-verdinha>) - *01/01/2027*
+- [Fumaça densa e fuligem atingem bairros da Zona Norte e acendem alerta de queimada em JF](<https://www.rcwtv.com.br/noticia/densa-nuvem-de-fumaca-chama-atencao-de-moradores-e-levanta-suspeita-de-queimada-na-zona-norte-de-jf>) - *01/01/2027*
+- [São Paulo encaminha saída de André Silva, que deve reforçar o Athletico-PR](<https://www.rcwtv.com.br/noticia/sao-paulo-encaminha-saida-de-andre-silva-que-deve-reforcar-o-athletico-pr>) - *01/01/2027*
+- [Farofa de Banana-da-Terra com Bacon: O Acompanhamento Que Rouba a Cena no Almoço](<https://www.rcwtv.com.br/noticia/farofa-de-banana-da-terra-com-bacon-o-acompanhamento-que-rouba-a-cena-no-almoco>) - *01/01/2027*
+- [São Paulo desiste de contratação de Adson e exames médicos podem ter influenciado o desfecho](<https://www.rcwtv.com.br/noticia/sao-paulo-desiste-de-contratacao-de-adson-e-exames-medicos-podem-ter-influenciado-o-desfecho>) - *01/01/2027*
+- [Fiocruz alerta para riscos de quedas de energia e água em ondas de calor no Rio de Janeiro](<https://www.rcwtv.com.br/noticia/fiocruz-alerta-para-riscos-de-quedas-de-energia-e-agua-em-ondas-de-calor-no-rio-de-janeiro>) - *01/01/2027*
+- [Notificações de multas de trânsito passam a ser digitais no país](<https://www.rcwtv.com.br/noticia/notificacoes-de-multas-de-transito-passam-a-ser-digitais-no-pais>) - *01/01/2027*
+- [De volta ao Palmeiras, Raphael Veiga ainda pode ser peça importante?](<https://www.rcwtv.com.br/noticia/de-volta-ao-palmeiras-raphael-veiga-ainda-pode-ser-peca-importante>) - *01/01/2027*
+- [Rio de Janeiro começa 2027 com 40 mil imóveis sem energia elétrica e forte calor](<https://www.rcwtv.com.br/noticia/rio-de-janeiro-comeca-2027-com-40-mil-imoveis-sem-energia-eletrica-e-forte-calor>) - *01/01/2027*
+- [Pamonha Assada de Tabuleiro: Prática, Molhadinha e Com Queijo Minas Derretido](<https://www.rcwtv.com.br/noticia/pamonha-assada-de-tabuleiro-pratica-molhadinha-e-com-queijo-minas-derretido>) - *01/01/2027*
+- [São Paulo inicia nova gestão com Cícero Souza no futebol e Rafael Guanaes como técnico](<https://www.rcwtv.com.br/noticia/sao-paulo-inicia-nova-gestao-com-cicero-souza-no-futebol-e-rafael-guanaes-como-tecnico>) - *01/01/2027*
+- [Banco Central exige cruzamento de dados e prevê corte de limite de cartão](<https://www.rcwtv.com.br/noticia/banco-central-exige-cruzamento-de-dados-e-preve-corte-de-limite-de-cartao>) - *01/01/2027*
+- [Dupla de gaúchos pedala 2 mil km de Porto Alegre ao DF para a posse de Lula](<https://www.rcwtv.com.br/noticia/dupla-de-gauchos-pedala-2-mil-km-de-porto-alegre-ao-df-para-a-posse-de-lula>) - *01/01/2027*
+- [Novo salário mínimo de R$ 1.743 entra em vigor nesta sexta-feira para trabalhadores](<https://www.rcwtv.com.br/noticia/novo-salario-minimo-de-r-1-743-entra-em-vigor-nesta-sexta-feira-para-trabalhadores>) - *01/01/2027*
+

@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Presidente Lula confirma os 41 nomes do seu novo gabinete ministerial](<https://www.rcwtv.com.br/noticia/presidente-lula-confirma-os-41-nomes-do-seu-novo-gabinete-ministerial>)
-- 📰 [Nova medida provisória não afeta prêmio da Mega da Virada que chega a R$ 1 bilhão](<https://www.rcwtv.com.br/noticia/nova-medida-provisoria-nao-afeta-premio-da-mega-da-virada-que-chega-a-r-1-bilhao>)
-- 📰 [Resumo do Dia em Juiz de Fora (30/12): empregos, obras e serviços](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-30-12-empregos-obras-e-servicos>)
-- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (30/12): 19°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-30-12-19-c-a-33-c-91023>)
-- 📰 [Peta Mineira Assada Crocante: Famosa no Interior e Fácil de Fazer no Forno](<https://www.rcwtv.com.br/noticia/peta-mineira-assada-crocante-famosa-no-interior-e-facil-de-fazer-no-forno>)
-- 📰 [Guarda Municipal de Juiz de Fora destina seis toneladas de alimentos ao Mesa Brasil](<https://www.rcwtv.com.br/noticia/guarda-municipal-de-juiz-de-fora-destina-seis-toneladas-de-alimentos-ao-mesa-brasil>)
-- 📰 [Lei Antidesmatamento entra em vigor e impacta exportações brasileiras](<https://www.rcwtv.com.br/noticia/lei-antidesmatamento-entra-em-vigor-e-impacta-exportacoes-brasileiras>)
-- 📰 [Prefeitura de Juiz de Fora realiza recomposição asfáltica em 31 bairros](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-realiza-recomposicao-asfaltica-em-31-bairros>)
-- 📰 [Alexandre de Moraes rejeita nova lei e mantém penas de aliados de Bolsonaro](<https://www.rcwtv.com.br/noticia/alexandre-de-moraes-rejeita-nova-lei-e-mantem-penas-de-aliados-de-bolsonaro>)
-- 📰 [Tesouro Nacional aponta que dívida pública federal subiu 1,82% em novembro](<https://www.rcwtv.com.br/noticia/tesouro-nacional-aponta-que-divida-publica-federal-subiu-1-82-em-novembro>)
+- 📰 [Barba faz a limpa no Galo e libera trio de jogadores; confira quem deixa o clube na abertura do ano](<https://www.rcwtv.com.br/noticia/barba-faz-a-limpa-no-galo-e-libera-trio-de-jogadores-confira-quem-deixa-o-clube-na-abertura-do-ano>)
+- 📰 [Couve Refogada na Banha com Alho Dourado: Corte Fininho e Verdura Bem Verdinha](<https://www.rcwtv.com.br/noticia/couve-refogada-na-banha-com-alho-dourado-corte-fininho-e-verdura-bem-verdinha>)
+- 📰 [Fumaça densa e fuligem atingem bairros da Zona Norte e acendem alerta de queimada em JF](<https://www.rcwtv.com.br/noticia/densa-nuvem-de-fumaca-chama-atencao-de-moradores-e-levanta-suspeita-de-queimada-na-zona-norte-de-jf>)
+- 📰 [São Paulo encaminha saída de André Silva, que deve reforçar o Athletico-PR](<https://www.rcwtv.com.br/noticia/sao-paulo-encaminha-saida-de-andre-silva-que-deve-reforcar-o-athletico-pr>)
+- 📰 [Farofa de Banana-da-Terra com Bacon: O Acompanhamento Que Rouba a Cena no Almoço](<https://www.rcwtv.com.br/noticia/farofa-de-banana-da-terra-com-bacon-o-acompanhamento-que-rouba-a-cena-no-almoco>)
+- 📰 [São Paulo desiste de contratação de Adson e exames médicos podem ter influenciado o desfecho](<https://www.rcwtv.com.br/noticia/sao-paulo-desiste-de-contratacao-de-adson-e-exames-medicos-podem-ter-influenciado-o-desfecho>)
+- 📰 [Fiocruz alerta para riscos de quedas de energia e água em ondas de calor no Rio de Janeiro](<https://www.rcwtv.com.br/noticia/fiocruz-alerta-para-riscos-de-quedas-de-energia-e-agua-em-ondas-de-calor-no-rio-de-janeiro>)
+- 📰 [Notificações de multas de trânsito passam a ser digitais no país](<https://www.rcwtv.com.br/noticia/notificacoes-de-multas-de-transito-passam-a-ser-digitais-no-pais>)
+- 📰 [De volta ao Palmeiras, Raphael Veiga ainda pode ser peça importante?](<https://www.rcwtv.com.br/noticia/de-volta-ao-palmeiras-raphael-veiga-ainda-pode-ser-peca-importante>)
+- 📰 [Rio de Janeiro começa 2027 com 40 mil imóveis sem energia elétrica e forte calor](<https://www.rcwtv.com.br/noticia/rio-de-janeiro-comeca-2027-com-40-mil-imoveis-sem-energia-eletrica-e-forte-calor>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
